@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Portada editorial 1080x1920</title>
+<!--
+  Plantilla «editorial» (fondo crema, titular con serifa, palabra clave en cursiva de color).
+  Parámetros por URL:
+    titulo  Texto del titular. La palabra entre *asteriscos* sale en cursiva y color. Usa | para saltar línea.
+    objeto  Emoji grande central (por defecto 🧩)      img   Ruta o URL a un PNG con fondo transparente (sustituye al emoji)
+    dato    Etiqueta pequeña en monoespaciada junto al objeto (ej.: "280 artículos")
+    serie   Nombre de la serie (por defecto "IA CON MÉTODO")   ep  Número de episodio (ej.: 04)
+    estilo  editorial (por defecto) | bloque  (titular grande en mayúsculas con subrayado de color, para el primer fotograma)
+    sub     Solo en estilo bloque: segunda línea dentro del bloque de color
+    marca   Firma inferior (por defecto "@chrisarroyo")
+-->
+<style>
+  :root{
+    --papel:#F2EEE6; --tinta:#1D1A17; --gris:#8A837B;
+    --acento:#D9532B;   /* terracota (guiño a la cerámica de Castellón) */
+    --resalte:#FFC24B;  /* amarillo para bloques y subtítulos */
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1920px;overflow:hidden}
+  body{background:var(--papel);color:var(--tinta);font-family:"Liberation Serif","Times New Roman",serif;position:relative}
+  /* grano de papel */
+  body::before{content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+    background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:6px 6px}
+  .serie{position:absolute;top:120px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;
+    font-family:"JetBrains Mono",monospace;font-size:34px;letter-spacing:6px;white-space:nowrap}
+  .serie .ep{background:var(--tinta);color:var(--papel);padding:4px 14px;border-radius:8px;letter-spacing:2px}
+  .serie .punto{width:18px;height:18px;border-radius:50%;background:var(--acento)}
+  h1{position:absolute;top:250px;left:70px;right:70px;text-align:center;font-weight:400;
+    font-size:118px;line-height:1.02;letter-spacing:-2px}
+  h1 em{color:var(--acento);font-style:italic}
+  .escena{position:absolute;left:0;right:0;top:820px;height:760px;display:flex;align-items:center;justify-content:center}
+  .objeto{font-family:"Noto Color Emoji",sans-serif;font-size:420px;line-height:1;
+    filter:drop-shadow(0 40px 40px rgba(60,40,20,.22));transform:rotate(-6deg)}
+  .objeto img{width:620px;height:620px;object-fit:contain}
+  .sombra{position:absolute;bottom:90px;left:50%;transform:translateX(-50%);width:440px;height:46px;border-radius:50%;
+    background:radial-gradient(rgba(60,40,20,.22),transparent 70%)}
+  .dato{position:absolute;right:110px;top:120px;font-family:"JetBrains Mono",monospace;text-align:right}
+  .dato b{display:block;font-size:84px;font-weight:500}
+  .dato span{font-size:30px;color:var(--gris);letter-spacing:2px}
+  .marca{position:absolute;bottom:150px;left:0;right:0;text-align:center;font-family:"JetBrains Mono",monospace;
+    font-size:30px;color:var(--gris);letter-spacing:4px}
+  /* estilo bloque */
+  body.bloque h1{font-family:"Inter Display","Inter",sans-serif;font-weight:800;text-transform:uppercase;
+    font-size:150px;letter-spacing:-3px;top:260px;line-height:1}
+  body.bloque h1 .caja{display:inline-block;background:var(--resalte);padding:6px 34px 14px;margin-top:22px;
+    font-family:"JetBrains Mono",monospace;font-weight:800;letter-spacing:4px}
+  body.bloque h1 em{color:inherit;font-style:normal}
+</style>
+</head>
+<body>
+  <div class="serie"><span class="punto"></span><span id="serie">IA CON MÉTODO</span><span class="ep" id="ep">EP.01</span></div>
+  <h1 id="titulo"></h1>
+  <div class="escena"><div class="objeto" id="objeto">🧩</div><div class="sombra"></div><div class="dato" id="dato"></div></div>
+  <div class="marca" id="marca">@chrisarroyo</div>
+<script>
+  const q = new URLSearchParams(location.search);
+  const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const titulo = q.get('titulo') || '¿Por qué la IA|te da respuestas|*genéricas*?';
+  const estilo = q.get('estilo') || 'editorial';
+  if (estilo === 'bloque') {
+    document.body.classList.add('bloque');
+    const sub = q.get('sub');
+    document.getElementById('titulo').innerHTML = esc(titulo).replace(/\|/g,'<br>').replace(/\*/g,'') +
+      (sub ? '<br><span class="caja">' + esc(sub) + '</span>' : '');
+  } else {
+    document.getElementById('titulo').innerHTML = esc(titulo).replace(/\|/g,'<br>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+  }
+  if (q.get('img')) document.getElementById('objeto').innerHTML = '<img src="' + esc(q.get('img')) + '" alt="">';
+  else if (q.get('objeto')) document.getElementById('objeto').textContent = q.get('objeto');
+  if (q.get('serie')) document.getElementById('serie').textContent = q.get('serie');
+  if (q.get('ep')) document.getElementById('ep').textContent = 'EP.' + q.get('ep').padStart(2,'0');
+  if (q.get('marca')) document.getElementById('marca').textContent = q.get('marca');
+  const d = q.get('dato');
+  if (d) { const [n, ...r] = d.split(' '); document.getElementById('dato').innerHTML = '<b>'+esc(n)+'</b><span>'+esc(r.join(' '))+'</span>'; }
+</script>
+</body>
+</html>
