@@ -166,7 +166,110 @@ Sube tres presupuestos de proveedores (o tres ofertas de trabajo, o tres seguros
 
 > Tienes tres propuestas en los documentos adjuntos. 1) Extrae en una tabla todas las condiciones comparables. 2) Señala diferencias ocultas o letra pequeña. 3) Indica qué preguntaría a cada proveedor antes de decidir. 4) Recomendación razonada según mi prioridad, que es [x].
 
-## 5.9 Resumen
+## 5.9 Ejemplo completo: una cadena de 6 pasos de principio a fin
+
+Veamos una cadena real para crear un **webinar de captación** para una asesoría fiscal que trabaja con autónomos.
+
+**Paso 1 — Descubrimiento.**
+> Soy asesora fiscal para autónomos (diseñadores, programadores, fotógrafos). Quiero un webinar gratuito de 45 minutos que capte clientes para mi servicio de gestión trimestral (60 €/mes). Hazme 6 preguntas para entender bien a mi público antes de proponer nada.
+
+*Claude pregunta por el nivel de conocimiento de los autónomos, sus mayores miedos, objeciones al precio, qué hace diferente a la asesoría, etc. Respondes.*
+
+**Paso 2 — Ángulos.**
+> Con mis respuestas, propón 5 títulos y enfoques distintos para el webinar. Para cada uno: promesa, por qué atraería a mi público y riesgo.
+
+*Eliges: "Los 7 gastos que puedes deducir y casi nadie deduce (y los 3 que Hacienda revisa siempre)".*
+
+**Paso 3 — Estructura.**
+> Desarrolla la estructura minuto a minuto del enfoque 2. Incluye el momento de transición hacia la oferta sin que parezca una venta agresiva.
+
+**Paso 4 — Contenido por bloques.**
+> Escribe el guion del bloque 2 (los 7 gastos) con un ejemplo numérico para cada uno.
+
+*Aquí verificas cada dato fiscal: ⚠️ la normativa cambia y es tu responsabilidad profesional.*
+
+**Paso 5 — Revisión crítica.**
+> Revisa el guion completo como si fueras un autónomo escéptico que ha visto 20 webinars de este tipo. ¿En qué momentos desconectarías? ¿Dónde huele a venta? ¿Qué te haría confiar?
+
+**Paso 6 — Derivados.**
+> A partir del guion final, crea: la página de registro, 3 emails de recordatorio, 1 email posterior con la grabación y la oferta, y 5 posts para promocionarlo.
+
+En una tarde tienes un webinar completo, coherente y con tu conocimiento experto como base. Cada paso tuvo la atención completa del modelo y tu validación.
+
+## 5.10 Plantillas de etiquetas reutilizables
+
+Algunas estructuras que funcionan especialmente bien:
+
+### Análisis de documento
+```xml
+<documento>[...]</documento>
+<objetivo>Qué necesito decidir o entender</objetivo>
+<instrucciones>
+1. Extrae en <citas> los fragmentos relevantes, literales.
+2. Analiza basándote solo en las citas.
+3. Señala lo que el documento NO dice y debería decir.
+</instrucciones>
+```
+
+### Generación con estilo de referencia
+```xml
+<referencias_de_estilo>
+[2–3 textos tuyos]
+</referencias_de_estilo>
+<qué_imitar>Ritmo, longitud de frases, humor, tratamiento de tú</qué_imitar>
+<qué_no_imitar>Los temas: el nuevo texto trata de otra cosa</qué_no_imitar>
+<encargo>[...]</encargo>
+```
+
+### Comparación
+```xml
+<opcion_a>[...]</opcion_a>
+<opcion_b>[...]</opcion_b>
+<criterios>Coste, riesgo, tiempo de implantación, impacto en clientes</criterios>
+<tarea>Compara por criterio en tabla y recomienda según mi prioridad: [x]</tarea>
+```
+
+### Respuesta a un cliente
+```xml
+<mensaje_cliente>[...]</mensaje_cliente>
+<historial>[pedidos, incidencias previas]</historial>
+<politica>[lo que podemos y no podemos ofrecer]</politica>
+<tarea>Respuesta empática, resolutiva, máximo 120 palabras</tarea>
+```
+
+## 5.11 Pensamiento guiado
+
+Además del pensamiento extendido automático, puedes guiar *cómo* piensa Claude:
+
+> Antes de responder, en un bloque <razonamiento>:
+> 1. Identifica qué me preocupa realmente detrás de la pregunta.
+> 2. Lista los factores relevantes y los que faltan.
+> 3. Considera al menos dos enfoques opuestos.
+> 4. Elige y justifica.
+> Después, en <respuesta>, dame solo la conclusión y los pasos.
+
+Útil cuando quieres revisar el razonamiento o cuando la respuesta final debe ser corta pero bien fundamentada. Con el pensamiento extendido activado, instrucciones de alto nivel ("piensa a fondo en los riesgos antes de responder") suelen funcionar mejor que guiones paso a paso muy rígidos.
+
+## 5.12 Prompts largos: cómo mantenerlos legibles
+
+Cuando un prompt de sistema o una Skill crece, se vuelve difícil de mantener. Reglas:
+
+1. **Secciones con títulos** (Markdown o etiquetas).
+2. **Lo más importante, arriba.** Rol y objetivo primero.
+3. **Sin repeticiones.** Si una regla aparece dos veces con matices distintos, Claude puede confundirse.
+4. **Ejemplos aparte**, en su propia sección.
+5. **Revisión periódica:** elimina reglas que ya no hacen falta. Cada regla innecesaria es ruido.
+6. **Pide a Claude que lo revise:** "Revisa este prompt de sistema: contradicciones, ambigüedades, reglas redundantes, y propón una versión más corta que conserve todo lo importante."
+
+## 5.13 Errores avanzados
+
+- **Sobreingeniería:** prompts de tres páginas para tareas sencillas. Empieza simple y añade solo lo que resuelva un fallo observado.
+- **Ejemplos demasiado parecidos:** el resultado se vuelve monótono.
+- **Pedir JSON y texto a la vez sin separarlos:** usa etiquetas para cada parte o pide solo una.
+- **Cadenas sin validación:** si no revisas entre pasos, un error del paso 2 se propaga hasta el 6.
+- **Autocrítica sin criterios:** "mejóralo" produce cambios aleatorios. Define qué es mejor.
+
+## 5.14 Resumen
 - Etiquetas para separar instrucciones y material; documentos arriba, pregunta al final.
 - Ejemplos variados y representativos.
 - Encadena tareas complejas y valida entre pasos.

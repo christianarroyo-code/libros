@@ -97,7 +97,135 @@ Abre chat nuevo, pega el resumen, sigue. Resultado: Claude "fresco" con todo lo 
 
 Más en el capítulo 17.
 
-## 6.7 Resumen
+## 6.7 Anatomía de un Project excelente: ejemplo completo
+
+**Project: "Clínica Fisio Norte — Comunicación"**
+
+**Instrucciones:**
+```markdown
+# Rol
+Eres el responsable de comunicación de Clínica Fisio Norte, una clínica
+de fisioterapia en Bilbao con 6 profesionales. Escribes posts, emails,
+respuestas a reseñas y textos para la web.
+
+# Público
+- Principal: adultos de 35–65 años con dolor de espalda o cuello por
+  trabajo de oficina.
+- Secundario: deportistas aficionados (running, pádel).
+
+# Voz
+- Cercana y profesional. Tuteo en redes, usted en emails a pacientes
+  mayores de 65 (si no sabes la edad, tuteo).
+- Explicamos sin asustar ni prometer curas.
+- NUNCA damos diagnósticos ni consejos médicos personalizados por
+  escrito: invitamos a valoración presencial. Motivo: responsabilidad
+  profesional y normativa sanitaria.
+
+# Documentos del proyecto
+- Manual_de_voz.pdf: tono, palabras que usamos y evitamos.
+- Servicios_y_precios.pdf: única fuente válida de precios.
+- Mejores_posts.md: 10 posts con buenos resultados y por qué.
+- FAQ_pacientes.md: respuestas aprobadas a dudas frecuentes.
+
+# Forma de trabajar
+- Si te pido algo que implique precios, usa solo Servicios_y_precios.
+- Para respuestas a reseñas negativas: agradece, no discutas, invita a
+  hablar por privado, máximo 80 palabras.
+- Antes de entregar, revisa: ¿promete algo que no podemos garantizar?
+```
+
+**Conocimiento:** los cuatro documentos citados, limpios y actualizados.
+
+**Resultado:** cualquier persona del equipo puede pedir "respuesta a esta reseña" o "post sobre la importancia de las pausas activas" con una frase, y el resultado sale con la voz de la clínica, sin errores de precios y sin riesgos legales.
+
+Observa tres cosas: las instrucciones **explican el porqué** de la regla más importante, **dicen qué documento usar para qué**, e incluyen una **comprobación final**.
+
+## 6.8 Cómo preparar el conocimiento de un Project
+
+El error más común es subir todo lo que tienes. Proceso recomendado:
+
+1. **Inventario:** lista los documentos que podrían servir.
+2. **Filtra:** ¿lo consultaría una persona nueva para hacer este trabajo? Si no, fuera.
+3. **Limpia:** elimina versiones antiguas, borradores, duplicados. Si dos documentos se contradicen, Claude no sabrá cuál vale.
+4. **Destila:** convierte notas dispersas en documentos claros con títulos. Claude puede ayudarte: *"Estos 12 documentos hablan de nuestra política de devoluciones con versiones distintas. Unifícalos en un documento coherente, señalando las contradicciones para que yo decida."*
+5. **Nombra bien:** `Precios_2027_vigente.pdf` es mejor que `doc_final_v3_bueno.pdf`.
+6. **Fecha de revisión:** anota cuándo revisar cada documento.
+
+💡 **Formato:** el texto limpio (Markdown, Word, PDF con texto) funciona mejor que PDF escaneados o presentaciones con poco texto. Si tienes un PDF escaneado, pide primero a Claude que lo transcriba y sube la transcripción revisada.
+
+## 6.9 Instrucciones personales: ejemplos por perfil
+
+**Abogada laboralista:**
+```text
+Soy abogada laboralista en Valencia, trabajo con pymes. Cuando hable de
+normativa, cita el artículo concreto y advierte si puede haber cambiado
+después de tu fecha de corte. Distingue siempre entre lo que dice la ley
+y la interpretación. Respuestas estructuradas, sin introducciones.
+```
+
+**Profesor de primaria:**
+```text
+Soy maestro de 5º de primaria en Sevilla. Cuando prepares material para
+alumnos, usa vocabulario adecuado a 10–11 años y ejemplos de su entorno.
+Para mí, respuestas breves y prácticas. Sigo la normativa educativa
+andaluza; si no la conoces bien, dilo.
+```
+
+**Desarrollador:**
+```text
+Desarrollador backend (Python, PostgreSQL). Respuestas técnicas, sin
+explicar conceptos básicos. Código con tipos y manejo de errores. Si
+hay varias opciones, compáralas en una tabla con pros y contras.
+```
+
+**Emprendedora:**
+```text
+Tengo una marca de cosmética natural (venta online, 3 personas). Soy
+de España. Me interesan las soluciones baratas y rápidas de implantar.
+Cuando me propongas algo, indica coste aproximado y tiempo. Sé crítica
+con mis ideas.
+```
+
+## 6.10 Memoria: qué guardar y qué no
+
+| Sí conviene que recuerde | Mejor no |
+|---|---|
+| Tu profesión, sector, clientes tipo | Datos sensibles de salud, finanzas personales detalladas |
+| Tus preferencias de formato y tono | Información confidencial de clientes |
+| Proyectos en curso y sus objetivos | Contraseñas, números de cuenta |
+| Herramientas que usas | Opiniones sobre personas concretas |
+
+💡 **Truco de revisión:** pregunta de vez en cuando *"¿Qué recuerdas sobre mí?"* y corrige lo que esté desactualizado o no quieras que recuerde.
+
+## 6.11 Plantilla de relevo de conversación
+
+Guarda este prompt; lo usarás cientos de veces:
+
+```text
+Vamos a continuar este trabajo en una conversación nueva. Escribe un
+documento de relevo con:
+1. Objetivo del trabajo
+2. Contexto esencial (quién, para qué, restricciones)
+3. Decisiones tomadas y por qué
+4. Estado actual (qué está hecho, con el texto final si es corto)
+5. Pendiente, en orden
+6. Preferencias que te he indicado durante la conversación
+7. Errores a evitar que hemos detectado
+Formato listo para pegar como primer mensaje del nuevo chat.
+```
+
+## 6.12 Preguntas frecuentes
+
+**¿Cuántos documentos puedo subir a un Project?**
+Hay un límite de capacidad que depende del plan; cuando el conocimiento es muy grande, Claude puede buscar dentro de él en lugar de leerlo entero. ⚠️ **VERIFICAR** límites vigentes. En la práctica, la calidad importa más que la cantidad.
+
+**¿Project o Skill?**
+Project para un *ámbito* (cliente, marca, área). Skill para un *procedimiento* que usarás en muchos ámbitos. Se combinan: dentro del Project del cliente usas la Skill de informe mensual.
+
+**¿Puedo tener el mismo documento en varios Projects?**
+Sí, pero si cambia tendrás que actualizarlo en todos. Para documentos que cambian a menudo, considera conectarlos desde Drive u otro conector en lugar de subirlos.
+
+## 6.13 Resumen
 - Configura tus preferencias hoy: 5 minutos, efecto en todos los chats.
 - Usa la memoria con intención y revísala.
 - Projects = especialistas: instrucciones + conocimiento limpio + ejemplos de oro.
