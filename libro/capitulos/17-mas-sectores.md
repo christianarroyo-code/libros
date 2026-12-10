@@ -1,0 +1,152 @@
+# Capítulo 17. Más sectores: salud, legal, inmobiliario, hostelería, comercio y oficios
+
+> **En este capítulo:** casos prácticos para profesiones y sectores concretos, con sus precauciones específicas. Lee el de tu sector y, después, ojea los demás: muchas ideas se trasladan.
+
+🎬 **Vídeo 17.1** — "Claude en tu sector: 10 casos en 15 minutos" · [QR]
+
+---
+
+## 17.1 Salud y bienestar (clínicas, fisioterapia, psicología, nutrición)
+
+⚠️ **Regla de oro del sector:** Claude ayuda con la parte administrativa, comunicativa y formativa. **No diagnostica ni prescribe**, y los datos de pacientes son datos especialmente protegidos: no los introduzcas sin un plan y un acuerdo de tratamiento de datos adecuados, y anonimiza siempre que sea posible.
+
+### Caso 17.1.1 — Materiales de educación para pacientes
+```text
+Crea una hoja informativa de una página para pacientes con
+[lumbalgia mecánica] tras la primera sesión: qué es en lenguaje
+sencillo, qué hacer y qué evitar en casa, 4 ejercicios con
+descripción paso a paso (yo los revisaré), señales de alarma para
+acudir a urgencias. Nivel de lectura: cualquier adulto. Tono tranquilizador.
+```
+El profesional revisa cada línea antes de entregarlo.
+
+### Caso 17.1.2 — Comunicación de la clínica
+Posts, newsletters, respuestas a reseñas (sin revelar nunca datos del paciente, ni siquiera confirmar que lo es), textos de la web. Usa el Project de ejemplo del capítulo 6.7.
+
+### Caso 17.1.3 — Formación continua
+*"Resume este artículo científico sobre [tratamiento]: diseño del estudio, muestra, resultados, limitaciones y aplicabilidad a mi consulta."* Verifica siempre en la fuente original.
+
+### Caso 17.1.4 — Gestión
+Protocolos internos, guiones de recepción para llamadas, procedimientos de citas y cancelaciones, plantillas de consentimiento para revisar con el asesor legal.
+
+## 17.2 Legal y asesorías
+
+⚠️ **Precauciones:** secreto profesional y confidencialidad; usa planes con garantías de privacidad adecuadas. La normativa cambia y el modelo tiene fecha de corte: **verifica cada artículo, plazo y sentencia** en fuentes oficiales. Nunca cites jurisprudencia sin comprobar que existe y dice lo que se afirma.
+
+### Caso 17.2.1 — Primera lectura de documentación
+```text
+<documentacion>[escrituras, contratos, correos del cliente — anonimizados]</documentacion>
+Cronología de hechos relevantes con referencia al documento y página.
+Partes, obligaciones e importes. Contradicciones entre documentos.
+Información que falta y debería pedir al cliente.
+```
+
+### Caso 17.2.2 — Borradores de escritos
+Claude redacta estructura y argumentación a partir de tus instrucciones y hechos; el letrado revisa, ajusta y firma. Úsalo como un pasante muy rápido, no como un socio.
+
+### Caso 17.2.3 — Explicar al cliente
+*"Explica a mi cliente, sin tecnicismos, en qué consiste el procedimiento de [x], plazos aproximados, costes posibles y escenarios. Una página."* Reduce llamadas y mejora la confianza.
+
+### Caso 17.2.4 — Asesorías fiscales y laborales
+Calendarios de obligaciones por tipo de cliente, emails recordatorio personalizados, guías para clientes ("qué facturas guardar y cómo"), Skills para revisar documentación recibida (falta tal justificante, este gasto no parece deducible, revisar).
+
+## 17.3 Inmobiliario
+
+### Caso 17.3.1 — Anuncios que venden
+```text
+Anuncio para [piso, 85 m², 3 hab., reformado, 4º con ascensor, mucha luz,
+barrio X, cerca de metro y colegios]. Público probable: familias jóvenes.
+Versiones: portal inmobiliario (título de 60 caracteres + 150 palabras),
+Instagram (gancho + 5 puntos) y ficha impresa. Sin exageraciones que
+el comprador desmienta al visitar.
+```
+
+### Caso 17.3.2 — Fotos como fuente
+Sube las fotos del inmueble: *"Describe los puntos fuertes que se ven en las fotos, sugiere el orden de las fotos para el anuncio y qué foto falta."*
+
+### Caso 17.3.3 — Preparar visitas y negociaciones
+Argumentario por perfil de comprador, respuestas a objeciones ("el precio está alto", "hay que cambiar la cocina"), simulación de negociación (caso 13.5).
+
+### Caso 17.3.4 — Análisis de zona
+Con búsqueda web: servicios, transporte, colegios, evolución de precios con fuentes. ⚠️ Verifica datos de precios en fuentes oficiales o portales reconocidos.
+
+## 17.4 Hostelería y restauración
+
+### Caso 17.4.1 — Carta y escandallos
+- Descripciones de platos que abren el apetito sin cursilería.
+- Traducción de la carta a varios idiomas adaptada culturalmente.
+- **Escandallos con la herramienta de análisis:** coste por ración, margen, precio recomendado. *"Con este Excel de ingredientes y precios de proveedor, calcula el coste por ración de cada plato y propón precio de carta para un margen del 70 %."*
+- Ingeniería de menú: qué platos son "estrella", "caballo de batalla", "enigma" o "perro" según popularidad y margen.
+
+### Caso 17.4.2 — Reseñas
+La Skill respuesta-resenas del capítulo 7.10, adaptada a tu restaurante.
+
+### Caso 17.4.3 — Personal
+Manual de bienvenida para nuevos camareros, protocolos de servicio, cuadrantes de turnos (con la herramienta de análisis y las restricciones de cada persona), formación sobre alérgenos.
+
+⚠️ La información sobre alérgenos debe revisarla una persona responsable con la ficha técnica de cada proveedor. Un error aquí es un riesgo para la salud.
+
+### Caso 17.4.4 — Eventos y grupos
+Propuestas de menú para eventos con precio por persona, emails de confirmación y condiciones de reserva.
+
+## 17.5 Comercio local y e-commerce
+
+### Caso 17.5.1 — Fichas de producto a escala
+Con la API o Claude Code: *"Para los 300 productos de este CSV, genera título SEO, descripción corta, descripción larga y 5 palabras clave, siguiendo esta plantilla y mi manual de voz. Marca los productos con datos insuficientes."* Revisa una muestra antes de publicar todo.
+
+### Caso 17.5.2 — Atención al cliente
+Project con políticas (envíos, devoluciones, garantías), catálogo y respuestas tipo. Clasificación de consultas y borradores (capítulo 10).
+
+### Caso 17.5.3 — Escaparate y punto de venta
+*"Ideas de escaparate para [temporada] en una tienda de [x] con presupuesto de 100 €. Incluye lista de materiales."* Foto del escaparate actual: *"¿Qué mejorarías?"*
+
+### Caso 17.5.4 — Análisis de ventas
+Qué productos rotan, cuáles inmovilizan stock, estacionalidad, propuesta de pedido a proveedores (caso 12.10 aplicado a ventas).
+
+## 17.6 Oficios y servicios técnicos (reformas, fontanería, electricidad, talleres)
+
+### Caso 17.6.1 — Presupuestos profesionales
+Dicta en la obra lo que hay que hacer: *"Baño de 5 m², quitar bañera y poner plato de ducha de 120, alicatado hasta el techo, cambiar lavabo y grifería, punto de luz nuevo."* Claude lo convierte en un presupuesto con partidas claras, usando tu tarifa (en un Project o en una Skill con script de cálculo). Revisas y envías.
+
+### Caso 17.6.2 — Comunicación con clientes
+Mensajes de confirmación, avisos de retrasos explicados con tacto, instrucciones de uso y mantenimiento tras el trabajo.
+
+### Caso 17.6.3 — Diagnóstico de apoyo
+Foto de una avería o un código de error: *"¿Qué puede significar este código en una caldera [marca/modelo]? Posibles causas ordenadas por probabilidad."* Útil como segunda opinión; verifica en la documentación del fabricante.
+
+⚠️ Para instalaciones de gas, electricidad o estructuras, la normativa y la seguridad mandan: Claude no sustituye la formación ni la habilitación profesional.
+
+### Caso 17.6.4 — Administración
+Procesado de facturas de proveedores (caso 9.13), seguimiento de cobros, recordatorios de revisiones periódicas a clientes.
+
+## 17.7 Recursos humanos y selección
+
+- Ofertas de empleo inclusivas (caso 13.11).
+- Guías de entrevista por competencias.
+- Planes de formación y onboarding.
+- Encuestas de clima y análisis de respuestas abiertas (anonimizadas).
+- Comunicación interna: anuncios de cambios, políticas explicadas en lenguaje claro.
+
+⚠️ La normativa europea de IA considera de alto riesgo ciertos usos en empleo (por ejemplo, filtrar o evaluar candidatos de forma automatizada). Úsalo para asistir, nunca para decidir de forma automática sobre personas. ⚠️ **VERIFICAR** obligaciones vigentes.
+
+## 17.8 Sector público, ONG y asociaciones
+
+- Redacción de memorias y justificaciones de subvenciones a partir de datos del proyecto.
+- Explicar trámites a la ciudadanía en lenguaje claro (lectura fácil).
+- Preparación de proyectos para convocatorias: *"Analiza las bases de esta convocatoria y crea una checklist de requisitos, criterios de puntuación y documentación. Después, revisa mi borrador contra los criterios."*
+- Comunicación con voluntarios y socios.
+
+## 17.9 Tabla resumen de precauciones por sector
+
+| Sector | Principal precaución |
+|---|---|
+| Salud | No diagnosticar; datos de salud protegidos |
+| Legal | Confidencialidad; verificar normativa y jurisprudencia |
+| Inmobiliario | No exagerar ni omitir información relevante en anuncios |
+| Hostelería | Alérgenos revisados por persona responsable |
+| Comercio | Revisar muestras antes de publicar en masa |
+| Oficios | Normativa y seguridad técnica |
+| RR. HH. | Nada de decisiones automatizadas sobre personas |
+| Sector público | Transparencia y lenguaje claro |
+
+✍️ **TU EXPERIENCIA** — *Si tu público es de un sector concreto, amplía su apartado con un caso real o una entrevista a un profesional de ese sector.*

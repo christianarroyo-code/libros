@@ -148,7 +148,7 @@ No en tiempo real. Dentro de una conversación tiene en cuenta tus correcciones;
 Genera texto nuevo a partir de patrones aprendidos. Aun así, puede reproducir frases muy comunes o ideas muy extendidas: por eso tu aportación original es lo que diferencia tu contenido.
 
 **"Lo que le cuento lo sabe todo el mundo."**
-Tus conversaciones no se comparten con otros usuarios. Lo que sí debes revisar es la configuración de privacidad de tu plan y si permites que se usen para mejorar los modelos (capítulo 17).
+Tus conversaciones no se comparten con otros usuarios. Lo que sí debes revisar es la configuración de privacidad de tu plan y si permites que se usen para mejorar los modelos (capítulo 18).
 
 **"Para usar IA bien hay que saber programar."**
 Falso. La habilidad principal es explicar bien un trabajo. Las personas que mejor usan Claude suelen ser buenos comunicadores, no necesariamente técnicos.

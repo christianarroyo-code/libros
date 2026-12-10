@@ -95,7 +95,7 @@ Abre chat nuevo, pega el resumen, sigue. Resultado: Claude "fresco" con todo lo 
 - Revisa la configuración de privacidad: si permites o no que tus conversaciones se usen para mejorar los modelos (en planes de consumo suele ser configurable; en planes empresariales, por defecto no se usan). ⚠️ **VERIFICAR** política vigente.
 - Anonimiza: "Cliente A", "Empleado 1".
 
-Más en el capítulo 17.
+Más en el capítulo 18.
 
 ## 6.7 Anatomía de un Project excelente: ejemplo completo
 

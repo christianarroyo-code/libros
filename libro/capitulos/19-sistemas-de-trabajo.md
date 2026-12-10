@@ -1,12 +1,12 @@
-# Capítulo 18. Sistemas de trabajo: de usuario a arquitecto
+# Capítulo 19. Sistemas de trabajo: de usuario a arquitecto
 
 > **En este capítulo aprenderás:** a combinar todo lo visto (prompts, Projects, Skills, conectores, agentes) en un sistema personal o de equipo que trabaje por ti, con un plan de implantación de 30 días.
 
-🎬 **Vídeo 18.1** — "Mi sistema completo con Claude, por dentro" · [QR]
+🎬 **Vídeo 19.1** — "Mi sistema completo con Claude, por dentro" · [QR]
 
 ---
 
-## 18.1 La pirámide del sistema
+## 19.1 La pirámide del sistema
 
 ```
             ┌──────────────┐
@@ -26,7 +26,7 @@
 
 Cada capa se apoya en la anterior. No empieces por los agentes.
 
-## 18.2 Auditoría de tareas: ¿qué delegar?
+## 19.2 Auditoría de tareas: ¿qué delegar?
 
 Lista todas tus tareas de un mes y clasifícalas:
 
@@ -40,7 +40,7 @@ Regla: **alta repetición + bajo criterio = automatizar**. **Baja repetición + 
 
 💡 **Truco:** pídele a Claude que haga la auditoría contigo: *"Te describo mi semana tipo; ayúdame a identificar qué delegar y en qué capa del sistema."*
 
-## 18.3 Plan de implantación de 30 días
+## 19.3 Plan de implantación de 30 días
 
 **Semana 1 — Base**
 - Preferencias de perfil configuradas.
@@ -59,7 +59,7 @@ Regla: **alta repetición + bajo criterio = automatizar**. **Baja repetición + 
 - Una automatización en modo "borradores".
 - Medición de tiempo ahorrado.
 
-## 18.4 Sistemas para equipos
+## 19.4 Sistemas para equipos
 
 - **Biblioteca compartida** de Skills y Projects de equipo.
 - **Responsable de IA** que mantiene Skills y recoge mejoras.
@@ -69,13 +69,13 @@ Regla: **alta repetición + bajo criterio = automatizar**. **Baja repetición + 
 
 🧰 **Recurso:** plantilla de política interna de uso de IA (Anexo C).
 
-## 18.5 Mantener el sistema
+## 19.5 Mantener el sistema
 
 - **Revisión mensual** (30 min): ¿qué Skills fallan? ¿qué tarea nueva se repite? ¿hay funciones nuevas de Claude que cambien algo?
 - **Documenta** lo que funciona.
 - **Poda:** elimina Projects y Skills que ya no usas.
 
-## 18.6 Tres sistemas de ejemplo
+## 19.6 Tres sistemas de ejemplo
 
 ### Freelance de diseño/marketing
 Project por cliente · Skills: propuesta, informe mensual, brief · Conectores: correo, Drive, calendario · Agente: informe mensual automático para revisión.
