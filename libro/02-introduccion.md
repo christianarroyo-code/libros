@@ -54,6 +54,4 @@ Un libro práctico no se lee: se usa. Mi recomendación:
 3. **Guarda lo que funcione.** Tus mejores prompts, tus Projects y tus Skills son el verdadero resultado de leer este libro.
 4. **Vuelve a él.** Muchos capítulos cobran otro sentido cuando ya tienes cierta práctica. La segunda lectura de la Parte III suele ser reveladora.
 
-✍️ **TU EXPERIENCIA** — *Cuenta aquí, en primera persona, por qué escribiste este libro: tu historia con la IA, qué cambió en tu trabajo y qué quieres que consiga el lector.*
-
 Empecemos.

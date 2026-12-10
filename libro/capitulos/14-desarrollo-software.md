@@ -2,7 +2,7 @@
 
 > **En este capítulo:** cómo trabajan con Claude los equipos de desarrollo más productivos: del prototipo al código en producción, revisión, depuración, documentación y migraciones.
 
-🎬 **Vídeo 14.1** — "Flujo profesional con Claude Code en un proyecto real" · [QR]
+🎬 **Vídeo 14.1** — "Flujo profesional con Claude Code en un proyecto real" · *en la zona de lectores*
 
 ---
 
@@ -220,4 +220,3 @@ Con Claude Code, personas sin formación técnica construyen webs, herramientas 
 
 La regla: cuanto mayor es el daño posible si algo falla, más necesaria es la revisión de alguien que entienda el código.
 
-✍️ **TU EXPERIENCIA** — *Si programas: tu flujo real. Si no: pide a un desarrollador de confianza una entrevista para este capítulo.*

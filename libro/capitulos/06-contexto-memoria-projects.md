@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** cómo funcionan la memoria y las preferencias, cómo diseñar Projects que trabajan como especialistas, y cómo gestionar conversaciones largas sin perder calidad.
 
-🎬 **Vídeo 6.1** — "Monta tu segundo cerebro con Projects en 15 minutos" · [QR]
+🎬 **Vídeo 6.1** — "Monta tu segundo cerebro con Projects en 15 minutos" · *en la zona de lectores*
 
 ---
 

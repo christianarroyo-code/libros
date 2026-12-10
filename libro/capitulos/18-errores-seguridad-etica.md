@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** los límites reales de Claude, cómo detectar y evitar errores, cómo proteger tus datos y los de tus clientes, y cómo usar la IA de forma responsable y legal.
 
-🎬 **Vídeo 18.1** — "Los 10 errores que veo en todos los usuarios de IA" · [QR]
+🎬 **Vídeo 18.1** — "Los 10 errores que veo en todos los usuarios de IA" · *en la zona de lectores*
 
 ---
 
@@ -146,4 +146,3 @@ Explica el contexto profesional y el propósito. Si sigue sin poder ayudarte, re
 - Agentes y conectores: mínimo privilegio, borradores y confirmación humana.
 - Responsabilidad, transparencia y honestidad: firmas lo que publicas.
 
-✍️ **TU EXPERIENCIA** — *Un error real que cometiste con la IA y lo que aprendiste.*

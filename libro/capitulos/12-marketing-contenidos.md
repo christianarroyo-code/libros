@@ -2,7 +2,7 @@
 
 > **En este capítulo:** 12 casos prácticos completos, con prompts listos para usar, para estrategia, contenido, SEO, email, anuncios y análisis.
 
-🎬 **Vídeo 12.1** — "Un mes de contenido en una tarde con Claude" · [QR]
+🎬 **Vídeo 12.1** — "Un mes de contenido en una tarde con Claude" · *en la zona de lectores*
 
 ---
 
@@ -290,4 +290,3 @@ Unas 5 horas a la semana para una presencia constante en varios canales. Lo que 
 - Publicar sin revisión humana.
 - Sustituir tu experiencia: es lo que te diferencia de miles de contenidos generados.
 
-✍️ **TU EXPERIENCIA** — *Un caso real de campaña o contenido hecho con Claude y sus resultados.*

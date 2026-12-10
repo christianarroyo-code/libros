@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** a usar Claude para crear productos digitales (cursos, ebooks, plantillas, herramientas, Skills, servicios con IA), lanzarlos y venderlos, con un proceso completo de idea a primera venta y los límites éticos y legales que debes respetar.
 
-🎬 **Vídeo 21.1** — "De idea a producto digital en un fin de semana" · [QR]
+🎬 **Vídeo 21.1** — "De idea a producto digital en un fin de semana" · *en la zona de lectores*
 
 ---
 
@@ -204,8 +204,6 @@ Claude te ayuda a estandarizar el servicio (plantillas de diagnóstico, Skills b
 - [ ] Aspectos legales revisados (marcas, derechos, fiscalidad, datos)
 - [ ] Plan de lanzamiento y de actualización
 - [ ] Sistema para recoger feedback
-
-✍️ **TU EXPERIENCIA** — *La historia de este libro como producto: por qué lo creaste, cómo lo validaste y qué aprendiste lanzándolo.*
 
 ## 21.10 Resumen
 - Producir es fácil; diferenciarse requiere experiencia, especificidad, calidad y confianza.

@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** qué es la API, cuándo merece la pena, cómo hacer tu primera llamada, y las funciones clave (herramientas, salidas estructuradas, caché de prompts, procesamiento por lotes) para crear productos con Claude.
 
-🎬 **Vídeo 11.1** — "Tu primera llamada a la API de Claude en 10 minutos" · [QR]
+🎬 **Vídeo 11.1** — "Tu primera llamada a la API de Claude en 10 minutos" · *en la zona de lectores*
 
 ---
 

@@ -13,7 +13,7 @@ Tres preguntas por capítulo para comprobar que has entendido lo esencial. Las r
 **Capítulo 2 — Modelos**
 
 1. ¿Qué modelo usarías para clasificar 10.000 comentarios y por qué?
-2. ¿Cuándo merece la pena el pensamiento extendido?
+2. ¿Cuándo merece la pena subir el nivel de esfuerzo?
 3. ¿Qué es un "banco de pruebas" personal y para qué sirve?
 
 **Capítulo 3 — Superficies**

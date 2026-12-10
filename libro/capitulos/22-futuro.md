@@ -2,7 +2,7 @@
 
 > **En este capítulo:** cómo seguir aprendiendo cuando todo cambia cada mes, qué tendencias marcarán 2027 y las habilidades que seguirán valiendo pase lo que pase.
 
-🎬 **Vídeo 22.1** — "Qué viene en IA y cómo prepararte" · [QR]
+🎬 **Vídeo 22.1** — "Qué viene en IA y cómo prepararte" · *en la zona de lectores*
 
 ---
 
@@ -104,4 +104,3 @@ Este libro no te ha enseñado a sustituirte por Claude. Te ha enseñado a multip
 
 Si has llegado hasta aquí y has hecho los casos prácticos, ya no usas Claude como la mayoría. Lo usas como un equipo. El siguiente paso es tuyo: elige una tarea de tu semana que todavía haces a mano y conviértela, hoy, en un sistema.
 
-✍️ **TU EXPERIENCIA** — *Mensaje personal de cierre y cómo contactar contigo / unirse a la comunidad.*

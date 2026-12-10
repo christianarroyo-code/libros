@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** cómo llevar Claude de "lo usan tres personas por su cuenta" a "es parte de cómo trabajamos": elección de plan, gobernanza, formación, casos por departamento, medición del retorno y gestión del cambio.
 
-🎬 **Vídeo 20.1** — "Cómo implantar IA en un equipo sin que fracase" · [QR]
+🎬 **Vídeo 20.1** — "Cómo implantar IA en un equipo sin que fracase" · *en la zona de lectores*
 
 ---
 
@@ -193,8 +193,6 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 - El miedo inicial ("¿nos va a sustituir?") se disipó cuando el tiempo ahorrado se dedicó a asesoramiento de más valor, que además se factura mejor.
 - La Skill de revisión documental fue la más valorada: convirtió el conocimiento de los técnicos más veteranos en un procedimiento que todos aplican igual.
 - La verificación de normativa nunca se delega: está escrita en la política y en cada Skill.
-
-✍️ **TU EXPERIENCIA** — *Si has implantado IA en una empresa (la tuya o la de un cliente), cuenta qué funcionó y qué no.*
 
 ## 20.13 Resumen
 - Las implantaciones fracasan por formación genérica, miedo, falta de reglas y falta de responsable.

@@ -1,8 +1,3 @@
-# Dominar Claude
-## Guía definitiva para trabajar con IA en 2027: prompting, Skills, agentes, automatización y casos reales
-
----
-
 ## Índice
 
 **Cómo usar este libro** — itinerarios de lectura, iconos, vídeos y recursos descargables

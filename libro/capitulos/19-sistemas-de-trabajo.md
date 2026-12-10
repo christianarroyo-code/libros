@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** a combinar todo lo visto (prompts, Projects, Skills, conectores, agentes) en un sistema personal o de equipo que trabaje por ti, con un plan de implantación de 30 días.
 
-🎬 **Vídeo 19.1** — "Mi sistema completo con Claude, por dentro" · [QR]
+🎬 **Vídeo 19.1** — "Mi sistema completo con Claude, por dentro" · *en la zona de lectores*
 
 ---
 
@@ -197,4 +197,3 @@ Empieza solo por la capa de preferencias y un Project. Son 30 minutos y ya notar
 - Implanta en 30 días y revisa cada mes.
 - Documenta tu sistema: es un activo.
 
-✍️ **TU EXPERIENCIA** — *Tu sistema completo, con capturas.*

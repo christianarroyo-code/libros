@@ -2,8 +2,8 @@
 
 > **En este capítulo aprenderás:** qué es el Model Context Protocol, cómo conectar Claude a Gmail, Calendar, Drive, Notion, tu CRM y cientos de herramientas más, y los casos de uso que cambian tu día a día.
 
-🎬 **Vídeo 8.1** — "Conecta Claude a tu correo, calendario y documentos" · [QR]
-🎬 **Vídeo 8.2** — "Conectores avanzados: CRM, analítica y tu web" · [QR]
+🎬 **Vídeo 8.1** — "Conecta Claude a tu correo, calendario y documentos" · *en la zona de lectores*
+🎬 **Vídeo 8.2** — "Conectores avanzados: CRM, analítica y tu web" · *en la zona de lectores*
 
 ---
 

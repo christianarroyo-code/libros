@@ -2,7 +2,7 @@
 
 > **En este capítulo:** casos para aprender cualquier cosa más rápido, enseñar mejor, investigar con rigor y escribir textos largos (incluido un libro) con Claude como editor.
 
-🎬 **Vídeo 15.1** — "Aprende cualquier tema en una semana con Claude como tutor" · [QR]
+🎬 **Vídeo 15.1** — "Aprende cualquier tema en una semana con Claude como tutor" · *en la zona de lectores*
 
 ---
 
@@ -167,4 +167,3 @@ La voz, las decisiones y lo que quieres decir son tuyos. Los textos más interes
 ### El método del "borrador sucio"
 Si te bloqueas: dicta o escribe sin parar lo que quieres decir, desordenado, durante 10 minutos. Pásaselo a Claude: *"Esto es mi borrador sucio. Ordénalo manteniendo mis palabras y mis ideas todo lo posible. No añadas ideas nuevas; marca con [?] lo que no se entienda."* Así el texto sigue siendo tuyo.
 
-✍️ **TU EXPERIENCIA** — *Cómo has usado Claude para aprender algo nuevo o para escribir este libro.*

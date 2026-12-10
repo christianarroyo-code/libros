@@ -2,9 +2,9 @@
 
 > **En este capítulo aprenderás:** qué es Claude Code, cómo instalarlo y usarlo (aunque no seas programador), los archivos CLAUDE.md, comandos, subagentes, hooks, plugins y los flujos de trabajo de los usuarios avanzados.
 
-🎬 **Vídeo 9.1** — "Claude Code para no programadores: tu primera hora" · [QR]
-🎬 **Vídeo 9.2** — "Claude Code avanzado: CLAUDE.md, subagentes y hooks" · [QR]
-🎬 **Vídeo 9.3** — "Construyo una web completa con Claude Code de cero a publicada" · [QR]
+🎬 **Vídeo 9.1** — "Claude Code para no programadores: tu primera hora" · *en la zona de lectores*
+🎬 **Vídeo 9.2** — "Claude Code avanzado: CLAUDE.md, subagentes y hooks" · *en la zona de lectores*
+🎬 **Vídeo 9.3** — "Construyo una web completa con Claude Code de cero a publicada" · *en la zona de lectores*
 
 ---
 

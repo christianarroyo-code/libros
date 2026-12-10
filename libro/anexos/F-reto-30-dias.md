@@ -7,7 +7,7 @@ Un ejercicio al día, de 15 a 30 minutos. Al terminar tendrás tu sistema comple
 - [ ] **Día 1 — Preferencias.** Configura tus preferencias de perfil con la plantilla del Anexo C.1. Haz tres preguntas de tu trabajo y comprueba que el tono y el formato han cambiado.
 - [ ] **Día 2 — El becario brillante.** Toma tus tres prompts más usados. Pásales la prueba del becario brillante (cap. 4.1) y reescríbelos con CLARO.
 - [ ] **Día 3 — Que te pregunte.** Elige una tarea compleja y pide: "Antes de empezar, hazme las preguntas que necesites". Compara con lo que obtendrías sin preguntas.
-- [ ] **Día 4 — Modelos.** Ejecuta una tarea difícil con dos modelos y con y sin pensamiento extendido (caso 2.1). Anota tu conclusión.
+- [ ] **Día 4 — Modelos.** Ejecuta una tarea difícil con dos modelos y con esfuerzo bajo y alto (caso 2.1). Anota tu conclusión.
 - [ ] **Día 5 — Documentos.** Sube un documento largo de tu trabajo y aplica la técnica de las citas (cap. 5.1). Haz tres preguntas sobre él.
 - [ ] **Día 6 — Tu primer Project.** Crea el Project más importante de tu trabajo (marca, cliente principal o área) con instrucciones y 3–5 documentos limpios.
 - [ ] **Día 7 — Revisión.** ¿Qué ha cambiado esta semana? Guarda tus mejores prompts en un documento "Mi biblioteca".

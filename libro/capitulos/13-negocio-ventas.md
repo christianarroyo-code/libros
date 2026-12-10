@@ -2,7 +2,7 @@
 
 > **En este capítulo:** casos prácticos para validar ideas, planificar, vender, negociar, gestionar finanzas y operar un negocio con Claude como consejero.
 
-🎬 **Vídeo 13.1** — "Valida una idea de negocio en una hora con Claude" · [QR]
+🎬 **Vídeo 13.1** — "Valida una idea de negocio en una hora con Claude" · *en la zona de lectores*
 
 ---
 
@@ -250,4 +250,3 @@ Un esquema de Projects y Skills para un negocio pequeño:
 | Finanzas | "Números" | informe-mensual | Hoja de facturación |
 | Clientes | "Soporte" | respuesta-resenas | Correo, helpdesk |
 
-✍️ **TU EXPERIENCIA** — *Una decisión de negocio real en la que Claude te ayudó a pensar mejor.*

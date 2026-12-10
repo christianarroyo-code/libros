@@ -40,7 +40,7 @@
 
 **Modo plan** — Modo de Claude Code en el que investiga y propone sin modificar nada.
 
-**Pensamiento extendido** — Capacidad del modelo de razonar antes de responder.
+**Pensamiento extendido / razonamiento adaptativo** — Capacidad del modelo de razonar antes de responder. En los modelos actuales es adaptativo (el modelo decide cuánto pensar) y se regula con el **nivel de esfuerzo**.
 
 **Plugin** — Paquete instalable con Skills, comandos, subagentes, hooks y servidores MCP.
 

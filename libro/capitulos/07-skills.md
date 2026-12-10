@@ -2,8 +2,8 @@
 
 > **En este capítulo aprenderás:** qué son las Skills, cómo funcionan por dentro, cómo crear las tuyas paso a paso, y las buenas prácticas para que Claude las use en el momento justo.
 
-🎬 **Vídeo 7.1** — "Crea tu primera Skill en 10 minutos (sin programar)" · [QR]
-🎬 **Vídeo 7.2** — "Skills avanzadas: scripts, plantillas y recursos" · [QR]
+🎬 **Vídeo 7.1** — "Crea tu primera Skill en 10 minutos (sin programar)" · *en la zona de lectores*
+🎬 **Vídeo 7.2** — "Skills avanzadas: scripts, plantillas y recursos" · *en la zona de lectores*
 
 ---
 
@@ -139,8 +139,6 @@ Una Skill puede incluir instrucciones y código que Claude ejecutará. **Instala
 🧪 **Caso práctico 7.1 — Tu primera Skill**
 
 Toma el prompt que más repites (del caso 4.1). Sigue el proceso de la sección 7.6. Instálala. Úsala durante una semana y anota qué ajustarías. Haz la versión 2.
-
-✍️ **TU EXPERIENCIA** — *Qué Skill te ha ahorrado más tiempo y cuánto.*
 
 ## 7.10 Taller: construimos una Skill completa paso a paso
 

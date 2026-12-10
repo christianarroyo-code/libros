@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** qué es realmente Claude, cómo "piensa" un modelo de lenguaje, qué lo diferencia de otros asistentes, y el cambio de mentalidad que separa a quien lo usa como buscador de quien lo usa como equipo.
 
-🎬 **Vídeo 1.1** — "Claude en 5 minutos: lo que nadie te explica al empezar" · [QR]
+🎬 **Vídeo 1.1** — "Claude en 5 minutos: lo que nadie te explica al empezar" · *en la zona de lectores*
 
 ---
 
@@ -28,9 +28,9 @@ Un modelo de lenguaje se entrena con enormes cantidades de texto para predecir q
 
 ### Idea 2: la ventana de contexto es su memoria de trabajo
 
-Todo lo que Claude "ve" en una conversación —tus mensajes, sus respuestas, los archivos que subes, las instrucciones del Project— cabe en lo que se llama **ventana de contexto**. Se mide en *tokens* (fragmentos de palabra; en español, una palabra son aproximadamente 1,3–1,5 tokens).
+Todo lo que Claude "ve" en una conversación —tus mensajes, sus respuestas, los archivos que subes, las instrucciones del Project— cabe en lo que se llama **ventana de contexto**. Se mide en *tokens* (fragmentos de palabra; con los modelos actuales, una palabra en español son unos 2 tokens de media).
 
-Las ventanas de contexto de Claude son muy grandes: caben libros enteros, bases de código o decenas de documentos. ⚠️ **VERIFICAR** el tamaño vigente según modelo y plan en la documentación oficial antes de publicar.
+Las ventanas de contexto de Claude son muy grandes: en los modelos actuales, **1 millón de tokens**, del orden de 1.500 páginas en español. Caben libros enteros, bases de código o decenas de documentos. 📅 El tamaño disponible puede variar según el plan y la superficie; la cifra vigente está en la documentación oficial.
 
 **Consecuencias prácticas:**
 
@@ -56,10 +56,10 @@ Sin entrar en comparativas que caducan en semanas, hay rasgos que han sido consi
 
 1. **Escritura natural y matizada.** Es especialmente fuerte en redacción larga, tono y estilo. Por eso es una herramienta favorita de escritores, marketers y comunicadores.
 2. **Seguir instrucciones complejas.** Responde muy bien a instrucciones largas y estructuradas, con muchas restricciones a la vez.
-3. **Programación y trabajo agéntico.** Claude es una referencia en tareas de programación y en trabajar de forma autónoma durante largos periodos (capítulos 9 y 10).
+3. **Programación y trabajo agéntico** (trabajar como un agente: encadenar pasos y usar herramientas por su cuenta). Claude es una referencia en tareas de programación y en trabajar de forma autónoma durante largos periodos (capítulos 9 y 10).
 4. **Documentos largos.** Analizar contratos, informes o libros completos de una sola vez.
 5. **Carácter.** Anthropic ha cuidado deliberadamente su personalidad: curioso, directo, honesto cuando no está de acuerdo contigo. Esto es útil: un asistente que siempre te da la razón no te sirve.
-6. **Ecosistema abierto.** Anthropic creó el **Model Context Protocol (MCP)**, el estándar abierto para conectar IAs con herramientas, y el formato de **Skills**. Ambos los veremos a fondo.
+6. **Ecosistema abierto.** Anthropic creó el **Model Context Protocol (MCP)**, el estándar abierto para conectar IAs con herramientas (hoy gestionado por una fundación independiente), y el formato de **Skills**. Ambos los veremos a fondo.
 
 ## 1.4 El cambio de mentalidad: de pregunta a delegación
 
@@ -85,8 +85,6 @@ Elige una tarea que hagas cada semana y que te lleve más de 30 minutos (un info
 
 Ahora abre Claude y pégale esas cuatro respuestas, más el material necesario, y pídele la tarea. Compara el resultado con lo que obtendrías con una frase. Esta diferencia es el corazón de este libro.
 
-✍️ **TU EXPERIENCIA** — *Cuenta aquí el momento en que pasaste de usar Claude como buscador a usarlo como colaborador. ¿Qué tarea fue? ¿Cuánto tiempo te ahorró?*
-
 ## 1.5 Lo que Claude no es
 
 - **No es una fuente de verdad.** Es un razonador muy capaz que puede equivocarse. Tú sigues siendo responsable de lo que publicas o decides.
@@ -104,12 +102,14 @@ Entender la evolución de Claude te ayuda a anticipar hacia dónde va, y a no so
 | 2024 | Familia Claude 3 (Haiku, Sonnet, Opus) y después Claude 3.5 Sonnet | Nace el esquema de tres tamaños; Claude se sitúa entre los mejores modelos |
 | 2024 | Artifacts y Projects | Claude deja de ser solo chat: crea cosas y trabaja con contexto persistente |
 | 2024 | Uso del ordenador (*computer use*) y Model Context Protocol (MCP) | Claude empieza a actuar sobre herramientas |
-| 2025 | Claude 3.7 Sonnet con razonamiento y primera versión de Claude Code | Llega el pensamiento extendido y el agente de programación |
+| 2025 | Claude 3.7 Sonnet con razonamiento y primera versión de Claude Code | Llega el razonamiento visible y el agente de programación |
 | 2025 | Claude 4 y sus sucesores (4.1, 4.5) | Salto en programación y trabajo autónomo de larga duración |
 | 2025 | Skills | El conocimiento empaquetado y reutilizable |
-| 2026 | Generación Claude 5 | ⚠️ **VERIFICAR** hitos concretos del año antes de publicar |
+| 2025 | MCP pasa a la Agentic AI Foundation (Linux Foundation) | El estándar deja de depender de una sola empresa |
+| 2026 | Claude Opus 4.6 y 4.7; después la generación Claude 5: Fable 5 y Sonnet 5 (junio), Opus 5 (julio), Opus 5.5 y Sonnet 5.5 (septiembre), Haiku 5.5 (octubre) y Fable 5.2 (noviembre) | Modelos más capaces y más baratos; contexto de 1M en toda la familia |
+| 2026 | Claude Cowork y Claude in Chrome integrado en Cowork | El agente llega a quien no programa: trabaja con tus archivos y tu navegador |
 
-⚠️ **VERIFICAR** fechas exactas en el historial oficial de Anthropic antes de imprimir.
+📅 Fechas aproximadas por meses; el historial completo está en anthropic.com/news.
 
 La tendencia es clarísima: **de responder a actuar**. En 2023 Claude contestaba preguntas. En 2027 ejecuta proyectos de horas, conectado a tus herramientas, siguiendo tus procedimientos. Todo este libro está construido sobre esa tendencia.
 
@@ -117,16 +117,16 @@ La tendencia es clarísima: **de responder a actuar**. En 2023 Claude contestaba
 
 Los tokens aparecen en límites de uso, precios de la API y tamaño de contexto, así que merece la pena verlos de cerca.
 
-La frase *"Claude es un asistente extraordinariamente útil"* se divide internamente en fragmentos parecidos a estos: `Cla` `ude` ` es` ` un` ` asist` `ente` ` extra` `ordin` `ariamente` ` útil`. Palabras comunes ocupan un token; palabras largas o raras, varios. El español consume algo más de tokens que el inglés para decir lo mismo.
+La frase *"Claude es un asistente extraordinariamente útil"* se divide internamente en fragmentos parecidos a estos: `Cla` `ude` ` es` ` un` ` asist` `ente` ` extra` `ordin` `ariamente` ` útil`. Palabras comunes ocupan un token; palabras largas o raras, varios. El español consume algo más de tokens que el inglés para decir lo mismo, y los modelos actuales dividen el texto en algo más de fragmentos que los de 2024.
 
-Referencias prácticas (aproximadas):
+Referencias prácticas (aproximadas, modelos de 2026):
 
 | Contenido | Tokens aproximados |
 |---|---|
-| Un email de 150 palabras | ~200–250 |
-| Una página de libro | ~400–500 |
-| Un PDF de 50 páginas | ~25.000 |
-| Una novela de 300 páginas | ~150.000 |
+| Un correo de 150 palabras | ~300 |
+| Una página de libro | ~600–700 |
+| Un PDF de 50 páginas | ~35.000 |
+| Una novela de 300 páginas | ~200.000 |
 | Una imagen | Depende de la resolución; del orden de cientos a pocos miles |
 
 **Por qué te importa:**
@@ -167,7 +167,7 @@ Para que veas a dónde lleva este libro, así es un día típico de una consulto
 - **16:00** — Trabajo de fondo, el que no delega: estrategia y relación con clientes. Usa Claude como sparring: "¿Qué estoy pasando por alto en este plan?".
 - **18:00** — Su agente de reciclaje de contenido ha convertido el webinar de ayer en un artículo, cinco posts y una newsletter. Los revisa, añade dos anécdotas propias y los programa.
 
-Lo importante: **ella sigue decidiendo, revisando y aportando criterio**. Lo que ha delegado es lo repetitivo, lo que tiene un procedimiento claro. ✍️ **TU EXPERIENCIA** — *Sustituye o complementa este ejemplo con tu propio día real.*
+Lo importante: **ella sigue decidiendo, revisando y aportando criterio**. Lo que ha delegado es lo repetitivo, lo que tiene un procedimiento claro.
 
 ## 1.10 Preguntas frecuentes
 

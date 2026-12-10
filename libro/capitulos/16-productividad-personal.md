@@ -2,7 +2,7 @@
 
 > **En este capítulo:** casos prácticos para organizar tu semana, gestionar el correo, tomar decisiones, cuidar tu economía doméstica, viajes, salud y trámites.
 
-🎬 **Vídeo 16.1** — "Mi semana con Claude: rutinas que me ahorran 5 horas" · [QR]
+🎬 **Vídeo 16.1** — "Mi semana con Claude: rutinas que me ahorran 5 horas" · *en la zona de lectores*
 
 ---
 
@@ -182,4 +182,3 @@ Activa un estilo personalizado a partir de tus mejores textos y pide, para cada 
 | Final del día | "Qué dejo cerrado, qué queda para mañana" | 5 min |
 | Viernes | Revisión semanal | 20 min |
 
-✍️ **TU EXPERIENCIA** — *Tu rutina diaria real con Claude.*

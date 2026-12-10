@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** a estructurar prompts largos con etiquetas, usar ejemplos de forma profesional, encadenar tareas, hacer que Claude se autoevalúe, controlar el formato y escribir prompts de sistema.
 
-🎬 **Vídeo 5.1** — "Prompts de nivel profesional: etiquetas, cadenas y autoevaluación" · [QR]
+🎬 **Vídeo 5.1** — "Prompts de nivel profesional: etiquetas, cadenas y autoevaluación" · *en la zona de lectores*
 
 ---
 
@@ -267,7 +267,7 @@ Algunas estructuras que funcionan especialmente bien:
 
 ## 5.12 Pensamiento guiado
 
-Además del pensamiento extendido automático, puedes guiar *cómo* piensa Claude:
+Además del razonamiento automático del modelo, puedes guiar *cómo* piensa Claude:
 
 > Antes de responder, en un bloque <razonamiento>:
 > 1. Identifica qué me preocupa realmente detrás de la pregunta.
@@ -276,7 +276,7 @@ Además del pensamiento extendido automático, puedes guiar *cómo* piensa Claud
 > 4. Elige y justifica.
 > Después, en <respuesta>, dame solo la conclusión y los pasos.
 
-Útil cuando quieres revisar el razonamiento o cuando la respuesta final debe ser corta pero bien fundamentada. Con el pensamiento extendido activado, instrucciones de alto nivel ("piensa a fondo en los riesgos antes de responder") suelen funcionar mejor que guiones paso a paso muy rígidos.
+Útil cuando quieres revisar el razonamiento o cuando la respuesta final debe ser corta pero bien fundamentada. Con los modelos actuales, que ya razonan por su cuenta, instrucciones de alto nivel ("piensa a fondo en los riesgos antes de responder") suelen funcionar mejor que guiones paso a paso muy rígidos.
 
 ## 5.13 Prompts largos: cómo mantenerlos legibles
 

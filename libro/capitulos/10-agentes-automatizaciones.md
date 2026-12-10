@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** qué es un agente de verdad, cómo diseñar automatizaciones con Claude (tareas programadas, flujos con herramientas no-code, Agent SDK) y cómo hacer que funcionen de forma fiable.
 
-🎬 **Vídeo 10.1** — "Tu primer agente: tareas que se hacen solas cada lunes" · [QR]
+🎬 **Vídeo 10.1** — "Tu primer agente: tareas que se hacen solas cada lunes" · *en la zona de lectores*
 
 ---
 
@@ -106,8 +106,6 @@ Para trabajos grandes, un agente "orquestador" reparte tareas entre agentes espe
 🧪 **Caso práctico 10.1 — Tu primer agente**
 
 Elige la receta 1 o 4. Rellena el lienzo del agente (10.3). Implántala con la herramienta más sencilla que tengas disponible. Déjala funcionando dos semanas en modo "solo borradores". Evalúa.
-
-✍️ **TU EXPERIENCIA** — *Tu automatización favorita, cuánto tiempo ahorra a la semana y qué fallos tuvo al principio.*
 
 ## 10.8 Ejemplo completo: el clasificador de leads paso a paso
 

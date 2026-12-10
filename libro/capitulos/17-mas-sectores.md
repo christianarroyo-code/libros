@@ -2,7 +2,7 @@
 
 > **En este capítulo:** casos prácticos para profesiones y sectores concretos, con sus precauciones específicas. Lee el de tu sector y, después, ojea los demás: muchas ideas se trasladan.
 
-🎬 **Vídeo 17.1** — "Claude en tu sector: 10 casos en 15 minutos" · [QR]
+🎬 **Vídeo 17.1** — "Claude en tu sector: 10 casos en 15 minutos" · *en la zona de lectores*
 
 ---
 
@@ -184,4 +184,3 @@ Procesado de facturas de proveedores (caso 9.13), seguimiento de cobros, recorda
 | RR. HH. | Nada de decisiones automatizadas sobre personas |
 | Sector público | Transparencia y lenguaje claro |
 
-✍️ **TU EXPERIENCIA** — *Si tu público es de un sector concreto, amplía su apartado con un caso real o una entrevista a un profesional de ese sector.*

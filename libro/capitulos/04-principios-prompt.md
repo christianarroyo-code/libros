@@ -2,7 +2,7 @@
 
 > **En este capítulo aprenderás:** el método CLARO para escribir instrucciones que funcionan, los errores que arruinan la mayoría de prompts y cómo iterar hasta el resultado perfecto.
 
-🎬 **Vídeo 4.1** — "El mismo prompt, mal y bien: antes y después en directo" · [QR]
+🎬 **Vídeo 4.1** — "El mismo prompt, mal y bien: antes y después en directo" · *en la zona de lectores*
 
 ---
 
