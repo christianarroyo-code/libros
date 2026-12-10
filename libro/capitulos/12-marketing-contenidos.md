@@ -141,6 +141,128 @@ Formato en dos columnas: lo que se dice | lo que se ve en pantalla.
 Lenguaje oral, frases cortas.
 ```
 
+## Caso 12.13 — Ejemplo de resultado: de prompt pobre a post que funciona
+
+**Prompt pobre:** *"Post de LinkedIn sobre productividad."*
+
+**Resultado típico:**
+> En el mundo actual, la productividad es fundamental para el éxito. 🚀 Aquí tienes 5 consejos clave para llevar tu productividad al siguiente nivel: 1. Prioriza tus tareas 2. Elimina distracciones 3. Toma descansos 4. Usa herramientas digitales 5. Cuida tu salud. ¿Cuál es tu consejo favorito? 👇 #productividad #éxito #motivación
+
+Genérico, intercambiable, con todas las señales de texto automático.
+
+**Prompt con contexto (dentro del Project de marca):**
+> Post sobre la decisión que tomé hace 6 meses: dejar de mirar el correo antes de las 11:00. Datos: he pasado de entregar 2 propuestas por semana a 4. Lo más difícil fue la primera semana (ansiedad, miedo a perder un cliente; no pasó nada). Un cliente me dijo que valoraba que le respondiera con más calma. Público: consultores y freelancers.
+
+**Resultado:**
+> Hace seis meses dejé de abrir el correo antes de las 11.
+>
+> La primera semana fue incómoda. Abría el portátil y la mano se me iba sola a la bandeja de entrada. Estaba convencida de que algún cliente iba a enfadarse.
+>
+> No se enfadó nadie.
+>
+> Lo que sí pasó: he pasado de entregar dos propuestas a la semana a cuatro. Las primeras tres horas del día, sin interrupciones, valen más que el resto de la jornada.
+>
+> Y algo que no esperaba. Un cliente me dijo hace poco: "Me gusta que tus respuestas lleguen pensadas, no a la carrera".
+>
+> No te digo que hagas lo mismo. Te pregunto: ¿cuál es la primera cosa que haces al empezar el día, y la elegiste tú?
+
+La diferencia no es el modelo: es **la experiencia real que solo tú tienes**.
+
+## Caso 12.14 — Manual de voz de marca en una hora
+
+```text
+Voy a construir el manual de voz de mi marca. Te paso:
+<textos_que_me_gustan>[5–10 textos propios que representen bien la marca]</textos_que_me_gustan>
+<textos_que_no>[2–3 textos que NO suenan a nosotros, de competidores o antiguos]</textos_que_no>
+<marca>[qué vendemos, a quién, valores]</marca>
+
+Analiza las diferencias y crea un manual con: personalidad (4 rasgos
+con "somos X pero no Y"), vocabulario que usamos y que evitamos,
+longitud y ritmo de frases, uso de humor, emojis y tecnicismos,
+ejemplos de "así sí / así no" para post, email y respuesta a cliente,
+y una checklist de 8 puntos para revisar cualquier texto.
+```
+
+Súbelo a tu Project de marca. Es el documento más rentable que tendrás.
+
+## Caso 12.15 — Newsletter semanal sin bloqueo
+
+Sistema en tres pasos:
+1. Durante la semana, guarda en un Project "Newsletter" enlaces, ideas y notas de voz.
+2. El jueves: *"Con el material de esta semana, propón 3 enfoques para la newsletter, cada uno con asunto y estructura."*
+3. Eliges y pides la redacción con tu manual de voz. Añades tu opinión personal en el párrafo central. Revisas con la Skill humanizar-texto.
+
+💡 Pide siempre 5 asuntos y 3 preheaders. Pruébalos en A/B si tu herramienta lo permite.
+
+## Caso 12.16 — Carrusel para Instagram o LinkedIn
+
+```text
+Carrusel de 8 diapositivas sobre [tema] para [público].
+Diapositiva 1: gancho que obligue a deslizar (máx. 8 palabras).
+2–7: una idea por diapositiva, máx. 25 palabras, con ejemplo concreto.
+8: resumen + CTA.
+Para cada diapositiva indica también: sugerencia visual (icono, foto,
+gráfico) y el texto del pie de la publicación (máx. 150 palabras).
+```
+
+Después, si quieres el diseño: pide un Artifact con las 8 diapositivas en formato cuadrado con tus colores, o usa una herramienta de diseño con integración.
+
+## Caso 12.17 — Calendario editorial con fechas clave
+
+```text
+Calendario editorial de [mes] para [negocio] en [país].
+Incluye fechas relevantes para mi sector (comerciales, festivos,
+días internacionales que tengan sentido para mi marca, no todos).
+Tabla: fecha | canal | formato | tema | objetivo | CTA.
+Máximo [n] publicaciones por semana. Marca las 3 piezas más
+importantes del mes.
+```
+
+⚠️ Verifica las fechas: Claude puede equivocarse con días internacionales o festivos locales.
+
+## Caso 12.18 — Briefing creativo para diseñadores o agencias
+
+```text
+Redacta un briefing creativo para [campaña]: antecedentes, objetivo
+medible, público (con insight), mensaje principal en una frase,
+tono, entregables con formatos y medidas, mandatorios, lo que NO
+queremos, referencias, calendario y presupuesto orientativo.
+Máximo 2 páginas. Al final, 5 preguntas que el creativo probablemente
+nos hará, ya respondidas.
+```
+
+## Caso 12.19 — Estudio rápido de posicionamiento
+
+```text
+Busca en la web cómo se presentan [5 competidores]: titular de su web,
+promesa, a quién se dirigen, precio visible, tono.
+Haz un mapa de posicionamiento en dos ejes que tú propongas.
+Identifica el espacio vacío y propón 3 posicionamientos posibles
+para mí, con un titular para cada uno.
+```
+
+## Caso 12.20 — Responder comentarios y mensajes a escala
+
+Con un Project de comunidad y tu manual de voz:
+```text
+Aquí tienes 25 comentarios de mi último post. Clasifícalos:
+pregunta, elogio, crítica, spam, oportunidad de venta. Redacta
+respuesta para todos menos spam. En oportunidades de venta,
+invita a escribir por privado sin ser insistente.
+```
+
+## Flujo de trabajo semanal de un creador de contenido con Claude
+
+| Día | Tarea | Tiempo |
+|---|---|---|
+| Lunes | Revisar métricas de la semana anterior (caso 12.10) y decidir temas | 30 min |
+| Martes | Grabar el contenido largo (vídeo/podcast) — trabajo humano | 1–2 h |
+| Miércoles | Reciclaje con la Skill (caso 12.9) y revisión | 1 h |
+| Jueves | Newsletter (caso 12.15) | 45 min |
+| Viernes | Programar todo y responder comunidad (caso 12.20) | 45 min |
+
+Unas 5 horas a la semana para una presencia constante en varios canales. Lo que no se delega: tu experiencia, tu opinión y el contenido largo original.
+
 ## Lo que Claude no debe hacer por ti en marketing
 - Inventar testimonios, cifras o casos de éxito. Nunca.
 - Publicar sin revisión humana.

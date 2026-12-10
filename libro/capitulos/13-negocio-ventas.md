@@ -112,4 +112,108 @@ Que cada uno argumente, que debatan entre ellos, y cierra con
 una síntesis y recomendación.
 ```
 
+## Caso 13.13 — Ejemplo desarrollado: validar un servicio nuevo
+
+**Situación:** Carmen tiene una gestoría con 120 clientes autónomos. Se plantea lanzar "Gestoría + asesor financiero": además de los impuestos, una revisión trimestral de finanzas personales y del negocio, por 40 € más al mes.
+
+**Paso 1 — Suposiciones críticas** (prompt del caso 13.1). Claude identifica:
+1. Los autónomos perciben un problema de gestión financiera (no solo fiscal).
+2. Están dispuestos a pagar 40 € más.
+3. Carmen puede dar el servicio sin ampliar plantilla hasta 30 clientes.
+4. No canibaliza ni confunde su servicio actual.
+5. Tiene autorización y capacitación para dar ese tipo de asesoramiento. ⚠️ (Claude lo señala como riesgo regulatorio a verificar.)
+
+**Paso 2 — Experimentos baratos:**
+- Encuesta de 5 preguntas a sus 120 clientes (Claude la redacta evitando preguntas sesgadas).
+- 10 llamadas de 15 minutos con un guion de descubrimiento.
+- Página de "lista de espera" con precio visible, enviada a los clientes.
+
+**Paso 3 — Análisis de resultados:** sube las respuestas de la encuesta y las notas de las llamadas. Claude encuentra que el problema real no es "gestión financiera" sino "no sé cuánto puedo sacar del negocio cada mes sin que me falte para impuestos". Propone reformular el servicio como "Tu sueldo de autónomo: cuánto puedes pagarte cada mes sin sustos" y un precio de entrada menor.
+
+**Paso 4 — Decisión:** Carmen lanza un piloto con 15 clientes. Claude le prepara la plantilla de informe trimestral (que luego convierte en Skill).
+
+Lo que hizo Claude: estructurar, cuestionar, redactar y analizar. Lo que hizo Carmen: hablar con clientes, decidir y asumir el riesgo.
+
+## Caso 13.14 — Pitch para inversores o socios
+
+```text
+Prepara un pitch de 10 diapositivas para [proyecto] dirigido a
+[inversores ángel / banco / socio]. Para cada diapositiva: título que
+sea una afirmación (no un tema), 3 puntos máximo, qué gráfico o imagen
+iría, y lo que diría en voz alta (60 segundos). Después, simula ser un
+inversor escéptico y hazme las 10 preguntas más duras.
+```
+
+Practica las respuestas por voz con la app móvil.
+
+## Caso 13.15 — Análisis de contratos con proveedores o clientes
+
+```text
+<contrato>[...]</contrato>
+Soy [la parte que contrata / la que presta el servicio]. Analiza:
+1. Obligaciones de cada parte (tabla).
+2. Plazos, renovaciones automáticas y preaviso.
+3. Penalizaciones y limitación de responsabilidad.
+4. Cláusulas inusuales o desequilibradas en mi contra.
+5. Qué negociaría y cómo lo pediría (redacción alternativa).
+6. Preguntas para mi abogado.
+```
+
+⚠️ Útil para preparar la revisión; no sustituye el asesoramiento jurídico en contratos relevantes.
+
+## Caso 13.16 — Estudio de mercado exprés
+
+Con el modo de investigación:
+```text
+Estudio de mercado de [producto/servicio] en [zona]: tamaño estimado
+(indica fuente y método), tendencias de los últimos 2 años, principales
+competidores con precios, perfil del cliente, barreras de entrada y
+3 oportunidades. Cita fuentes; distingue datos de estimaciones.
+```
+
+## Caso 13.17 — Plan de 90 días
+
+```text
+Objetivo a 90 días: [x medible]. Recursos: [tiempo, dinero, equipo].
+Divide en 3 meses con un hito cada uno, tareas por semana, métrica
+de seguimiento semanal, y qué abandonar si a mitad de camino no se
+cumple el hito. Formato: tabla semanal.
+```
+
+Guárdalo en un Project y cada viernes: *"Esto es lo que hice esta semana: [x]. ¿Voy bien? Ajusta el plan."*
+
+## Caso 13.18 — Email comercial de seguimiento que no molesta
+
+```text
+Escribí a [cliente potencial] hace [n] días con [propuesta] y no ha
+respondido. Redacta 3 seguimientos espaciados (día 3, día 10, día 21).
+Cada uno debe aportar algo nuevo (un dato, un caso, una idea útil),
+no "¿has podido ver mi email?". El tercero cierra con elegancia
+dejando la puerta abierta. Máximo 80 palabras cada uno.
+```
+
+## Caso 13.19 — Análisis de clientes (quién te hace ganar dinero)
+
+Sube la exportación de ventas por cliente:
+```text
+Analiza mis clientes de los últimos 24 meses: facturación, margen si
+está, frecuencia, antigüedad. Segméntalos (por ejemplo, ABC o RFM).
+¿Qué porcentaje de clientes genera el 80 % de los ingresos? ¿Qué
+tienen en común los mejores? ¿Cuáles están en riesgo de irse?
+Propón una acción para cada segmento.
+```
+
+## El emprendedor con un equipo de IA
+
+Un esquema de Projects y Skills para un negocio pequeño:
+
+| Área | Project | Skills | Conectores |
+|---|---|---|---|
+| Estrategia | "Consejo" (cap. C.5) | — | Drive |
+| Ventas | "Comercial" | propuesta-comercial, investigacion-cliente | CRM, correo |
+| Marketing | "Marca" | post-linkedin, reciclaje-contenido, humanizar-texto | Redes, email marketing |
+| Operaciones | "Procesos" | SOPs como Skills | Gestor de tareas |
+| Finanzas | "Números" | informe-mensual | Hoja de facturación |
+| Clientes | "Soporte" | respuesta-resenas | Correo, helpdesk |
+
 ✍️ **TU EXPERIENCIA** — *Una decisión de negocio real en la que Claude te ayudó a pensar mejor.*
