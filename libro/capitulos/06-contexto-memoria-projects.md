@@ -101,12 +101,12 @@ Más en el capítulo 18.
 
 ## 6.7 Anatomía de un Project excelente: ejemplo completo
 
-**Project: "Clínica Fisio Norte — Comunicación"**
+**Project: "Clínica Fisiolínea — Comunicación"**
 
 **Instrucciones:**
 ```markdown
 # Rol
-Eres el responsable de comunicación de Clínica Fisio Norte, una clínica
+Eres el responsable de comunicación de Clínica Fisiolínea, una clínica
 de fisioterapia en Bilbao con 6 profesionales. Escribes posts, emails,
 respuestas a reseñas y textos para la web.
 

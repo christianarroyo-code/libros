@@ -120,6 +120,8 @@ Elige la receta 1 o 4. Rellena el lienzo del agente (10.3). Implántala con la h
 
 ## 10.8 Ejemplo completo: el clasificador de leads paso a paso
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 Vamos a construir la receta 2 con una plataforma no-code (el ejemplo es genérico; los nombres de los módulos varían entre Zapier, Make y n8n).
 
 **Situación:** una academia de inglés recibe 40–60 solicitudes de información al mes por el formulario web. La directora tarda en responder y se pierden alumnos.
@@ -130,7 +132,7 @@ Vamos a construir la receta 2 con una plataforma no-code (el ejemplo es genéric
 
 Prompt de sistema:
 ```text
-Eres el asistente de admisiones de English Corner Zaragoza. Analizas
+Eres el asistente de admisiones de Academia Puentelingua (Zaragoza). Analizas
 solicitudes de información y preparas la respuesta.
 Cursos: Kids (6–11), Teens (12–17), Adultos general, Preparación
 Cambridge B2/C1, Business English. Horarios disponibles: [lista].

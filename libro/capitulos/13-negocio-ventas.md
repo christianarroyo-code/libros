@@ -98,9 +98,9 @@ Project con políticas y catálogo + instrucciones: *"Redacta respuestas empáti
 
 ## Caso 13.11 — Contratación
 
-Oferta de empleo inclusiva y atractiva → criterios de evaluación → preguntas de entrevista por competencia → rúbrica de puntuación → plan de onboarding de 30-60-90 días.
+Oferta de empleo inclusiva y atractiva → criterios de evaluación → preguntas de entrevista por competencia → rúbrica de puntuación → plan de onboarding de 30–60–90 días.
 
-⚠️ No uses Claude para decidir por sí solo a quién contratar ni para analizar datos personales de candidatos sin base legal.
+⚠️ La rúbrica la aplica una persona. No pases currículums ni entrevistas por Claude para puntuar u ordenar candidatos: es un uso de alto riesgo según la normativa europea y tiene implicaciones de protección de datos (detalles en la sección 17.7).
 
 ## Caso 13.12 — Consejo de administración virtual
 
@@ -113,6 +113,8 @@ una síntesis y recomendación.
 ```
 
 ## Caso 13.13 — Ejemplo desarrollado: validar un servicio nuevo
+
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
 
 **Situación:** Carmen tiene una gestoría con 120 clientes autónomos. Se plantea lanzar "Gestoría + asesor financiero": además de los impuestos, una revisión trimestral de finanzas personales y del negocio, por 40 € más al mes.
 
@@ -243,7 +245,7 @@ Un esquema de Projects y Skills para un negocio pequeño:
 
 | Área | Project | Skills | Conectores |
 |---|---|---|---|
-| Estrategia | "Consejo" (cap. C.5) | — | Drive |
+| Estrategia | "Consejero de negocio" (Anexo C.5) | — | Drive |
 | Ventas | "Comercial" | propuesta-comercial, investigacion-cliente | CRM, correo |
 | Marketing | "Marca" | post-linkedin, reciclaje-contenido, humanizar-texto | Redes, email marketing |
 | Operaciones | "Procesos" | SOPs como Skills | Gestor de tareas |

@@ -176,7 +176,7 @@ Si empiezas hoy, esta es la mejor forma de invertir los primeros 60 minutos:
 - Sube una foto o captura y pide un análisis.
 - Pide un pequeño Artifact relacionado con tu trabajo.
 
-Al acabar tienes Claude configurado para ti, un espacio de trabajo con contexto y tu primer prompt guardado. Es más de lo que la mayoría de usuarios consigue en meses.
+Al acabar tienes Claude configurado para ti, un espacio de trabajo con contexto y tu primer prompt guardado. Es una base sólida sobre la que construir el resto del libro.
 
 ## 3.12 Preguntas frecuentes
 

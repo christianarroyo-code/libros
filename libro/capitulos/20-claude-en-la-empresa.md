@@ -23,14 +23,16 @@ Este capítulo es el antídoto.
 ## 20.2 Fase 0 — Decisiones previas
 
 ### Elegir el plan
-Para uso profesional con datos de la empresa, los planes de **equipo o empresa** suelen ser la opción correcta: administración centralizada, Projects compartidos, conectores corporativos, inicio de sesión único, controles de seguridad y condiciones contractuales sobre el uso de los datos. ⚠️ **VERIFICAR** características y requisitos mínimos de cada plan vigente.
+Para uso profesional con datos de la empresa, los planes de **equipo o empresa** suelen ser la opción correcta: administración centralizada, Projects compartidos, conectores corporativos, inicio de sesión único, controles de seguridad y condiciones contractuales sobre el uso de los datos (incluido el acuerdo de encargo de tratamiento). 📅 A diciembre de 2026, Team admite de 2 a 150 personas y Enterprise exige un mínimo de asientos; condiciones al día en claude.com/pricing.
 
 Si además vas a construir productos o automatizaciones, necesitarás **acceso a la API** (facturación por consumo).
 
 ### Revisar el marco legal
 - Protección de datos: base legal, información a empleados y clientes, acuerdos de tratamiento con el proveedor, evaluación de impacto si procede.
-- Normativa de IA aplicable (Reglamento Europeo de IA en la UE): identificar si algún uso previsto entra en categorías de riesgo. ⚠️ **VERIFICAR** calendario de aplicación.
-- Convenio, representación de los trabajadores y política interna, si el uso afecta a la evaluación o supervisión del trabajo.
+- Normativa de IA aplicable (Reglamento Europeo de IA en la UE): identificar si algún uso previsto entra en categorías de alto riesgo (calendario en la sección 18.6). Y una obligación que ya está en vigor: la **alfabetización en IA** de quien la usa (art. 4), que este plan cubre con la formación de la fase 2.
+- Convenio, representación de los trabajadores (derecho de información sobre algoritmos, art. 64.4.d del Estatuto de los Trabajadores) y política interna, si el uso afecta a la evaluación o supervisión del trabajo.
+- **Contratos con tus clientes:** en empresas de servicios, revisa sus cláusulas de confidencialidad y de encargo de tratamiento. Algunos prohíben expresamente meter sus datos en herramientas de terceros.
+- **Proveedor:** revisa el acuerdo de tratamiento (DPA), los subencargados, dónde se procesan los datos, cuánto se conservan, certificaciones y cómo sacarías tus datos si cambias de herramienta.
 
 ### Nombrar un responsable
 Una persona (o un pequeño grupo) con tiempo asignado para: mantener la política, la biblioteca de Skills y Projects, recoger casos de éxito y resolver dudas. Sin esto, todo lo demás se diluye.
@@ -95,11 +97,11 @@ Programa tipo para un departamento:
 
 | Sesión | Contenido | Resultado |
 |---|---|---|
-| 1 (90') | Cómo pensar en Claude + método CLARO con tareas propias | 3 prompts propios guardados |
-| 2 (90') | Projects del departamento + memoria y preferencias | Project del departamento funcionando |
-| 3 (90') | Skills del departamento: usar y crear | 1 Skill nueva por persona o por pareja |
-| 4 (60') | Conectores y seguridad | Flujo con conectores en uso |
-| Seguimiento | 30' cada dos semanas durante 2 meses | Mejora continua |
+| 1 (90 min) | Cómo pensar en Claude + método CLARO con tareas propias | 3 prompts propios guardados |
+| 2 (90 min) | Projects del departamento + memoria y preferencias | Project del departamento funcionando |
+| 3 (90 min) | Skills del departamento: usar y crear | 1 Skill nueva por persona o por pareja |
+| 4 (60 min) | Conectores y seguridad | Flujo con conectores en uso |
+| Seguimiento | 30 min cada dos semanas durante 2 meses | Mejora continua |
 
 ## 20.7 Gestionar el miedo y la resistencia
 
@@ -139,7 +141,7 @@ Coste mensual = licencias + API + horas del responsable + formación (prorratead
 Retorno = (Ahorro − Coste) / Coste
 ```
 
-Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son unas 320 horas al mes. Incluso con una estimación conservadora, el ahorro suele superar con mucho el coste de las licencias. Lo difícil no es que salgan los números: es conseguir que esas 4 horas sean reales y se aprovechen bien.
+Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son unas 320 horas al mes. Antes de dar por bueno el ahorro, descuenta el tiempo de revisión humana, la formación y las horas que de verdad se reinvierten: es la única cifra que debería convencer a dirección. Lo difícil no es que salgan los números: es conseguir que esas 4 horas sean reales y se aprovechen bien.
 
 ## 20.9 Gobernanza ligera
 
@@ -172,6 +174,8 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 
 ## 20.12 Caso: implantación en un despacho profesional de 12 personas
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 **Situación:** asesoría con 12 personas (fiscal, laboral, contable). Tres empleados usaban IA por su cuenta con cuentas personales; la dirección estaba preocupada por la confidencialidad.
 
 **Semanas 1–2.** Elección de un plan de equipo con garantías de privacidad, política de una página ("nunca datos de clientes en cuentas personales; en la cuenta corporativa, anonimizar siempre que sea posible; toda comunicación al cliente revisada por el responsable de la cuenta"). Responsable: la socia más interesada, con 3 horas semanales asignadas.
@@ -184,7 +188,7 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 - Respuestas a consultas frecuentes por email.
 - Análisis de extractos para la contabilidad (en entorno corporativo).
 
-**Resultados del piloto** (✍️ *ejemplo ilustrativo: sustituir por datos reales*): unas 5 horas semanales ahorradas por persona; errores detectados antes gracias a la checklist; clientes más satisfechos por la rapidez de respuesta.
+**Resultados del piloto** (ilustrativos): unas 5 horas semanales ahorradas por persona; errores detectados antes gracias a la checklist; clientes más satisfechos por la rapidez de respuesta.
 
 **Semanas 9–13. Despliegue** al resto del equipo con 4 sesiones de formación usando casos del propio despacho y la biblioteca de Skills creada en el piloto.
 

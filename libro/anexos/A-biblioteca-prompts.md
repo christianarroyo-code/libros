@@ -59,7 +59,7 @@
 48. Analiza estos gastos de 12 meses: categorías, recurrentes, ahorros posibles.
 49. Convierte mi explicación de [proceso] en un procedimiento operativo con checklist.
 50. Oferta de empleo para [puesto] atractiva e inclusiva + preguntas de entrevista + rúbrica.
-51. Plan de onboarding 30-60-90 días para [puesto].
+51. Plan de onboarding 30–60–90 días para [puesto].
 52. Simula un consejo de administración con 4 perfiles debatiendo [decisión].
 53. Pre-mortem: es dentro de 6 meses y [proyecto] ha fracasado. ¿Por qué? ¿Cómo evitarlo?
 54. Análisis DAFO de [negocio] con acciones concretas para cada cuadrante.
@@ -179,7 +179,7 @@
 142. Banco de 20 preguntas de examen de [tema] de dificultad graduada con soluciones explicadas.
 
 ### RR. HH. y equipos (143–146)
-143. Plan de onboarding de 30-60-90 días para [puesto] con responsables y objetivos.
+143. Plan de onboarding de 30–60–90 días para [puesto] con responsables y objetivos.
 144. Encuesta de clima laboral de 15 preguntas, anónima y sin preguntas sesgadas.
 145. Analiza estas respuestas abiertas (anonimizadas) de la encuesta: temas, tono y propuestas.
 146. Comunicado interno sobre [cambio] que explique el porqué, qué cambia y qué no.

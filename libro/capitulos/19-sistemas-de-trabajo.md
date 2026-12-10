@@ -92,6 +92,8 @@ Project del curso · Skills: guion de vídeo, reciclaje de contenido, newsletter
 
 ## 19.7 Ejemplo detallado: el sistema de una agencia de 4 personas
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 **Agencia:** marketing digital para clínicas y centros de salud privados. 4 personas, 18 clientes con cuota mensual.
 
 **Problema inicial:** el 40 % del tiempo se iba en tareas repetitivas (informes, contenido estándar, propuestas, actas) y no quedaba tiempo para estrategia ni para captar clientes.
@@ -119,7 +121,7 @@ Project del curso · Skills: guion de vídeo, reciclaje de contenido, newsletter
 - Cada lunes: resumen de estado de todos los proyectos y tareas atrasadas.
 - Tras cada reunión grabada: acta y tareas en el gestor de proyectos.
 
-**Resultados tras 4 meses** (✍️ *sustituye por datos reales si usas este caso*):
+**Resultados tras 4 meses** (ilustrativos):
 
 - Informes mensuales: de 3 h a 45 min por cliente (revisión y conclusiones).
 - Contenido mensual: de 6 h a 2,5 h por cliente.
@@ -178,7 +180,7 @@ Si trabajas solo (freelance, autónomo, profesional liberal), el sistema puede s
 | Viernes | Revisión semanal guiada y resumen de cifras | Reflexionar y ajustar |
 | Fin de mes | Facturas procesadas, informe de ingresos y cobros | Revisar con la gestoría |
 
-Con Projects, 4–6 Skills, 3–4 conectores y 2 automatizaciones tienes un sistema completo. No necesitas más para recuperar entre 5 y 10 horas semanales.
+Con Projects, 4–6 Skills, 3–4 conectores y 2 automatizaciones tienes un sistema completo. No necesitas más. Cuánto tiempo recuperes dependerá de tu trabajo: mídelo tú (sección 20.8) en lugar de fiarte de cifras genéricas.
 
 ## 19.11 Preguntas frecuentes
 
@@ -193,7 +195,7 @@ Empieza solo por la capa de preferencias y un Project. Son 30 minutos y ya notar
 
 ## 19.12 Resumen
 - Construye de abajo arriba: prompting, preferencias, Projects, Skills, conectores, agentes.
-- Audita tus tareas: repetitivas con poco criterio se automatizan; las de alto criterio, se colaboran.
+- Audita tus tareas: repetitivas con poco criterio se automatizan; en las de alto criterio, colabora con Claude.
 - Implanta en 30 días y revisa cada mes.
 - Documenta tu sistema: es un activo.
 

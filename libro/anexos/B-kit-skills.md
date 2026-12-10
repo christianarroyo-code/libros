@@ -9,12 +9,12 @@ El kit incluye 8 Skills listas para instalar (carpeta `recursos/skills/` y archi
 | acta-reunion | 16 |
 | reciclaje-contenido | 12 |
 | post-linkedin | 12 |
-| informe-mensual-cliente | 12, 18 |
+| informe-mensual-cliente | 12, 19 |
 | investigacion-cliente | 13 |
 | guion-video | 12 |
 
 ## Instalación
-1. **App de Claude:** Configuración → Skills/Capacidades → Subir Skill → elige el ZIP. ⚠️ VERIFICAR ruta de menú vigente.
+1. **App de Claude** (plan de pago, con la ejecución de código activada): en la configuración, apartado de Skills o capacidades, sube el ZIP. 📅 El nombre del menú puede cambiar con las versiones de la app.
 2. **Claude Code:** copia la carpeta en `~/.claude/skills/` o en `.claude/skills/` de tu proyecto.
 
 ## Personalización recomendada (15 minutos por Skill)

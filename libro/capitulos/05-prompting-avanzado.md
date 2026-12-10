@@ -100,7 +100,7 @@ Variante **"rúbrica":** define tú los criterios de calidad (1–10) y pide que
 ## 5.5 Controlar el formato de salida
 
 - **Plantilla literal:** dale la estructura exacta con huecos.
-- **Formatos de datos:** "Responde solo con JSON válido, sin texto adicional, con este esquema: …".
+- **Formatos de datos** (JSON es un formato de texto para datos que leen los programas; ver glosario): "Responde solo con JSON válido, sin texto adicional, con este esquema: …".
 - **Longitud:** mejor en palabras o párrafos que en "corto/largo".
 - **Estilo de escritura:** el estilo del prompt contagia la respuesta. Si escribes tu prompt en prosa, tendrás más prosa; si lo llenas de viñetas, tendrás viñetas.
 - **Prefijar el inicio:** "Empieza tu respuesta directamente con el titular, sin introducción."
@@ -132,7 +132,7 @@ Eres el asistente de contenidos de [marca]. Ayudas a [quién] a [qué].
 - Emails: asunto + cuerpo de máximo 150 palabras.
 ```
 
-🧰 **Recurso:** Plantillas de instrucciones para 10 tipos de Project (Anexo C).
+🧰 **Recurso:** Plantillas de instrucciones de Project (Anexo C: genérica, voz de marca, tutor y consejero de negocio).
 
 ## 5.7 Técnicas especiales
 

@@ -38,7 +38,7 @@ Cinco elementos. No siempre necesitas los cinco, pero cuantos más tengas, mejor
 >
 > **Aportaciones:** Motivos: hemos añadido 40 cursos nuevos este año, mentorías mensuales en directo y la app móvil. Los alumnos actuales que paguen anual antes del 28 de febrero mantienen el precio antiguo un año más.
 >
-> **Reglas:** Máximo 200 palabras. Nada de "nos vemos obligados". No pedir perdón en exceso. Un único llamado a la acción: pasarse al plan anual.
+> **Reglas:** Máximo 200 palabras. Nada de "nos vemos obligados". No pedir perdón en exceso. Una única llamada a la acción: pasarse al plan anual.
 >
 > **Output:** Tres opciones de asunto + el cuerpo del email + una versión de 2 líneas para WhatsApp.
 
@@ -73,7 +73,7 @@ Tabla con columnas X, Y, Z. JSON con estos campos. Lista de 5 puntos de máximo 
 Para trabajos grandes, mejor varios pasos: primero el esquema, luego validas, luego cada sección. Lo vemos en el capítulo 5.
 
 ### 9. Deja que pregunte
-Añade: "Antes de empezar, hazme las preguntas que necesites para hacer esto excelente". Es uno de los trucos con más retorno del libro.
+Añade: "Antes de empezar, hazme las preguntas que necesites para hacer esto excelente". Es un truco sencillo que mejora mucho los resultados.
 
 ### 10. Itera como con una persona
 El primer resultado es un borrador. Da feedback concreto: "El segundo párrafo es demasiado técnico; el cierre me encanta, mantenlo".
@@ -92,7 +92,7 @@ El primer resultado es un borrador. Da feedback concreto: "El segundo párrafo e
 
 Cuando no sabes ni cómo plantear algo:
 
-> Quiero [objetivo general]. No tengo claro cómo enfocarlo. Hazme una entrevista: pregúntame una cosa cada vez, máximo 8 preguntas, y cuando tengas suficiente información, propónme un plan.
+> Quiero [objetivo general]. No tengo claro cómo enfocarlo. Hazme una entrevista: pregúntame una cosa cada vez, máximo 8 preguntas, y cuando tengas suficiente información, proponme un plan.
 
 Claude se convierte en consultor y te ayuda a pensar. Ideal para estrategia, proyectos personales y decisiones.
 

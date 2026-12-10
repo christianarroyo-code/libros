@@ -138,7 +138,7 @@ Una Skill puede incluir instrucciones y código que Claude ejecutará. **Instala
 
 🧪 **Caso práctico 7.1 — Tu primera Skill**
 
-Toma el prompt que más repites (del caso 4.1). Sigue el proceso de la sección 7.6. Instálala. Úsala durante una semana y anota qué ajustarías. Haz la versión 2.
+Toma el prompt que más repites (del caso 4.1). Conviértelo en Skill con el proceso de la sección 7.6 e instálala. Úsala durante una semana y anota qué ajustarías. Haz la versión 2.
 
 ## 7.10 Taller: construimos una Skill completa paso a paso
 
@@ -148,7 +148,7 @@ Vamos a crear juntos una Skill real: **"respuesta-resenas"**, para responder res
 
 En un chat normal:
 
-> Tengo un restaurante de cocina vasca en Madrid ("Txoko Lavapiés"). Quiero responder reseñas de Google. Aquí tienes 6 reseñas reales (3 positivas, 2 negativas, 1 mixta) y las respuestas que escribí yo el mes pasado, que me gustaron. Ayúdame a definir cómo respondemos.
+> Tengo un restaurante de cocina vasca en Madrid ("Taberna Sarmiento Azul"). Quiero responder reseñas de Google. Aquí tienes 6 reseñas reales (3 positivas, 2 negativas, 1 mixta) y las respuestas que escribí yo el mes pasado, que me gustaron. Ayúdame a definir cómo respondemos.
 
 Iteras hasta tener respuestas que te encantan. Durante la conversación salen reglas que no habías pensado: "nunca discutir el precio", "si mencionan a un camarero por su nombre, mencionarlo en la respuesta", "en negativas, ofrecer el email del encargado, nunca descuentos públicos".
 
@@ -164,7 +164,7 @@ Claude genera algo así:
 ---
 name: respuesta-resenas
 description: Redacta respuestas a reseñas de clientes del restaurante
-  Txoko Lavapiés (Google, TripAdvisor, redes). Úsala cuando el usuario
+  Taberna Sarmiento Azul (Google, TripAdvisor, redes). Úsala cuando el usuario
   pegue una o varias reseñas o pida responder opiniones de clientes.
 ---
 
@@ -176,7 +176,7 @@ description: Redacta respuestas a reseñas de clientes del restaurante
 3. Redacta según el tipo (ver reglas) y los modelos de ejemplos.md.
 
 ## Reglas generales
-- Firma: "Iñaki y el equipo del Txoko".
+- Firma: "Iñaki y el equipo del Sarmiento".
 - Menciona algo concreto de la reseña: demuestra que la hemos leído.
 - Si nombran a alguien del equipo, nómbralo en la respuesta.
 - Máximo 70 palabras en positivas, 90 en negativas.
@@ -185,7 +185,7 @@ description: Redacta respuestas a reseñas de clientes del restaurante
 ## Negativas
 - Agradece y reconoce sin excusas largas.
 - Nunca discutas datos (precio, tiempos) en público.
-- Ofrece hablar: encargado@txokolavapies.es
+- Ofrece hablar: encargado@sarmientoazul.example
 - Nunca ofrezcas descuentos ni invitaciones en público.
 
 ## Checklist
@@ -209,7 +209,7 @@ Instala la Skill y, **en un chat nuevo sin ningún contexto**, pega una reseña 
 
 Tras una semana, anota los fallos ("en reseñas en inglés respondió en español") y actualiza: *"Responde en el idioma de la reseña"*. Versión 2.
 
-**Tiempo total:** unos 45 minutos. **Ahorro:** si respondes 20 reseñas a la semana a 5 minutos cada una, recuperas más de 6 horas al mes con mejores respuestas que antes.
+**Tiempo total:** unos 45 minutos. **Ahorro:** si respondes 20 reseñas a la semana a 5 minutos cada una, podrías recuperar unas 6 horas al mes (estimación: mide tu caso real antes y después).
 
 ## 7.11 Skills con scripts: cuándo y cómo
 

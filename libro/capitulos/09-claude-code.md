@@ -283,6 +283,8 @@ Tiempo realista: una tarde. Coste: el dominio.
 
 ## 9.14 Ejemplo completo: automatizar el trabajo administrativo
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 **Situación:** Marcos, fontanero autónomo, recibe cada mes unas 80 facturas de proveedores en PDF por email y las tiene que pasar a una hoja para su gestoría.
 
 **Sesión de Claude Code:**

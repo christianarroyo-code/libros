@@ -126,9 +126,9 @@ Este libro es, en sí mismo, un caso práctico. Proceso seguido:
 
 1. **Concepto y público** definidos antes de escribir.
 2. **Índice detallado** iterado.
-3. **Manuscrito base** capítulo a capítulo con estructura fija (objetivos, contenido, casos, resumen, checklist).
+3. **Manuscrito base** capítulo a capítulo con estructura común (introducción, contenido, casos, preguntas frecuentes y, en la mayoría, resumen y checklist).
 4. **Ampliación** con ejemplos, casos y preguntas frecuentes.
-5. **Revisión del autor**: experiencia propia en los marcadores ✍️, verificación de datos ⚠️, voz personal.
+5. **Revisión del autor**: experiencia propia, verificación de datos con fecha (📅), lectores de prueba y voz personal.
 6. **Maquetación automatizada** desde Markdown (Claude Code + Pandoc).
 7. **Multimedia**: vídeos y audiolibro adaptado.
 8. **Actualizaciones** periódicas por ser un tema que cambia rápido.
@@ -139,7 +139,7 @@ El paso 5 es el que convierte un texto correcto en un libro que merece la pena c
 
 - **Honestidad sobre el contenido:** no prometas resultados que no puedes demostrar ("gana 10.000 € al mes con IA").
 - **Testimonios reales**, nunca generados.
-- **Transparencia** sobre el uso de IA cuando el contexto o la plataforma lo exijan (algunas tiendas de libros y audiolibros piden declararlo). ⚠️ **VERIFICAR** las políticas de cada plataforma.
+- **Transparencia** sobre el uso de IA cuando el contexto o la plataforma lo exijan (algunas tiendas de libros y audiolibros piden declararlo, y el Reglamento Europeo de IA exige indicar las voces sintéticas realistas). Lee las condiciones de cada plataforma antes de subir el producto.
 - **Marcas:** no uses nombres ni logotipos de terceros de forma que parezca oficial (este libro incluye un aviso de independencia).
 - **Derechos:** no incluyas textos, imágenes o código de terceros sin licencia.
 - **Fiscalidad** de la venta de productos digitales (IVA según el país del comprador en la UE): consúltalo con tu asesor.
@@ -161,24 +161,24 @@ El paso 5 es el que convierte un texto correcto en un libro que merece la pena c
 
 Ejemplo de estructura para vender un libro como este en tu web. Pide a Claude el copy sección por sección con tu manual de voz.
 
-1. **Titular con la transformación:** de dónde a dónde lleva al lector ("De usar la IA como un buscador a tener un equipo que trabaja por ti").
+1. **Titular con el resultado concreto**, sin exagerar ("Aprende a usar Claude con método en tu trabajo diario").
 2. **Subtítulo** con el formato y lo que incluye (libro + vídeos + audiolibro + kit).
 3. **El problema** en las palabras del lector (sácalas de comentarios y preguntas reales, caso 12.1).
-4. **Por qué la mayoría no lo consigue:** prueban sin método, contenido genérico, información que caduca.
+4. **Qué suele fallar** al empezar: probar sin método, contenido genérico, información que caduca.
 5. **La solución:** el método, las cinco partes, los casos prácticos.
 6. **Qué incluye cada pack** (tabla comparativa con el pack recomendado destacado).
 7. **Muestra:** índice completo y capítulo 1 gratuito a cambio del email.
-8. **Sobre el autor:** tu experiencia real, resultados verificables.
+8. **Sobre el autor:** tu experiencia real y solo resultados que puedas demostrar.
 9. **Testimonios reales** de lectores de la preventa o del capítulo gratuito (nunca inventados).
-10. **Garantía** (por ejemplo, devolución en 14 días) y política de actualizaciones.
+10. **Condiciones claras:** política de devoluciones y de actualizaciones. Ojo: en contenido digital el derecho de desistimiento de 14 días solo se pierde si el comprador lo acepta expresamente antes de la descarga (consúltalo con tu asesor).
 11. **Preguntas frecuentes:** "¿Sirve si no sé nada de tecnología?", "¿Y si cambia Claude?", "¿En qué formato llega?", "¿Factura?".
-12. **Llamada a la acción** clara, repetida en la página.
+12. **Llamada a la acción** clara, sin cuentas atrás falsas ni escasez inventada.
 
 **Secuencia de lanzamiento sugerida:**
 
 - Semanas −4 a −2: contenido gratuito sobre el tema, capítulo 1 como lead magnet, lista de espera.
 - Semana −1: emails con historias y casos del libro, anuncio de la fecha y del precio de lanzamiento.
-- Semana 0: apertura con precio de lanzamiento y bonus por tiempo limitado (por ejemplo, sesión en directo).
+- Semana 0: apertura con precio de lanzamiento y, si quieres, un extra real (por ejemplo, una sesión en directo).
 - Semana +1: testimonios de los primeros lectores, cierre del precio de lanzamiento con fecha real.
 - Continuo: contenido derivado del libro (posts, vídeos cortos de los casos prácticos) y actualizaciones como motivo para volver a comunicar.
 
@@ -205,7 +205,7 @@ Claude te ayuda a estandarizar el servicio (plantillas de diagnóstico, Skills b
 - [ ] Plan de lanzamiento y de actualización
 - [ ] Sistema para recoger feedback
 
-## 21.10 Resumen
+## 21.12 Resumen
 - Producir es fácil; diferenciarse requiere experiencia, especificidad, calidad y confianza.
 - Valida antes de producir; lanza un mínimo vendible y mejora.
 - Claude acelera cada paso: idea, diseño, producción, empaquetado y lanzamiento.

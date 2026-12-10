@@ -37,7 +37,7 @@ Tres preguntas por capítulo para comprobar que has entendido lo esencial. Las r
 **Capítulo 6 — Contexto y Projects**
 
 1. ¿Qué tres capas de contexto existen?
-2. ¿Qué cuatro pasos sigues para preparar el conocimiento de un Project?
+2. ¿Qué seis pasos sigues para preparar el conocimiento de un Project?
 3. ¿Qué incluye un documento de relevo?
 
 **Capítulo 7 — Skills**
@@ -85,7 +85,7 @@ Tres preguntas por capítulo para comprobar que has entendido lo esencial. Las r
 **Capítulo 19 — Sistemas**
 
 1. ¿Cuáles son las capas de la pirámide del sistema, de abajo arriba?
-2. ¿Qué tareas se automatizan y cuáles se colaboran?
+2. ¿Qué tareas se automatizan y en cuáles se colabora con Claude?
 3. ¿Por qué documentar tu sistema?
 
 **Capítulo 20 — Empresa**
@@ -120,7 +120,7 @@ Tres preguntas por capítulo para comprobar que has entendido lo esencial. Las r
 
 **Cap. 5.** (1) Arriba, con la pregunta al final. (2) Que Claude los imite en exceso y los resultados sean monótonos. (3) Dividir una tarea grande en pasos validados; cada paso recibe toda la atención del modelo y detectas errores antes de que se propaguen.
 
-**Cap. 6.** (1) Preferencias de perfil, memoria y Projects. (2) Inventario, filtrar, limpiar y destilar (y nombrar bien y fechar). (3) Objetivo, contexto, decisiones, estado, pendientes, preferencias y errores a evitar.
+**Cap. 6.** (1) Preferencias de perfil, memoria y Projects. (2) Inventario, filtrar, limpiar, destilar, nombrar bien y poner fecha de revisión. (3) Objetivo, contexto, decisiones, estado, pendientes, preferencias y errores a evitar.
 
 **Cap. 7.** (1) Claude solo ve nombre y descripción, y carga el contenido cuando lo necesita; permite tener muchas Skills sin saturar el contexto. (2) Qué hace y cuándo usarla. (3) Para cálculos, conversiones de formato, validaciones y resultados que deben ser idénticos.
 

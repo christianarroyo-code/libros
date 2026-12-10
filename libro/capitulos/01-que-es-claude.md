@@ -157,6 +157,8 @@ Falso. La habilidad principal es explicar bien un trabajo. Las personas que mejo
 
 ## 1.9 Un día de trabajo con Claude (nivel 3 y 4)
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 Para que veas a dónde lleva este libro, así es un día típico de una consultora de marketing que ha aplicado todo lo que vas a aprender:
 
 - **7:45** — Mientras desayuna, abre en el móvil el briefing que su agente ha preparado: tres emails urgentes con borradores de respuesta ya escritos, dos reuniones del día con un resumen de cada cliente y una alerta: un competidor de su cliente principal ha bajado precios.

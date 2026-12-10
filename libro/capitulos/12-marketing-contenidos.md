@@ -1,12 +1,12 @@
 # Capítulo 12. Marketing, contenidos y redes sociales
 
-> **En este capítulo:** 12 casos prácticos completos, con prompts listos para usar, para estrategia, contenido, SEO, email, anuncios y análisis.
+> **En este capítulo:** 22 casos prácticos completos, con prompts listos para usar, para estrategia, contenido, SEO, email, anuncios y análisis.
 
 🎬 **Vídeo 12.1** — "Un mes de contenido en una tarde con Claude" · *en la zona de lectores*
 
 ---
 
-## 12.0 Antes de empezar: tu Project de marca
+## Antes de empezar: tu Project de marca
 
 Todo este capítulo funciona el triple de bien si has hecho el caso práctico 6.1 (Project "Voz de marca"). Hazlo primero.
 
@@ -72,7 +72,7 @@ Ejemplos de cómo escribo yo: [pega 2–3 textos tuyos].
 
 1. **Investigación:** *"Busca en la web qué responden los 5 primeros resultados para '[keyword]'. Resume qué cubren, qué les falta y qué intención de búsqueda hay detrás."*
 2. **Brief:** *"Crea un brief de artículo que supere a esos resultados: ángulo diferencial, estructura H2/H3, preguntas a responder, datos propios a incluir, enlaces internos a [mis URLs]."*
-3. **Redacción** por secciones con tu experiencia (✍️ añade datos y ejemplos propios: es lo que te diferencia de los artículos genéricos).
+3. **Redacción** por secciones con tu experiencia (añade datos y ejemplos propios: es lo que te diferencia de los artículos genéricos).
 4. **Optimización:** title, meta description, FAQ, datos estructurados.
 
 💡 **Visibilidad en buscadores de IA (GEO/AEO):** para que asistentes como Claude te citen, escribe respuestas directas al principio de cada sección, incluye datos concretos y propios, estructura clara y señales de autoría y experiencia.

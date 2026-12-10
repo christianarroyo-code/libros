@@ -145,7 +145,7 @@ de la comunidad. Después, propón un proyecto pequeño para practicar
 y revisa mi código como lo haría un experto en [nuevo].
 ```
 
-## 14.4 Un día de un desarrollador con Claude Code
+## 14.3 Un día de un desarrollador con Claude Code
 
 - **9:00** — Lee los resúmenes que dejaron por la noche las sesiones en la nube que lanzó ayer: dos PR listas para revisar, una que se atascó (con explicación del bloqueo).
 - **9:30** — Revisa las PR con ayuda de un subagente revisor. Aprueba una, pide cambios en otra.
@@ -156,7 +156,7 @@ y revisa mi código como lo haría un experto en [nuevo].
 
 Su trabajo ha cambiado: menos teclear, más especificar, revisar y decidir.
 
-## 14.3 Errores típicos
+## 14.4 Errores típicos
 - Aceptar código que no entiendes.
 - Pedir "arregla los tests" sin ver si el test o el código es el que está mal (Claude podría modificar el test para que pase: indícale que no lo haga).
 - Sesiones eternas: limpia contexto entre tareas.
@@ -215,7 +215,7 @@ Con Claude Code, personas sin formación técnica construyen webs, herramientas 
 | Webs informativas y landing pages | Aplicaciones con cuentas de usuario |
 | Scripts para tus propios archivos | Cualquier cosa que gestione pagos |
 | Paneles con datos propios | Datos personales de clientes |
-| Prototipos para validar ideas | Sistemas que otros dependan de ellos a diario |
+| Prototipos para validar ideas | Sistemas de los que otros dependen a diario |
 | Automatizaciones personales | Integraciones con sistemas críticos de la empresa |
 
 La regla: cuanto mayor es el daño posible si algo falla, más necesaria es la revisión de alguien que entienda el código.

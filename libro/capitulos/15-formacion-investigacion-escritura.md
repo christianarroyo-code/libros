@@ -6,7 +6,7 @@
 
 ---
 
-## Parte A — Aprender
+## Bloque A — Aprender
 
 ### Caso 15.1 — Tutor personal
 Project "Aprendo [tema]" con instrucciones:
@@ -46,7 +46,7 @@ fuente válida; si algo no está en ellos, dilo).
 ### Caso 15.6 — Aprender de un libro o un curso
 *"Estoy leyendo [libro]. Después de cada capítulo te contaré lo que he entendido. Hazme 3 preguntas para comprobarlo, relaciónalo con mi trabajo como [x] y propón un ejercicio para aplicarlo esta semana."*
 
-## Parte B — Enseñar
+## Bloque B — Enseñar
 
 ### Caso 15.7 — Diseñar una clase o curso
 *"Diseña una sesión de 90 minutos sobre [tema] para [alumnos]. Objetivos de aprendizaje medibles, actividad inicial que enganche, bloques con tiempos, dinámica práctica, evaluación rápida. Materiales necesarios."*
@@ -59,7 +59,7 @@ Rúbrica clara → Claude propone feedback para cada trabajo según la rúbrica 
 
 ⚠️ Revisa la política de tu centro sobre IA y protección de datos de alumnos.
 
-## Parte C — Investigar
+## Bloque C — Investigar
 
 ### Caso 15.10 — Investigación con fuentes
 Usa el modo Research o la búsqueda web:
@@ -79,7 +79,7 @@ Señala cuándo una afirmación tiene una sola fuente.
 ### Caso 15.12 — Síntesis de entrevistas o encuestas
 Sube las transcripciones: temas recurrentes, frecuencia, citas literales representativas, contradicciones, insights inesperados.
 
-## Parte D — Escribir textos largos (un libro, por ejemplo)
+## Bloque D — Escribir textos largos (un libro, por ejemplo)
 
 Este libro es un caso práctico en sí mismo. El método:
 
@@ -102,7 +102,7 @@ se aburrirá, y frases que suenan genéricas. No reescribas: señala y
 sugiere. Sé directo.
 ```
 
-## Parte E — Más casos de formación
+## Bloque E — Más casos de formación
 
 ### Caso 15.13 — Curso online completo
 Cadena de trabajo para crear un curso:
@@ -125,7 +125,7 @@ Mantén el mismo objetivo de aprendizaje.
 ### Caso 15.15 — Formación interna en empresas
 Convierte el conocimiento de la empresa en formación: *"A partir de este procedimiento interno, crea un módulo de formación de 30 minutos con explicación, 3 casos prácticos realistas, un cuestionario de 10 preguntas con explicación de cada respuesta y una guía rápida de una página."*
 
-## Parte F — Investigación rigurosa
+## Bloque F — Investigación rigurosa
 
 ### El protocolo de las tres verificaciones
 Para cualquier investigación que vayas a publicar o usar en decisiones:
@@ -148,7 +148,7 @@ Tabla final: autor, año, método, muestra, conclusión, enlace.
 ### Caso 15.17 — Diseño de una investigación propia
 Encuestas sin sesgos, guiones de entrevista, criterios de muestreo, plan de análisis. Pide: *"Revisa mi cuestionario: preguntas sesgadas, dobles, ambiguas o que inducen la respuesta. Reescríbelas."*
 
-## Parte G — Escritura larga: técnicas de autor
+## Bloque G — Escritura larga: técnicas de autor
 
 ### Mantener la coherencia en un texto largo
 - **Biblia del proyecto** en el Project: tesis central, lector ideal, glosario de términos que usas, decisiones de estilo ("decimos 'prompt', no 'instrucción'"), lista de anécdotas ya usadas (para no repetirlas).

@@ -8,7 +8,7 @@
 
 ## 17.1 Salud y bienestar (clínicas, fisioterapia, psicología, nutrición)
 
-⚠️ **Regla de oro del sector:** Claude ayuda con la parte administrativa, comunicativa y formativa. **No diagnostica ni prescribe**, y los datos de pacientes son datos especialmente protegidos: no los introduzcas sin un plan y un acuerdo de tratamiento de datos adecuados, y anonimiza siempre que sea posible.
+⚠️ **Límite del sector:** Claude ayuda con la parte administrativa, comunicativa y formativa. **No diagnostica ni prescribe**, y los datos de pacientes son datos especialmente protegidos: no los introduzcas sin un plan y un acuerdo de tratamiento de datos adecuados, y anonimiza siempre que sea posible.
 
 ### Caso 17.1.1 — Materiales de educación para pacientes
 ```text
@@ -94,6 +94,28 @@ Propuestas de menú para eventos con precio por persona, emails de confirmación
 ### Caso 17.5.1 — Fichas de producto a escala
 Con la API o Claude Code: *"Para los 300 productos de este CSV, genera título SEO, descripción corta, descripción larga y 5 palabras clave, siguiendo esta plantilla y mi manual de voz. Marca los productos con datos insuficientes."* Revisa una muestra antes de publicar todo.
 
+**Sin programar (ruta para cualquier tienda):**
+
+1. Exporta el catálogo de tu tienda (Shopify, WooCommerce, PrestaShop) a CSV con nombre, categoría, atributos y precio.
+2. Crea un Project "Fichas de producto" con tu manual de voz, una plantilla de ficha y 3 fichas buenas de ejemplo.
+3. Sube el CSV en una conversación del Project. Claude usará la herramienta de análisis para leerlo.
+4. Pide las fichas **por lotes de 20–30 productos**, devueltas en una tabla con las mismas columnas que tu tienda espera importar.
+5. Revisa el primer lote a fondo y corrige la plantilla. Después revisa una muestra de cada lote, sobre todo medidas, materiales y precios.
+6. Descarga la tabla en CSV y súbela con la importación masiva de tu tienda (prueba antes con 5 productos).
+
+⚠️ Claude no puede comprobar lo que no está en tus datos: si el CSV no dice que una camiseta es de algodón orgánico, que no lo invente. Añade a la plantilla: *"Si falta un dato, escribe [FALTA] en lugar de suponerlo."*
+
+### Caso 17.5.1 bis — Ejemplo completo: una tienda online de cerámica
+
+*Caso ficticio e ilustrativo.* Una tienda con 140 piezas artesanas y fichas de una línea quiere mejorar su posicionamiento y sus conversiones.
+
+- **Semana 1:** manual de voz (cálido, artesanal, sin superlativos) y plantilla de ficha: título con tipo de pieza + técnica + color, 2 párrafos (uso y cuidado), lista de medidas y 5 palabras clave.
+- **Semana 2:** fichas en 5 lotes de 28 piezas. Se detectan 19 piezas sin medidas: se marcan [FALTA] y se completan en el taller.
+- **Semana 3:** importación, revisión de 20 fichas en la web y preguntas frecuentes de envío y roturas creadas a partir de los correos reales de clientes (sin datos personales).
+- **Después:** cada pieza nueva se fotografía, se describe con la misma plantilla y se publica en el mismo día.
+
+Mide antes y después: tiempo por ficha, visitas orgánicas a fichas y tasa de conversión de producto. Si no mejoran en 8–12 semanas, revisa títulos y fotos antes de culpar a la IA.
+
 ### Caso 17.5.2 — Atención al cliente
 Project con políticas (envíos, devoluciones, garantías), catálogo y respuestas tipo. Clasificación de consultas y borradores (capítulo 10).
 
@@ -121,13 +143,22 @@ Procesado de facturas de proveedores (sección 9.14), seguimiento de cobros, rec
 
 ## 17.7 Recursos humanos y selección
 
+Usos seguros y útiles:
+
 - Ofertas de empleo inclusivas (caso 13.11).
 - Guías de entrevista por competencias.
-- Planes de formación y onboarding.
-- Encuestas de clima y análisis de respuestas abiertas (anonimizadas).
+- Planes de formación y de acogida (*onboarding*).
+- Encuestas de clima y análisis de respuestas abiertas, sin datos que identifiquen a nadie.
 - Comunicación interna: anuncios de cambios, políticas explicadas en lenguaje claro.
 
-⚠️ La normativa europea de IA considera de alto riesgo ciertos usos en empleo (por ejemplo, filtrar o evaluar candidatos de forma automatizada). Úsalo para asistir, nunca para decidir de forma automática sobre personas. ⚠️ **VERIFICAR** obligaciones vigentes.
+⚠️ **Lo que no debes hacer con IA en recursos humanos**, o solo con asesoramiento legal:
+
+- **Cribar, puntuar u ordenar candidatos o empleados.** La normativa europea lo considera de **alto riesgo** (obligaciones aplicables desde diciembre de 2027; tabla en el capítulo 18). Si usas un modelo general como Claude para filtrar currículums, tu empresa puede pasar a ser considerada **proveedora** de un sistema de alto riesgo, con todas sus obligaciones.
+- **Decisiones automatizadas sobre personas** (contratar, despedir, sancionar): el art. 22 del RGPD da derecho a no ser objeto de ellas y a pedir intervención humana.
+- **Reconocimiento de emociones** de empleados o candidatos (por ejemplo, analizar la cara o la voz en una entrevista): **prohibido** en el trabajo desde febrero de 2025.
+- **Vigilar a la plantilla** con IA sin informar: en España, la representación de los trabajadores tiene derecho a conocer los algoritmos que afectan a las condiciones de trabajo (art. 64.4.d del Estatuto de los Trabajadores) y hay límites específicos de privacidad en el trabajo (arts. 87–91 de la LOPDGDD).
+
+Regla práctica: la IA ayuda a **preparar** (redactar, estructurar, resumir lo que tú ya has decidido mirar); la persona **decide** y lo deja documentado.
 
 ## 17.8 Sector público, ONG y asociaciones
 

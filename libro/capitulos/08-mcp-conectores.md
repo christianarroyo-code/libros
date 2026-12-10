@@ -89,6 +89,8 @@ Conecta correo y calendario. Crea un Project "Mi día" con estas instrucciones: 
 
 ## 8.9 Ejemplo completo: el informe semanal de dirección
 
+*Caso ficticio e ilustrativo: personas, empresas y cifras son inventadas para enseñar el método.*
+
 **Situación:** Laura dirige una empresa de 15 personas de servicios de limpieza industrial. Cada lunes dedicaba 2 horas a revisar correo, el CRM, la hoja de facturación y el gestor de tareas para saber cómo iba todo.
 
 **Conectores:** correo, calendario, CRM, Google Drive (hoja de facturación), gestor de tareas.
@@ -126,7 +128,7 @@ Los conectores no solo leen. Muchos permiten **crear y modificar**:
 - Crear documentos y hojas de cálculo.
 - Publicar o programar contenido.
 
-**Regla de oro:** las primeras semanas, que Claude **cree borradores** y tú confirmes. Cuando confíes en el flujo, permite acciones de bajo riesgo sin confirmación (crear una tarea), pero mantén la confirmación en las de alto riesgo (enviar a clientes, borrar, pagar, publicar).
+**Empieza con borradores:** las primeras semanas, que Claude **cree borradores** y tú confirmes. Cuando confíes en el flujo, permite acciones de bajo riesgo sin confirmación (crear una tarea), pero mantén la confirmación en las de alto riesgo (enviar a clientes, borrar, pagar, publicar).
 
 Ejemplo de flujo de escritura seguro:
 > Después de esta reunión: 1) crea en el gestor de tareas las tareas acordadas con responsable y fecha; 2) crea en mi correo un BORRADOR del email de seguimiento para los asistentes; 3) añade una nota al registro del cliente en el CRM. Enséñame el resumen de lo que has creado.

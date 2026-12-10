@@ -43,8 +43,10 @@ Para cualquier contenido que vaya a publicarse o a usarse en una decisión:
 
 ## 18.4 Privacidad y protección de datos
 
-- **Conoce tu plan:** las condiciones de uso de datos difieren entre planes de consumo, de empresa y API. Revisa la configuración de privacidad y la política vigente. ⚠️ **VERIFICAR**
-- **Datos personales de terceros (RGPD en Europa):** clientes, empleados, alumnos, pacientes. Necesitas base legal y, en entornos profesionales, normalmente un plan empresarial con acuerdo de tratamiento de datos. Anonimiza siempre que puedas.
+- **Conoce tu plan.** 📅 En los planes individuales (gratuito, Pro, Max, Ultra) eliges si tus conversaciones se usan para entrenar; en Team, Enterprise y la API no se usan por defecto. Pero hay una diferencia más importante: en los planes individuales el proveedor no actúa como **encargado del tratamiento** de tu empresa, porque no hay contrato de encargo. **Meter ahí datos de clientes o empleados es comunicárselos a un tercero sin base jurídica.**
+- **Datos personales de terceros (RGPD en Europa):** clientes, empleados, alumnos, pacientes. Necesitas base legal, informar a los afectados y un plan de empresa con acuerdo de tratamiento de datos (DPA), en el que también figuren los subencargados y las transferencias internacionales.
+- **Seudonimizar no es anonimizar:** cambiar "María López" por "Cliente A" reduce riesgos, pero si con el resto de datos se puede identificar a la persona, sigue siendo un dato personal y se aplica el RGPD.
+- **Datos de salud, menores y otras categorías especiales** (art. 9 RGPD): necesitan una excepción legal concreta y casi siempre una evaluación de impacto. El acuerdo con el proveedor no basta por sí solo.
 - **Secretos:** nunca pegues contraseñas ni claves API en un chat.
 - **Documentos de clientes:** pide permiso o revisa contratos de confidencialidad.
 
@@ -59,7 +61,21 @@ Para cualquier contenido que vaya a publicarse o a usarse en una decisión:
 
 - **Derechos sobre lo generado:** la regulación varía por país y sigue evolucionando. En general, cuanto mayor es tu aportación creativa (selección, edición, contenido propio), más sólida es tu posición. Consulta a un abogado para casos comerciales importantes.
 - **No copies estilos protegidos ni obras de terceros** ni pidas reproducir textos con derechos.
-- **Transparencia:** en algunos contextos (academia, periodismo, ciertas plataformas, publicidad) debes declarar el uso de IA. El Reglamento Europeo de IA impone obligaciones de transparencia en determinados casos. ⚠️ **VERIFICAR** el estado de aplicación en 2027.
+- **Transparencia:** en algunos contextos (academia, periodismo, ciertas plataformas, publicidad) debes declarar el uso de IA. El Reglamento Europeo de IA obliga desde agosto de 2026 a avisar cuando alguien habla con una IA y a marcar ciertos contenidos sintéticos (tabla al final de esta sección).
+
+### El Reglamento Europeo de IA, en fechas
+
+📅 Calendario a diciembre de 2026, tras la modificación de 2026 conocida como *Digital Omnibus*. Contrástalo con el texto oficial (DOUE) o con la AESIA antes de tomar decisiones: puede volver a cambiar.
+
+| Desde | Qué se aplica | Qué significa para ti |
+|---|---|---|
+| 2 feb. 2025 | Prácticas prohibidas y **alfabetización en IA** (art. 4) | Si tu empresa usa IA, debe formar a quien la usa. Prohibido, entre otras cosas, el reconocimiento de emociones en el trabajo y en la educación |
+| 2 ago. 2025 | Obligaciones de los modelos de IA de uso general | Afectan sobre todo a quien desarrolla los modelos |
+| 2 ago. 2026 | **Transparencia** (art. 50) | Avisar de que se habla con una IA (chatbots) y marcar el contenido sintético, como imágenes, audio o vídeo realistas |
+| 2 dic. 2027 | Sistemas de **alto riesgo** del Anexo III (empleo, educación, crédito, servicios esenciales…) | Requisitos estrictos para quien los ofrece y para quien los usa |
+| 2 ago. 2028 | Alto riesgo ligado a productos regulados (Anexo I) | Maquinaria, productos sanitarios, juguetes… |
+
+La autoridad de referencia en España es la **AESIA** (Agencia Española de Supervisión de la Inteligencia Artificial).
 
 ## 18.7 Uso ético
 
@@ -70,7 +86,7 @@ Para cualquier contenido que vaya a publicarse o a usarse en una decisión:
 
 ## 18.8 Cómo piensa Anthropic sobre la seguridad (y por qué te importa)
 
-Anthropic publica los principios que guían el comportamiento de Claude (su "constitución") y políticas de uso. Entenderlas te ayuda a saber por qué Claude a veces rechaza algo o pide contexto. Si una petición legítima es rechazada, normalmente basta con **explicar el contexto y el propósito**: "Soy profesor de seguridad informática y preparo un ejercicio para mi clase…".
+Anthropic publica los principios que guían el comportamiento de Claude (su "constitución") y políticas de uso. Entenderlas te ayuda a saber por qué Claude a veces rechaza algo o pide contexto. Si una petición legítima es rechazada, normalmente basta con **explicar tu contexto real y el propósito**: quién eres, para qué lo necesitas y qué harás con el resultado. Inventarse un contexto para sortear los límites incumple las políticas de uso y puede costarte la cuenta.
 
 ## 18.9 Casos reales de errores (y cómo se habrían evitado)
 
