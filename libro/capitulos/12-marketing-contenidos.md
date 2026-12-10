@@ -251,6 +251,27 @@ respuesta para todos menos spam. En oportunidades de venta,
 invita a escribir por privado sin ser insistente.
 ```
 
+## Caso 12.21 — Podcast: de la idea al episodio publicado
+
+1. **Temas:** *"Propón 10 temas de episodio para mi podcast sobre [x] basados en las preguntas que me hace mi audiencia: [lista]."*
+2. **Investigación del invitado:** caso 13.4 aplicado a entrevistas; preguntas que no le hayan hecho en otras entrevistas.
+3. **Guion o escaleta:** apertura, bloques con preguntas principales y de repregunta, cierre.
+4. **Tras grabar:** con la transcripción, título (5 opciones), descripción con marcas de tiempo, notas del episodio con enlaces, y el reciclaje del caso 12.9.
+
+## Caso 12.22 — Vídeo para YouTube
+
+```text
+Vídeo de [duración] sobre [tema] para mi canal ([público]).
+1. 10 títulos con ángulos distintos (curiosidad, resultado, error común).
+2. 3 conceptos de miniatura (qué se ve, texto de máx. 4 palabras).
+3. Guion con gancho en los primeros 15 segundos que confirme lo que
+   promete el título, estructura con "bucles abiertos", y cierre que
+   lleve al siguiente vídeo.
+4. Descripción con capítulos y palabras clave naturales.
+```
+
+💡 Pide a Claude que critique tu título y miniatura "como un espectador que hace scroll con prisa": ¿pararía?
+
 ## Flujo de trabajo semanal de un creador de contenido con Claude
 
 | Día | Tarea | Tiempo |
