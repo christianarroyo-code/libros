@@ -1,0 +1,28 @@
+# Dominar Claude — Guía definitiva 2027
+
+> Libro práctico y completo sobre Claude (Anthropic): fundamentos, prompting, Skills, MCP, Claude Code, agentes, API y decenas de casos prácticos por profesión. Pensado para venderse en web propia en formato **libro + vídeos enlazados + audiolibro + kit de recursos**.
+
+## Estructura del repositorio
+
+```
+libro/
+  00-portada-y-creditos.md
+  01-indice.md
+  capitulos/        ← los capítulos del libro (Markdown, listo para maquetar)
+  anexos/           ← biblioteca de prompts, glosario, checklists
+recursos/
+  skills/           ← Skills listas para instalar (bonus para compradores)
+  plantillas/       ← CLAUDE.md, instrucciones de Project, system prompts
+multimedia/
+  videos/           ← guiones de vídeo por capítulo + plan de QR
+  audiolibro/       ← guía de producción y adaptación del audiolibro
+PLAN-EDITORIAL.md   ← opinión, mejoras, modelo de negocio y hoja de ruta
+```
+
+## Estado
+
+Consulta `PLAN-EDITORIAL.md` para el plan completo y la lista de tareas pendientes antes de publicar (revisión de datos cambiantes, maquetación, grabación).
+
+## Aviso legal
+
+Obra independiente. No está afiliada, patrocinada ni aprobada por Anthropic. "Claude" y "Anthropic" son marcas de sus respectivos titulares y se usan solo con fines descriptivos.
