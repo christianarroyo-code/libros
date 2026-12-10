@@ -108,7 +108,113 @@ Elige la receta 1 o 4. Rellena el lienzo del agente (10.3). Implántala con la h
 
 ✍️ **TU EXPERIENCIA** — *Tu automatización favorita, cuánto tiempo ahorra a la semana y qué fallos tuvo al principio.*
 
-## 10.8 Resumen
+## 10.8 Ejemplo completo: el clasificador de leads paso a paso
+
+Vamos a construir la receta 2 con una plataforma no-code (el ejemplo es genérico; los nombres de los módulos varían entre Zapier, Make y n8n).
+
+**Situación:** una academia de inglés recibe 40–60 solicitudes de información al mes por el formulario web. La directora tarda en responder y se pierden alumnos.
+
+**1. Disparador:** "Nuevo envío de formulario" (nombre, email, teléfono, edad del alumno, objetivo, disponibilidad, mensaje libre).
+
+**2. Paso Claude (módulo de Anthropic/Claude o llamada a la API):**
+
+Prompt de sistema:
+```text
+Eres el asistente de admisiones de English Corner Zaragoza. Analizas
+solicitudes de información y preparas la respuesta.
+Cursos: Kids (6–11), Teens (12–17), Adultos general, Preparación
+Cambridge B2/C1, Business English. Horarios disponibles: [lista].
+Precios: los da la directora en la llamada, NUNCA los pongas.
+```
+
+Mensaje:
+```text
+Solicitud:
+<solicitud>{{datos del formulario}}</solicitud>
+
+Devuelve SOLO un JSON con:
+- curso_recomendado
+- encaje_horario: "sí" | "parcial" | "no"
+- urgencia: 1-5 (5 = examen o necesidad con fecha próxima)
+- puntuacion: 1-10 (probabilidad de matrícula)
+- resumen: una frase para la directora
+- email_respuesta: email de respuesta personalizado, máx. 120
+  palabras, que proponga 2 horarios de prueba y pida confirmar.
+```
+
+**3. Pasos siguientes:**
+- Guardar todo en la hoja/CRM de leads.
+- Crear borrador de email con `email_respuesta` (no enviar).
+- Si `puntuacion` ≥ 8 o `urgencia` ≥ 4 → mensaje a la directora: "Lead prioritario: {{resumen}}".
+
+**4. Pruebas antes de activar:** 15 solicitudes antiguas reales. Comparar la clasificación de Claude con lo que pasó en realidad (¿se matricularon?). Ajustar el prompt.
+
+**5. Resultados tras un mes:** tiempo de respuesta de 2 días a 3 horas; la directora solo revisa y envía borradores; las de puntuación alta reciben llamada el mismo día.
+
+💡 **Clave de este ejemplo:** Claude no decide nada irreversible. Prepara y prioriza; la persona actúa.
+
+## 10.9 Tareas programadas desde la app
+
+Algunas superficies de Claude permiten programar tareas recurrentes sin herramientas externas: le das un prompt y una frecuencia, y Claude lo ejecuta con tus conectores. ⚠️ **VERIFICAR** disponibilidad y nombre de la función.
+
+Buenas tareas programadas:
+- Briefing diario (correo + calendario).
+- Revisión semanal de métricas.
+- Resumen de noticias del sector cada lunes.
+- Recordatorio de seguimiento a clientes sin respuesta.
+
+Cómo escribir el prompt de una tarea programada (no estarás ahí para aclarar nada):
+1. **Autosuficiente:** todo el contexto necesario dentro del prompt o en el Project.
+2. **Qué hacer si falta algo:** "Si un conector no responde, indícalo en el informe y continúa con el resto".
+3. **Formato fijo:** para que puedas leerlo en un minuto.
+4. **Límites explícitos:** "No envíes ni borres nada".
+
+## 10.10 Claude Code como motor de automatización
+
+Para usuarios algo más técnicos, Claude Code puede ejecutarse sin interacción (modo no interactivo o "headless"), por ejemplo desde un script, una tarea programada del sistema o un flujo de integración continua:
+
+```bash
+claude -p "Revisa los archivos nuevos de /entradas, procésalos según PROCESO.md y deja el resultado en /salidas" 
+```
+
+⚠️ **VERIFICAR** opciones y sintaxis vigentes. Combinado con permisos acotados (qué herramientas puede usar) es una forma potente de automatizar procesos con archivos.
+
+También existen integraciones con GitHub en las que mencionas a Claude en una incidencia o una pull request y trabaja en ella automáticamente, y sesiones en la nube que trabajan en segundo plano mientras haces otra cosa.
+
+## 10.11 Medir el retorno de una automatización
+
+Antes de automatizar, mide. Después, compara.
+
+| Métrica | Antes | Después |
+|---|---|---|
+| Tiempo por ejecución | | |
+| Ejecuciones al mes | | |
+| Horas al mes | | |
+| Errores detectados | | |
+| Coste (herramientas + IA) | | |
+| Calidad percibida (1–10) | | |
+
+Si una automatización ahorra menos de una hora al mes y requiere mantenimiento, quizá no merece la pena. Si ahorra diez, documenta y protege ese sistema como un activo de tu negocio.
+
+## 10.12 Cuándo NO automatizar
+
+- Tareas que haces dos veces al año.
+- Tareas donde el valor está en tu juicio personal o en la relación (una conversación difícil con un cliente).
+- Procesos que todavía no están claros: automatizar el caos produce caos más rápido. Primero define el proceso (Skill o SOP), luego automatiza.
+- Acciones de alto riesgo sin posibilidad de revisión.
+
+## 10.13 Preguntas frecuentes
+
+**¿Necesito la API para usar Claude en Zapier, Make o n8n?**
+Normalmente sí: estas plataformas se conectan a Claude mediante una clave de API, con pago por uso, independiente de tu suscripción a la app.
+
+**¿Cuánto cuesta un agente?**
+Depende del modelo, la longitud de los textos y la frecuencia. Un clasificador con un modelo pequeño cuesta céntimos al mes para decenas de ejecuciones; un agente que investiga a fondo con el modelo grande puede costar bastante más por ejecución. Mide con 10 ejecuciones reales antes de escalar.
+
+**¿Qué pasa si el agente se equivoca?**
+Por eso se empieza en modo borradores, con registro y con revisión humana. Cada error es información para mejorar las instrucciones.
+
+## 10.14 Resumen
 - Un agente trabaja en bucle con herramientas hasta cumplir un objetivo.
 - Diseña con el lienzo: disparador, objetivo, datos, herramientas, límites, salida, verificación.
 - Empieza preparando borradores; da autonomía poco a poco.

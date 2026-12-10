@@ -113,7 +113,102 @@ Antes de poner un sistema con Claude en producción, crea un **conjunto de prueb
 
 Con Claude Code, pide: *"Crea un script en Python que lea resenas.csv, use la API de Claude con un modelo pequeño para clasificar cada reseña (tema, sentimiento, si requiere respuesta) con salida JSON estructurada, y genere un informe en Excel con gráficos. Usa la API de lotes si hay más de 100 reseñas."*
 
-## 11.8 Resumen
+## 11.8 Ejemplo: herramientas (*tool use*) explicado
+
+Supón que quieres un asistente que responda "¿Dónde está mi pedido?". Claude no tiene acceso a tu base de datos, pero puedes darle una **herramienta**:
+
+```python
+herramientas = [{
+    "name": "consultar_pedido",
+    "description": "Consulta el estado y la fecha estimada de entrega de un pedido a partir de su número. Úsala cuando el cliente pregunte por un pedido concreto.",
+    "input_schema": {
+        "type": "object",
+        "properties": {
+            "numero_pedido": {"type": "string", "description": "Número de pedido, formato P-12345"}
+        },
+        "required": ["numero_pedido"]
+    }
+}]
+```
+
+El flujo:
+1. El cliente escribe: "Hola, el pedido P-48213 no me ha llegado".
+2. Claude responde con una **petición de herramienta**: `consultar_pedido(numero_pedido="P-48213")`.
+3. **Tu código** consulta la base de datos y devuelve el resultado a Claude: `{"estado": "en reparto", "entrega_estimada": "mañana"}`.
+4. Claude redacta la respuesta final al cliente con ese dato.
+
+Claves:
+- **La descripción de la herramienta es un prompt:** cuanto más clara (qué hace, cuándo usarla, formato de los parámetros), mejor la usa Claude.
+- **Tu código decide qué se puede hacer:** Claude solo pide; tú ejecutas. Ahí pones la seguridad (por ejemplo, comprobar que el pedido pertenece a ese cliente).
+- **Varias herramientas:** Claude elige cuál usar y puede encadenar varias.
+
+## 11.9 Ejemplo: salidas estructuradas para extraer datos
+
+Extraer datos de cientos de currículums, facturas o emails es uno de los usos con más retorno de la API.
+
+```python
+prompt = f"""
+Extrae los datos de esta factura.
+<factura>{texto_factura}</factura>
+Responde solo con JSON válido con estos campos:
+proveedor (string), nif (string), fecha (YYYY-MM-DD),
+base (número), iva (número), total (número),
+dudas (lista de strings: campos ilegibles o incoherentes).
+"""
+```
+
+Con la función de salidas estructuradas de la API, puedes garantizar que la respuesta cumple exactamente un esquema JSON, sin texto adicional. ⚠️ **VERIFICAR** el nombre y forma del parámetro vigente.
+
+💡 **Truco:** el campo `dudas` es clave. Da a Claude una forma legítima de decir "no estoy seguro" en lugar de inventar un dato.
+
+## 11.10 Arquitectura de un chatbot de atención al cliente
+
+```
+Usuario ─► Tu web/app ─► Tu servidor ─► API de Claude
+                             │              │
+                             │◄─ petición de herramienta
+                             ├─► Base de datos de pedidos
+                             ├─► Base de conocimiento (FAQ, políticas)
+                             └─► Escalado a humano (ticket)
+```
+
+Componentes:
+1. **Prompt de sistema** con rol, tono, políticas y límites ("no prometas reembolsos; si lo piden, escala").
+2. **Base de conocimiento** en el prompt (con caché) o recuperada por búsqueda.
+3. **Herramientas:** consultar pedido, crear ticket, escalar a humano.
+4. **Historial** de la conversación (lo gestiona tu servidor: la API no recuerda entre llamadas).
+5. **Registro** de conversaciones para revisar y mejorar.
+6. **Conjunto de pruebas** con conversaciones difíciles.
+
+⚠️ Informa al usuario de que habla con una IA y ofrece siempre una vía para contactar con una persona.
+
+## 11.11 Seguridad en aplicaciones con la API
+
+- **Clave API en el servidor, nunca en el navegador** ni en la app móvil.
+- **Valida lo que hace Claude:** si pide una herramienta, comprueba permisos en tu código.
+- **Inyección de prompts:** los usuarios intentarán "Ignora tus instrucciones…". Diseña para que, aunque lo consigan, las herramientas no permitan nada peligroso.
+- **Límites de uso por usuario** para evitar abusos y facturas sorpresa.
+- **Datos personales:** cumplimiento de protección de datos (RGPD), información al usuario y contratos con el proveedor.
+
+## 11.12 No-code con la API
+
+No necesitas programar para usar la API:
+- **Plataformas de automatización** (Zapier, Make, n8n) con módulos de Claude.
+- **Hojas de cálculo** con complementos que llaman a Claude para cada fila.
+- **Claude Code** como programador: describe lo que quieres y él escribe, ejecuta y prueba el script.
+
+## 11.13 Preguntas frecuentes
+
+**¿La API usa mis datos para entrenar?**
+Las condiciones comerciales de la API históricamente no usan los datos de los clientes para entrenar por defecto. ⚠️ **VERIFICAR** condiciones vigentes.
+
+**¿Mi suscripción Pro/Max incluye la API?**
+No: la API se factura aparte, por consumo, desde la consola de desarrolladores. ⚠️ **VERIFICAR**.
+
+**¿Qué modelo uso en la API?**
+Aplica el capítulo 2: pequeño para volumen y tareas simples, mediano por defecto, grande para razonamiento complejo. Usa los identificadores exactos de la documentación.
+
+## 11.14 Resumen
 - La API es para integrar Claude en productos y procesar volumen.
 - Messages API + system prompt + herramientas = la base de todo.
 - Caché y lotes ahorran mucho dinero.
