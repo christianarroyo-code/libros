@@ -181,7 +181,7 @@ Para probar, no. Para uso profesional diario, sí: los planes de pago dan acceso
 En el tuyo. Claude trabaja muy bien en español. Indica la variante (España, México, Argentina…) en tus preferencias para evitar expresiones que no encajan con tu público.
 
 **¿Puede ver mi pantalla o mis archivos sin que lo sepa?**
-No. Solo accede a lo que tú le das: archivos que subes, conectores que autorizas, carpetas donde ejecutas Claude Code.
+No. Solo accede a lo que tú le das: archivos que subes, conectores que autorizas, carpetas donde ejecutas Claude Code o Cowork y, si se lo permites, tu navegador o tu escritorio. Eso sí: lo que entra en una conversación se conserva según la política de tu plan (capítulo 6.6), así que decide bien qué le das.
 
 ## 1.11 Resumen del capítulo
 

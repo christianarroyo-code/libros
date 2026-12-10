@@ -20,12 +20,12 @@ La diferencia práctica:
 | Nivel | Herramienta | Ejemplo | Dificultad |
 |---|---|---|---|
 | 1 | Prompt guardado / Skill | Informe semanal cuando lo pides | Muy baja |
-| 2 | Tareas programadas en las apps de Claude | Briefing diario a las 8:00 | Baja |
+| 2 | Tareas programadas en Cowork o Claude Code | Briefing diario a las 8:00 | Baja |
 | 3 | Plataformas no-code (Zapier, Make, n8n…) con Claude | Cada formulario recibido → Claude lo clasifica → respuesta y alta en CRM | Media |
 | 4 | Claude Code programado / en la nube (GitHub Actions, sesiones remotas) | Revisar cada día errores en la web y abrir incidencias | Media |
 | 5 | Agente propio con Claude Agent SDK o API | Asistente de atención al cliente con acceso a tu base de datos | Alta |
 
-⚠️ **VERIFICAR** disponibilidad de tareas programadas y agentes en segundo plano en cada superficie y plan.
+📅 A diciembre de 2026, las tareas programadas están en Cowork (en todos los planes de pago) y en Claude Code; las sesiones en segundo plano en la nube dependen del plan.
 
 ## 10.3 Diseñar una automatización: el lienzo del agente
 
@@ -68,27 +68,38 @@ Antes de construir, rellena esto:
 - **Claude Code:** comprueba enlaces rotos, errores, rendimiento y SEO básico.
 - **Salida:** informe y propuestas de corrección.
 
-## 10.5 Claude Agent SDK (para técnicos)
+## 10.5 Claude Agent SDK 🔧
 
-El **Claude Agent SDK** permite construir tus propios agentes con la misma infraestructura que Claude Code: bucle de agente, gestión de contexto, herramientas, permisos, subagentes, MCP. Disponible para Python y TypeScript. ⚠️ **VERIFICAR** nombres de paquetes y API vigentes.
+El **Claude Agent SDK** permite construir tus propios agentes con la misma infraestructura que Claude Code: bucle de agente, gestión de contexto, herramientas, permisos, subagentes, MCP. Disponible para Python (`pip install claude-agent-sdk`) y TypeScript (`npm install @anthropic-ai/claude-agent-sdk`).
 
-Esquema conceptual de un agente:
+Un agente mínimo que lee la documentación de una carpeta y responde preguntas, sin poder modificar nada:
 
 ```python
-# Pseudocódigo ilustrativo: consulta la documentación oficial para la API exacta
+import asyncio
 from claude_agent_sdk import query, ClaudeAgentOptions
 
 opciones = ClaudeAgentOptions(
-    system_prompt="Eres el agente de soporte de [empresa]...",
-    allowed_tools=["Read", "WebSearch", "mcp__crm__buscar_cliente"],
-    max_turns=20,
+    system_prompt="Eres el asistente interno de soporte. Responde solo con "
+                  "lo que encuentres en la carpeta docs/ y cita el archivo.",
+    cwd="docs",
+    tools=["Read", "Grep", "Glob"],   # las únicas herramientas disponibles
+    max_turns=10,
 )
 
-async for mensaje in query(prompt="Resuelve el ticket #4521", options=opciones):
-    print(mensaje)
+async def main():
+    async for mensaje in query(prompt="¿Cuál es la política de devoluciones?",
+                               options=opciones):
+        print(mensaje)
+
+asyncio.run(main())
 ```
 
-Además, Anthropic ofrece opciones de agentes gestionados en su plataforma, donde el bucle y el entorno de ejecución corren en sus servidores.
+⚠️ **Dos detalles que causan sustos:**
+
+- `allowed_tools` **no restringe**: solo aprueba esas herramientas sin preguntar. Para limitar lo que el agente puede usar, define `tools` (la lista cerrada) o `disallowed_tools`.
+- Las herramientas de servidores MCP (por ejemplo, un CRM) solo existen si declaras el servidor en `mcp_servers`. Un agente que lee contenido externo (correos, tickets, webs) **y** tiene acceso a datos privados **y** puede enviar información fuera es el escenario clásico de fuga por inyección de prompts. Quítale al menos una de las tres cosas.
+
+Además, Anthropic ofrece **agentes gestionados** (*Managed Agents*, en beta) en su plataforma: el bucle y el entorno donde se ejecutan las herramientas corren en sus servidores, de modo que no tienes que alojar nada. 📅 Paquetes y opciones a diciembre de 2026.
 
 ## 10.6 Hacer agentes fiables
 
@@ -155,7 +166,7 @@ Devuelve SOLO un JSON con:
 
 ## 10.9 Tareas programadas desde la app
 
-Algunas superficies de Claude permiten programar tareas recurrentes sin herramientas externas: le das un prompt y una frecuencia, y Claude lo ejecuta con tus conectores. ⚠️ **VERIFICAR** disponibilidad y nombre de la función.
+Cowork permite programar tareas recurrentes sin herramientas externas: le das un prompt y una frecuencia (con el comando `/schedule` o desde su apartado de tareas programadas) y Claude lo ejecuta con tus conectores, aunque tengas el ordenador apagado. Claude Code tiene funciones parecidas para técnicos. 📅 Disponible en los planes de pago a diciembre de 2026.
 
 Buenas tareas programadas:
 
@@ -171,15 +182,18 @@ Cómo escribir el prompt de una tarea programada (no estarás ahí para aclarar 
 3. **Formato fijo:** para que puedas leerlo en un minuto.
 4. **Límites explícitos:** "No envíes ni borres nada".
 
-## 10.10 Claude Code como motor de automatización
+## 10.10 Claude Code como motor de automatización 🔧
 
 Para usuarios algo más técnicos, Claude Code puede ejecutarse sin interacción (modo no interactivo o "headless"), por ejemplo desde un script, una tarea programada del sistema o un flujo de integración continua:
 
 ```bash
-claude -p "Revisa los archivos nuevos de /entradas, procésalos según PROCESO.md y deja el resultado en /salidas" 
+claude -p "Revisa los archivos nuevos de entradas/, procésalos según PROCESO.md y deja el resultado en salidas/" \
+  --allowedTools "Read,Write,Edit" --output-format json
 ```
 
-⚠️ **VERIFICAR** opciones y sintaxis vigentes. Combinado con permisos acotados (qué herramientas puede usar) es una forma potente de automatizar procesos con archivos.
+Sin `--allowedTools` (o `--permission-mode acceptEdits`), en modo no interactivo Claude Code **no puede escribir archivos ni ejecutar comandos**: no hay nadie para aprobarlo. Con `--output-format json` el resultado sale en un formato que otro programa puede leer.
+
+⚠️ **Seguridad:** en modo `-p`, Claude Code carga los hooks y servidores MCP configurados en el proyecto **sin pedir confirmación**. Úsalo solo en carpetas tuyas; para entornos de integración continua, añade `--bare`, que arranca sin esa configuración. Ejecutarlo sobre un repositorio ajeno equivale a ejecutar su código.
 
 También existen integraciones con GitHub en las que mencionas a Claude en una incidencia o una pull request y trabaja en ella automáticamente, y sesiones en la nube que trabajan en segundo plano mientras haces otra cosa.
 
@@ -205,18 +219,7 @@ Si una automatización ahorra menos de una hora al mes y requiere mantenimiento,
 - Procesos que todavía no están claros: automatizar el caos produce caos más rápido. Primero define el proceso (Skill o SOP), luego automatiza.
 - Acciones de alto riesgo sin posibilidad de revisión.
 
-## 10.13 Preguntas frecuentes
-
-**¿Necesito la API para usar Claude en Zapier, Make o n8n?**
-Normalmente sí: estas plataformas se conectan a Claude mediante una clave de API, con pago por uso, independiente de tu suscripción a la app.
-
-**¿Cuánto cuesta un agente?**
-Depende del modelo, la longitud de los textos y la frecuencia. Un clasificador con un modelo pequeño cuesta céntimos al mes para decenas de ejecuciones; un agente que investiga a fondo con el modelo grande puede costar bastante más por ejecución. Mide con 10 ejecuciones reales antes de escalar.
-
-**¿Qué pasa si el agente se equivoca?**
-Por eso se empieza en modo borradores, con registro y con revisión humana. Cada error es información para mejorar las instrucciones.
-
-## 10.14 Ejemplo multiagente: informe de mercado
+## 10.13 Ejemplo multiagente: informe de mercado
 
 Para entender cómo funciona un sistema multiagente, veamos cómo se organizaría un informe de mercado sobre "academias online de idiomas en España":
 
@@ -240,6 +243,17 @@ Cada uno devuelve un resumen estructurado **con fuentes**, no todo lo que ha le�
 Ventajas: paralelismo (más rápido), cada agente con un contexto limpio y enfocado, revisión independiente. Inconvenientes: más coste en tokens y más complejidad. La función de investigación de las apps de Claude funciona con una lógica similar, así que para muchos casos no necesitas construirlo tú: basta con usarla bien.
 
 En Claude Code puedes reproducir este patrón con subagentes: *"Lanza cuatro subagentes en paralelo para investigar estos cuatro aspectos, cada uno debe devolver un resumen de 300 palabras con fuentes; después integra y revisa."*
+
+## 10.14 Preguntas frecuentes
+
+**¿Necesito la API para usar Claude en Zapier, Make o n8n?**
+Normalmente sí: estas plataformas se conectan a Claude mediante una clave de API, con pago por uso. Con el plan Pro se paga aparte; los planes Max, Ultra y Team incluyen un crédito mensual de API que puede cubrir automatizaciones pequeñas. 📅 Diciembre de 2026. Si solo quieres tareas programadas sencillas, prueba antes las de Cowork (10.9), que no necesitan la API.
+
+**¿Cuánto cuesta un agente?**
+Depende del modelo, la longitud de los textos y la frecuencia. Un clasificador con un modelo pequeño cuesta céntimos al mes para decenas de ejecuciones; un agente que investiga a fondo con el modelo grande puede costar bastante más por ejecución. Mide con 10 ejecuciones reales antes de escalar.
+
+**¿Qué pasa si el agente se equivoca?**
+Por eso se empieza en modo borradores, con registro y con revisión humana. Cada error es información para mejorar las instrucciones.
 
 ## 10.15 Resumen
 - Un agente trabaja en bucle con herramientas hasta cumplir un objetivo.

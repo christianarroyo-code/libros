@@ -14,7 +14,7 @@
 | **Memoria** | Lo que Claude recuerda de chats anteriores (si la activas) | Que tu negocio es una tienda de cerámica, que prefieres tablas |
 | **Project** | Chats dentro del proyecto | Manual de marca, catálogo, instrucciones específicas |
 
-⚠️ **VERIFICAR** cómo funciona la memoria en el momento de publicar (activación, alcance por proyecto, cómo ver y editar lo que recuerda, disponibilidad por plan).
+📅 La memoria está disponible también en el plan gratuito. Puedes activarla o desactivarla, y revisar y editar lo que recuerda desde la configuración. Los detalles (por ejemplo, si cada Project tiene memoria separada) cambian con las versiones: compruébalos en el centro de ayuda.
 
 ## 6.2 Preferencias de perfil: configúralas hoy
 
@@ -93,8 +93,9 @@ Abre chat nuevo, pega el resumen, sigue. Resultado: Claude "fresco" con todo lo 
 ## 6.6 Privacidad del contexto
 
 - No subas datos personales de terceros, contraseñas o información confidencial si tu plan o la política de tu empresa no lo permite.
-- Revisa la configuración de privacidad: si permites o no que tus conversaciones se usen para mejorar los modelos (en planes de consumo suele ser configurable; en planes empresariales, por defecto no se usan). ⚠️ **VERIFICAR** política vigente.
-- Anonimiza: "Cliente A", "Empleado 1".
+- Revisa la configuración de privacidad. 📅 En los planes individuales (gratuito, Pro, Max, Ultra) eliges si tus conversaciones se usan para mejorar los modelos; si lo permites, se conservan más tiempo (hasta 5 años), y si no, unos 30 días. En los planes Team, Enterprise y la API no se usan para entrenar por defecto.
+- **Con un plan individual, no metas datos personales de clientes o empleados.** En esos planes no hay un contrato de encargo de tratamiento con tu empresa; para trabajar con datos de terceros usa un plan de equipo o empresa (capítulo 18).
+- Seudonimiza: "Cliente A", "Empleado 1". Ojo: cambiar el nombre **no es anonimizar**; si con el resto de datos se puede identificar a la persona, sigue siendo un dato personal. Quita también lo que la delata (cargo único, dirección, fechas exactas).
 
 Más en el capítulo 18.
 
@@ -218,7 +219,7 @@ Formato listo para pegar como primer mensaje del nuevo chat.
 ## 6.12 Preguntas frecuentes
 
 **¿Cuántos documentos puedo subir a un Project?**
-Hay un límite de capacidad que depende del plan; cuando el conocimiento es muy grande, Claude puede buscar dentro de él en lugar de leerlo entero. ⚠️ **VERIFICAR** límites vigentes. En la práctica, la calidad importa más que la cantidad.
+Hay un límite de capacidad que depende del plan; cuando el conocimiento es muy grande, Claude puede buscar dentro de él en lugar de leerlo entero. 📅 Los límites exactos cambian; si te avisa de que te pasas, resume o divide los documentos. En la práctica, la calidad importa más que la cantidad.
 
 **¿Project o Skill?**
 Project para un *ámbito* (cliente, marca, área). Skill para un *procedimiento* que usarás en muchos ámbitos. Se combinan: dentro del Project del cliente usas la Skill de informe mensual.

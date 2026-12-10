@@ -53,7 +53,7 @@ Lucía identifica sus tareas más repetitivas (auditoría del capítulo 19.2):
 
 ## Fase 4 — Claude Code (capítulo 9)
 
-- **Facturas de proveedores:** script mensual que procesa los PDF y genera el Excel para la gestoría (caso 9.13).
+- **Facturas de proveedores:** script mensual que procesa los PDF y genera el Excel para la gestoría (sección 9.14).
 - **Web:** nueva página de cursos con calendario de plazas y la calculadora de presupuestos para grupos (un Artifact convertido en página real).
 - **CLAUDE.md** de la web con estructura, estilo y reglas.
 

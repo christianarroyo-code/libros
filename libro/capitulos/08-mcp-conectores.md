@@ -25,7 +25,7 @@ En la interfaz de Claude, a los servidores MCP listos para usar se les suele lla
 
 ## 8.3 Conectar tus primeras herramientas
 
-En la app: Configuración → Conectores (o desde el menú de herramientas del chat). Buscas el servicio, autorizas con tu cuenta y listo. ⚠️ **VERIFICAR** la ruta exacta de menús y el directorio de conectores disponibles.
+En la app: en la configuración, apartado **Conectores** (o desde el menú de herramientas del propio chat). Buscas el servicio en el directorio, autorizas con tu cuenta y listo. Los conectores están disponibles también en el plan gratuito. 📅 El directorio crece cada mes; si tu herramienta (tu tienda online, tu CRM, tu programa de facturación) no aparece, mira la sección 8.11 o usa Cowork o Claude in Chrome para trabajar con su web.
 
 **Los cinco conectores que recomiendo empezar a usar:**
 
@@ -56,7 +56,7 @@ En la app: Configuración → Conectores (o desde el menú de herramientas del c
 
 ## 8.5 Claude en el navegador y el ordenador
 
-Además de conectores, existen formas de que Claude actúe directamente sobre interfaces: una **extensión de navegador** que navega, rellena formularios y hace tareas en webs, y capacidades de **uso del ordenador** (*computer use*). Son potentes para tareas en webs sin conector. ⚠️ **VERIFICAR** disponibilidad y planes. Usa estas funciones con supervisión, especialmente en webs donde haya pagos o datos sensibles.
+Además de conectores, existen formas de que Claude actúe directamente sobre interfaces: una **extensión de navegador** que navega, rellena formularios y hace tareas en webs, y capacidades de **uso del ordenador** (*computer use*). Son potentes para tareas en webs sin conector. 📅 Claude in Chrome está en los planes de pago y, desde agosto de 2026, funciona integrado en Cowork. Usa estas funciones con supervisión, especialmente en webs donde haya pagos o datos sensibles.
 
 ## 8.6 Seguridad con conectores
 
@@ -139,7 +139,7 @@ Además de los conectores del directorio, puedes añadir servidores MCP manualme
 claude mcp add nombre-servidor -- comando-que-arranca-el-servidor
 ```
 
-y se comprueba con `/mcp` dentro de la sesión. ⚠️ **VERIFICAR** sintaxis vigente en la documentación.
+y se comprueba con `/mcp` dentro de la sesión. Para un servidor remoto se usa `claude mcp add --transport http nombre https://url-del-servidor`, y con `--scope project` se guarda en un archivo `.mcp.json` que comparte todo el equipo. ⚠️ Revisa siempre el `.mcp.json` de un repositorio ajeno antes de aceptarlo: cada servidor es un programa que se ejecuta con tus permisos.
 
 Ejemplos de servidores locales útiles:
 
@@ -173,7 +173,7 @@ Prompts listos que cruzan varias herramientas:
 ## 8.14 Preguntas frecuentes
 
 **¿Claude guarda copia de mi correo?**
-Accede a la información cuando la necesita para responderte, dentro de la conversación. Revisa la política de privacidad de tu plan para el tratamiento de esos datos.
+No hace una copia de tu buzón: lee lo que necesita para responder. Pero lo que lee pasa a formar parte de la conversación y se conserva como el resto del chat, según la política de tu plan (sección 6.6). Si el correo contiene datos de clientes, aplica lo del capítulo 18.
 
 **¿Puedo conectar una herramienta que no aparece en el directorio?**
 Si tiene servidor MCP (oficial o de la comunidad), sí, en las superficies que permiten añadir servidores personalizados. Si no, puedes crear uno (sección 8.7) o usar una plataforma de automatización como puente.

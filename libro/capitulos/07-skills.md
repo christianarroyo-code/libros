@@ -18,7 +18,7 @@ Ejemplos:
 - "Cómo reviso un contrato de alquiler."
 - "Cómo escribo un post de LinkedIn con mi estilo."
 
-**Diferencia con un Project:** un Project es un *espacio de trabajo* con contexto fijo. Una Skill es una *capacidad* que Claude carga solo cuando la tarea la requiere, en cualquier conversación, y que también funciona en Claude Code y en la API. Puedes tener decenas de Skills sin saturar el contexto.
+**Diferencia con un Project:** un Project es un *espacio de trabajo* con contexto fijo. Una Skill es una *capacidad* que Claude carga solo cuando la tarea la requiere, en cualquier conversación, y que también funciona en Claude Code y en la API (ojo: **no se sincroniza** entre ellos; hay que instalarla en cada sitio). Puedes tener decenas de Skills sin saturar el contexto.
 
 ## 7.2 Cómo funciona por dentro: carga progresiva
 
@@ -40,7 +40,7 @@ propuesta-comercial/
 │   ├── propuesta-buena-1.md
 │   └── propuesta-buena-2.md
 └── scripts/
-    └── calcular_precio.py   ← opcional: código que Claude ejecuta
+    └── presupuesto.py   ← opcional: código que Claude ejecuta
 ```
 
 El archivo `SKILL.md` empieza con una cabecera (*frontmatter*) en formato YAML:
@@ -63,7 +63,7 @@ problema principal, servicios solicitados, presupuesto aproximado, plazo.
 Sigue exactamente `plantilla.md`.
 
 ## Precios
-Calcula el precio con `scripts/calcular_precio.py`. Nunca inventes precios.
+Calcula el precio con `scripts/presupuesto.py`. Nunca inventes precios.
 
 ## Tono
 - Profesional y cercano, de usted.
@@ -76,7 +76,7 @@ Calcula el precio con `scripts/calcular_precio.py`. Nunca inventes precios.
 - [ ] Fecha de validez de la oferta: 30 días.
 ```
 
-⚠️ **VERIFICAR** en la documentación oficial los campos admitidos en la cabecera, límites de longitud y requisitos del nombre (minúsculas, guiones) en el momento de publicar.
+**Reglas de la cabecera** (📅 diciembre de 2026): son obligatorios `name` y `description`. El `name` admite hasta 64 caracteres, solo minúsculas, números y guiones, y no puede contener las palabras «anthropic» ni «claude». La `description` admite hasta 1.024 caracteres y debe decir **qué hace la Skill y cuándo usarla**, en tercera persona: es lo que Claude lee para decidir si la carga.
 
 ## 7.4 Escribir una buena descripción
 
@@ -112,9 +112,9 @@ Proceso recomendado:
 
 ## 7.7 Instalar y usar Skills
 
-- **En la app (claude.ai / escritorio):** en la configuración, sección de capacidades/Skills, puedes activar Skills oficiales (por ejemplo, las que crean documentos Word, Excel, PowerPoint y PDF) y subir las tuyas en ZIP. ⚠️ **VERIFICAR** ruta exacta del menú.
+- **En la app (claude.ai / escritorio):** en la configuración, sección de capacidades/Skills, puedes activar Skills oficiales (por ejemplo, las que crean documentos Word, Excel, PowerPoint y PDF) y subir las tuyas en ZIP (con la ejecución de código activada). 📅 El nombre exacto del menú cambia con las versiones de la app; búscalo como «Skills» o «Capacidades».
 - **En Claude Code:** carpeta `.claude/skills/` del proyecto (compartida con el equipo vía repositorio) o `~/.claude/skills/` (personales). También mediante *plugins*.
-- **En la API:** mediante el endpoint de Skills y la herramienta de ejecución de código.
+- **En la API:** mediante el endpoint de Skills y la herramienta de ejecución de código. Allí las Skills se ejecutan sin acceso a internet.
 - **En organizaciones:** los administradores pueden distribuir Skills a todo el equipo.
 
 ## 7.8 Seguridad
@@ -241,6 +241,8 @@ p = argparse.ArgumentParser()
 p.add_argument("--horas", type=float, required=True)
 p.add_argument("--tipo", choices=TARIFAS, required=True)
 a = p.parse_args()
+if a.horas <= 0:
+    p.error("Las horas deben ser mayores que 0")
 
 base = a.horas * TARIFAS[a.tipo]
 print(f"Base: {base:.2f} €  IVA: {base*IVA:.2f} €  Total: {base*(1+IVA):.2f} €")
@@ -252,7 +254,7 @@ print(f"Base: {base:.2f} €  IVA: {base*IVA:.2f} €  Total: {base*(1+IVA):.2f}
 
 Cuando tengas más de cinco, organízalas:
 
-- **Nombres claros y consistentes:** `verbo-objeto` o `objeto-tipo` (`propuesta-comercial`, `informe-mensual`).
+- **Nombres claros y consistentes:** `objeto-tipo` o `verbo-objeto` (`propuesta-comercial`, `revisar-contrato`).
 - **Descripciones que no se solapen:** si dos Skills podrían activarse para la misma petición, Claude puede elegir la equivocada. Diferéncialas: "para clientes nuevos" / "para renovaciones".
 - **Un README** con la lista de Skills, para qué sirve cada una y su versión.
 - **Control de versiones:** si trabajas en equipo, guárdalas en un repositorio (Git) o carpeta compartida.
@@ -289,7 +291,7 @@ Proceso para equipos:
 ## 7.15 Preguntas frecuentes
 
 **¿Las Skills funcionan en el plan gratuito?**
-⚠️ **VERIFICAR** disponibilidad por plan en el momento de publicar.
+El plan gratuito incluye las Skills prediseñadas (crear documentos, hojas de cálculo, presentaciones). Para subir Skills propias necesitas un plan de pago. 📅 A diciembre de 2026.
 
 **¿Puedo vender Skills?**
 Son archivos de texto y código que tú creas, así que puedes distribuirlas como producto o como bonus (como hace este libro). Cuida la calidad y la documentación.

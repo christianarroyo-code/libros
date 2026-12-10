@@ -117,7 +117,7 @@ Foto de una avería o un código de error: *"¿Qué puede significar este códig
 ⚠️ Para instalaciones de gas, electricidad o estructuras, la normativa y la seguridad mandan: Claude no sustituye la formación ni la habilitación profesional.
 
 ### Caso 17.6.4 — Administración
-Procesado de facturas de proveedores (caso 9.13), seguimiento de cobros, recordatorios de revisiones periódicas a clientes.
+Procesado de facturas de proveedores (sección 9.14), seguimiento de cobros, recordatorios de revisiones periódicas a clientes.
 
 ## 17.7 Recursos humanos y selección
 

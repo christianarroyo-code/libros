@@ -1,4 +1,4 @@
-# Capítulo 11. La API de Claude sin miedo
+# Capítulo 11. La API de Claude sin miedo 🔧
 
 > **En este capítulo aprenderás:** qué es la API, cuándo merece la pena, cómo hacer tu primera llamada, y las funciones clave (herramientas, salidas estructuradas, caché de prompts, procesamiento por lotes) para crear productos con Claude.
 
@@ -13,7 +13,7 @@ Usa la API cuando quieras:
 - **Integrar Claude en tu producto** (tu web, tu app, tu herramienta interna).
 - **Procesar volumen** (miles de documentos, emails, reseñas).
 - **Automatizar** flujos sin intervención humana.
-- **Controlar todo:** modelo, parámetros, coste, formato.
+- **Controlar todo:** modelo, nivel de esfuerzo, coste, formato.
 
 No la necesitas para tu uso personal diario: para eso están las apps.
 
@@ -24,14 +24,16 @@ No la necesitas para tu uso personal diario: para eso están las apps.
 - **Tokens:** pagas por tokens de entrada (lo que envías) y de salida (lo que Claude genera). La salida es más cara.
 - **Messages API:** el punto de entrada principal. Envías una lista de mensajes y recibes la respuesta.
 
-⚠️ **VERIFICAR** precios por modelo en la página oficial. No los imprimas en el libro.
+📅 No damos precios porque cambian: están en la página de precios de la documentación. Como orientación, a diciembre de 2026 Haiku cuesta unas cuarenta veces menos que Opus por token, y el procesamiento por lotes tiene un 50 % de descuento.
 
 ## 11.3 Tu primera llamada (Python)
 
 ```bash
 pip install anthropic
-export ANTHROPIC_API_KEY="tu-clave"
+export ANTHROPIC_API_KEY="tu-clave"   # la creas en la consola de desarrolladores
 ```
+
+(Si trabajas en tu propio ordenador, también puedes iniciar sesión sin clave con la herramienta de línea de comandos de Anthropic: `ant auth login`.)
 
 ```python
 import anthropic
@@ -39,16 +41,21 @@ import anthropic
 client = anthropic.Anthropic()  # lee la clave de la variable de entorno
 
 respuesta = client.messages.create(
-    model="claude-sonnet-5-5",   # ⚠️ VERIFICAR identificador vigente
-    max_tokens=1024,
+    model="claude-sonnet-5-5",   # identificadores: capítulo 2 (📅 diciembre de 2026)
+    max_tokens=4000,
     system="Eres un experto en atención al cliente de una tienda de deportes.",
     messages=[
         {"role": "user", "content": "Un cliente dice que sus zapatillas se rompieron a los 2 meses. Redacta la respuesta."}
     ],
 )
 
-print(respuesta.content[0].text)
+# La respuesta es una lista de bloques: puede haber razonamiento antes del texto
+for bloque in respuesta.content:
+    if bloque.type == "text":
+        print(bloque.text)
 ```
+
+⚠️ No uses `respuesta.content[0].text`: en los modelos actuales el primer bloque puede ser de razonamiento (`thinking`) y no de texto. Y no te quedes corto con `max_tokens`: el razonamiento también cuenta, y si se alcanza el límite la respuesta sale cortada (lo indica `respuesta.stop_reason == "max_tokens"`).
 
 También existen SDK oficiales para TypeScript y otros lenguajes. Y no hace falta que lo escribas tú: Claude Code lo hace.
 
@@ -61,7 +68,7 @@ El parámetro `system` define el rol y las reglas (capítulo 5.6).
 Defines funciones (con nombre, descripción y parámetros en JSON Schema) y Claude decide cuándo llamarlas. Tu código las ejecuta y devuelve el resultado. Así Claude consulta tu base de datos, calcula envíos o crea pedidos. Hay también herramientas proporcionadas por Anthropic: búsqueda web, ejecución de código, uso del ordenador, entre otras.
 
 ### Salidas estructuradas
-Para obtener JSON que cumple exactamente un esquema: imprescindible para automatizaciones.
+Para obtener JSON que cumple exactamente un esquema: imprescindible para automatizaciones (ejemplo en 11.9).
 
 ### Visión y documentos
 Puedes enviar imágenes y PDF en los mensajes.
@@ -69,8 +76,8 @@ Puedes enviar imágenes y PDF en los mensajes.
 ### Streaming
 Recibir la respuesta mientras se genera: mejor experiencia en chats.
 
-### Pensamiento extendido / esfuerzo
-Parámetros para que el modelo razone más en tareas difíciles.
+### Razonamiento y nivel de esfuerzo
+Los modelos actuales razonan de forma **adaptativa** y tú regulas cuánto con el nivel de esfuerzo: `output_config={"effort": "low"}` (también `medium`, `high`, `xhigh` y `max`). Bajo para clasificar y extraer; alto para analizar o programar. Ojo: Opus 5.5 y Haiku 5.5 usan `medium` por defecto. El antiguo «presupuesto de pensamiento» (`budget_tokens`) y la `temperature` ya no se admiten en estos modelos: devuelven error.
 
 ### Caché de prompts (*prompt caching*)
 Si envías repetidamente el mismo contexto largo (un manual de 50 páginas, instrucciones extensas), la caché reduce mucho coste y latencia en las llamadas siguientes. **Uno de los trucos de ahorro más importantes.**
@@ -79,7 +86,7 @@ Si envías repetidamente el mismo contexto largo (un manual de 50 páginas, inst
 Para trabajos que no necesitan respuesta inmediata: envías miles de peticiones y las recibes en horas con un descuento importante.
 
 ### Skills y MCP en la API
-Puedes usar Skills y conectar servidores MCP remotos directamente desde la API. ⚠️ **VERIFICAR** estado (beta/general) de cada función.
+Puedes usar Skills directamente desde la API (función estable) y conectar servidores MCP remotos (todavía en beta). 📅 Diciembre de 2026.
 
 ## 11.5 Patrones de producto
 
@@ -139,6 +146,38 @@ El flujo:
 3. **Tu código** consulta la base de datos y devuelve el resultado a Claude: `{"estado": "en reparto", "entrega_estimada": "mañana"}`.
 4. Claude redacta la respuesta final al cliente con ese dato.
 
+En código, ese ida y vuelta es un bucle: mientras Claude pida herramientas, las ejecutas y le devuelves los resultados.
+
+```python
+import json
+
+def consultar_pedido(numero_pedido):        # tu función real
+    return {"estado": "en reparto", "entrega_estimada": "mañana"}
+
+mensajes = [{"role": "user", "content": "Hola, el pedido P-48213 no me ha llegado"}]
+while True:
+    r = client.messages.create(model="claude-sonnet-5-5", max_tokens=4000,
+                               tools=herramientas, messages=mensajes)
+    mensajes.append({"role": "assistant", "content": r.content})
+    if r.stop_reason != "tool_use":
+        break                                  # respuesta final
+    resultados = []
+    for bloque in r.content:
+        if bloque.type == "tool_use":
+            try:
+                dato = consultar_pedido(**bloque.input)
+                resultados.append({"type": "tool_result", "tool_use_id": bloque.id,
+                                   "content": json.dumps(dato)})
+            except Exception as e:
+                resultados.append({"type": "tool_result", "tool_use_id": bloque.id,
+                                   "content": str(e), "is_error": True})
+    mensajes.append({"role": "user", "content": resultados})  # todos juntos
+
+print(next(b.text for b in r.content if b.type == "text"))
+```
+
+Tres detalles: cada resultado lleva el `tool_use_id` de su petición; si Claude pide varias herramientas a la vez, se devuelven **todos** los resultados en un único mensaje; y si una falla, se devuelve el error con `is_error` en lugar de callar. Añadiendo `"strict": True` a la definición de la herramienta te aseguras de que los parámetros cumplen el esquema. Los SDK incluyen también un *tool runner* que hace este bucle por ti.
+
 Claves:
 
 - **La descripción de la herramienta es un prompt:** cuanto más clara (qué hace, cuándo usarla, formato de los parámetros), mejor la usa Claude.
@@ -147,20 +186,32 @@ Claves:
 
 ## 11.9 Ejemplo: salidas estructuradas para extraer datos
 
-Extraer datos de cientos de currículums, facturas o emails es uno de los usos con más retorno de la API.
+Extraer datos de cientos de facturas, pedidos o correos es de los usos más rentables de la API. (Con currículums, cuidado: cribar candidatos con IA es un uso de alto riesgo según la normativa europea; capítulo 17.7.)
+
+Con las **salidas estructuradas** defines el esquema y la API garantiza que la respuesta lo cumple, sin texto adicional. En Python lo más cómodo es describirlo con Pydantic:
 
 ```python
-prompt = f"""
-Extrae los datos de esta factura.
-<factura>{texto_factura}</factura>
-Responde solo con JSON válido con estos campos:
-proveedor (string), nif (string), fecha (YYYY-MM-DD),
-base (número), iva (número), total (número),
-dudas (lista de strings: campos ilegibles o incoherentes).
-"""
+from pydantic import BaseModel
+
+class Factura(BaseModel):
+    proveedor: str
+    nif: str
+    fecha: str          # AAAA-MM-DD
+    base: float
+    iva: float
+    total: float
+    dudas: list[str]    # campos ilegibles o incoherentes
+
+r = client.messages.parse(
+    model="claude-haiku-5-5", max_tokens=2000,
+    messages=[{"role": "user",
+               "content": f"Extrae los datos de esta factura.\n<factura>{texto_factura}</factura>"}],
+    output_format=Factura,
+)
+factura = r.parsed_output   # objeto Factura ya validado
 ```
 
-Con la función de salidas estructuradas de la API, puedes garantizar que la respuesta cumple exactamente un esquema JSON, sin texto adicional. ⚠️ **VERIFICAR** el nombre y forma del parámetro vigente.
+Sin Pydantic, el mismo resultado se consigue con `messages.create(..., output_config={"format": {"type": "json_schema", "schema": {...}}})`. 📅 Nombres de parámetros a diciembre de 2026.
 
 💡 **Truco:** el campo `dudas` es clave. Da a Claude una forma legítima de decir "no estoy seguro" en lugar de inventar un dato.
 
@@ -208,37 +259,49 @@ Un ejemplo de principio a fin, para que veas que un script útil cabe en una pá
 
 ```python
 # clasificar_resenas.py  ·  Uso: python clasificar_resenas.py resenas.csv
-# ⚠️ VERIFICAR identificador de modelo y parámetros vigentes en la documentación
-import csv, json, sys
+# Requisitos: pip install anthropic pydantic  ·  modelos y parámetros a diciembre de 2026
+import csv, sys
+from typing import Literal
 import anthropic
+from pydantic import BaseModel, Field
 
-client = anthropic.Anthropic()
-MODELO = "claude-haiku-5-5"   # modelo pequeño: tarea simple y masiva
+client = anthropic.Anthropic()  # reintenta solo dos veces ante errores de red
+MODELO = "claude-haiku-5-5"     # modelo pequeño: tarea simple y masiva
 
-SISTEMA = """Clasificas reseñas de una tienda online.
-Responde SOLO con JSON válido con las claves:
-tema (envio|producto|atencion|precio|web|otro),
-sentimiento (positivo|neutro|negativo),
-requiere_respuesta (true|false),
-resumen (máx. 12 palabras)."""
+class Clasificacion(BaseModel):
+    tema: Literal["envio", "producto", "atencion", "precio", "web", "otro"]
+    sentimiento: Literal["positivo", "neutro", "negativo"]
+    requiere_respuesta: bool
+    resumen: str = Field(description="Máximo 12 palabras")
+
+SISTEMA = "Clasificas reseñas de una tienda online española."
+CAMPOS_NUEVOS = ["tema", "sentimiento", "requiere_respuesta", "resumen"]
+ERROR = {"tema": "error", "sentimiento": "", "requiere_respuesta": True,
+         "resumen": "No se pudo clasificar: revisar a mano"}
 
 def clasificar(texto):
-    r = client.messages.create(
-        model=MODELO, max_tokens=200, system=SISTEMA,
-        messages=[{"role": "user", "content": f"<resena>{texto}</resena>"}],
-    )
     try:
-        return json.loads(r.content[0].text)
-    except json.JSONDecodeError:
-        return {"tema": "error", "sentimiento": "", "requiere_respuesta": True,
-                "resumen": "No se pudo clasificar: revisar a mano"}
+        r = client.messages.parse(
+            model=MODELO, max_tokens=1024, system=SISTEMA,
+            output_config={"effort": "low"},  # tarea sencilla: poco razonamiento
+            messages=[{"role": "user", "content": f"<resena>{texto}</resena>"}],
+            output_format=Clasificacion,      # la respuesta cumple el esquema
+        )
+    except anthropic.APIError as e:           # sin conexión, límite de uso…
+        print(f"Error de la API: {e}", file=sys.stderr)
+        return ERROR
+    if r.stop_reason != "end_turn" or r.parsed_output is None:
+        return ERROR                          # cortada o rechazada
+    return r.parsed_output.model_dump()
 
 entrada = sys.argv[1]
 with open(entrada, encoding="utf-8") as f, \
      open("resenas_clasificadas.csv", "w", newline="", encoding="utf-8") as out:
     lector = csv.DictReader(f)
-    campos = lector.fieldnames + ["tema", "sentimiento", "requiere_respuesta", "resumen"]
-    escritor = csv.DictWriter(out, fieldnames=campos)
+    if "texto" not in (lector.fieldnames or []):
+        sys.exit("El CSV necesita una columna llamada 'texto'")
+    escritor = csv.DictWriter(out, fieldnames=lector.fieldnames + CAMPOS_NUEVOS,
+                              extrasaction="ignore")
     escritor.writeheader()
     for fila in lector:
         fila.update(clasificar(fila["texto"]))
@@ -247,15 +310,15 @@ with open(entrada, encoding="utf-8") as f, \
 print("Hecho: resenas_clasificadas.csv")
 ```
 
-Mejoras que pedirías a continuación: usar salidas estructuradas para garantizar el JSON, la API de lotes si hay miles de reseñas, un informe con gráficos al final y reintentos ante errores de red.
+Qué hace bien este script: usa salidas estructuradas (el JSON siempre cumple el esquema), comprueba si la respuesta salió cortada, no se rompe si la API falla en una reseña concreta y avisa si al CSV le falta la columna. Mejoras que pedirías a continuación: la **API de lotes** si hay miles de reseñas (mitad de precio, resultados en unas horas) y un informe con gráficos al final.
 
 ## 11.14 Preguntas frecuentes
 
 **¿La API usa mis datos para entrenar?**
-Las condiciones comerciales de la API históricamente no usan los datos de los clientes para entrenar por defecto. ⚠️ **VERIFICAR** condiciones vigentes.
+No por defecto: según las condiciones comerciales vigentes (📅 diciembre de 2026), los datos enviados a la API no se usan para entrenar. Aun así, revisa el acuerdo de tratamiento de datos si envías datos personales.
 
-**¿Mi suscripción Pro/Max incluye la API?**
-No: la API se factura aparte, por consumo, desde la consola de desarrolladores. ⚠️ **VERIFICAR**.
+**¿Mi suscripción incluye la API?**
+Pro no: la API se factura aparte, por consumo, desde la consola de desarrolladores. Max, Ultra y Team incluyen un crédito mensual de API; por encima de ese crédito, se paga por uso. 📅 Diciembre de 2026.
 
 **¿Qué modelo uso en la API?**
 Aplica el capítulo 2: pequeño para volumen y tareas simples, mediano por defecto, grande para razonamiento complejo. Usa los identificadores exactos de la documentación.
