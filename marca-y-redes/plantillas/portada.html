@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Plantilla de portada · vídeo vertical</title>
+<!--
+  USO
+  Abre este archivo en el navegador con parámetros en la URL, por ejemplo:
+    portada.html?l1=AÑADE%20ESTA%20FRASE&l2=A%20TUS%20PROMPTS&icono=💡&foto=mi-foto.png
+  - l1, l2  : las dos líneas del rótulo (máx. ~22 caracteres cada una)
+  - icono   : un emoji grande (o deja vacío)
+  - foto    : ruta a una foto tuya recortada (PNG con fondo transparente queda mejor)
+  - tag     : etiqueta pequeña opcional arriba (ej. "CAP. 5")
+  Haz una captura de 1080x1920 o usa el script render-portadas.js
+  Colores de marca: cambia las variables --fondo, --acento y --texto.
+-->
+<style>
+  :root{
+    --fondo:#16110E; --fondo2:#2A1C15; --acento:#FF6A3D; --acento2:#FFB347; --texto:#FFF6EE;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden}
+  body{
+    font-family:"Inter","Helvetica Neue",Arial,sans-serif;color:var(--texto);
+    background:
+      radial-gradient(900px 700px at 80% 15%, rgba(255,106,61,.28), transparent 60%),
+      radial-gradient(800px 800px at 10% 85%, rgba(255,179,71,.18), transparent 60%),
+      linear-gradient(160deg,var(--fondo2),var(--fondo));
+    position:relative;
+  }
+  .grid{position:absolute;inset:0;opacity:.07;
+    background-image:linear-gradient(var(--texto) 1px,transparent 1px),linear-gradient(90deg,var(--texto) 1px,transparent 1px);
+    background-size:90px 90px}
+  .tag{position:absolute;top:110px;left:80px;font-weight:800;font-size:40px;letter-spacing:.08em;
+    padding:14px 26px;border:3px solid var(--acento);border-radius:999px;color:var(--acento)}
+  .foto{position:absolute;left:50%;bottom:520px;transform:translateX(-50%);width:900px;height:1100px;
+    display:flex;align-items:flex-end;justify-content:center}
+  .foto img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 30px 60px rgba(0,0,0,.5))}
+  .placeholder{width:620px;height:820px;border-radius:320px 320px 40px 40px;
+    background:linear-gradient(180deg,rgba(255,246,238,.16),rgba(255,246,238,.05));
+    border:4px dashed rgba(255,246,238,.35);display:flex;align-items:center;justify-content:center;
+    font-size:44px;font-weight:700;color:rgba(255,246,238,.6);text-align:center;padding:40px}
+  .icono{position:absolute;top:300px;right:90px;font-size:230px;transform:rotate(12deg);
+    filter:drop-shadow(0 25px 35px rgba(0,0,0,.45))}
+  .rotulo{position:absolute;left:70px;right:70px;bottom:330px;padding:46px 40px;border-radius:36px;
+    background:linear-gradient(135deg,var(--acento),#E8452A);
+    box-shadow:0 25px 60px rgba(232,69,42,.45), inset 0 -8px 0 rgba(0,0,0,.15);
+    text-align:center;font-weight:900;font-size:76px;line-height:1.08;letter-spacing:-.01em;text-transform:uppercase}
+  .rotulo span{display:block}
+  .marca{position:absolute;bottom:120px;left:0;right:0;text-align:center;font-size:36px;font-weight:700;
+    letter-spacing:.12em;color:rgba(255,246,238,.7)}
+  .marca b{color:var(--acento2)}
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="tag" id="tag" hidden></div>
+  <div class="foto" id="foto"><div class="placeholder">TU FOTO AQUÍ<br>(recortada, fondo transparente)</div></div>
+  <div class="icono" id="icono">💡</div>
+  <div class="rotulo"><span id="l1">AÑADE ESTA FRASE</span><span id="l2">A TUS PROMPTS</span></div>
+  <div class="marca">@<b>TU_MARCA</b></div>
+<script>
+  const q=new URLSearchParams(location.search);
+  const set=(id,v)=>{if(v!==null)document.getElementById(id).textContent=v};
+  set('l1',q.get('l1')); set('l2',q.get('l2')); set('icono',q.get('icono'));
+  if(q.get('tag')){const t=document.getElementById('tag');t.textContent=q.get('tag');t.hidden=false}
+  if(q.get('marca')) document.querySelector('.marca b').textContent=q.get('marca');
+  if(q.get('foto')) document.getElementById('foto').innerHTML='<img src="'+encodeURI(q.get('foto'))+'" alt="">';
+</script>
+</body>
+</html>
