@@ -161,4 +161,61 @@ Su trabajo ha cambiado: menos teclear, más especificar, revisar y decidir.
 - Sesiones eternas: limpia contexto entre tareas.
 - No dar forma de verificar: tests, capturas, comandos de comprobación.
 
+## 14.5 Plantilla de CLAUDE.md para equipos de desarrollo
+
+```markdown
+# [Proyecto]
+
+## Arquitectura
+- Backend: [framework], en /api. Frontend: [framework], en /web.
+- Base de datos: [motor]; migraciones en /api/migrations.
+- Documentación de arquitectura: docs/arquitectura.md
+
+## Comandos
+- Instalar: `[...]`
+- Tests unitarios: `[...]` (deben pasar antes de cualquier commit)
+- Tests e2e: `[...]` (lentos; solo si se toca el flujo de pago o registro)
+- Lint y formato: `[...]`
+
+## Convenciones
+- Nombres en inglés en el código; comentarios y commits en español.
+- Toda función pública con tipos y docstring.
+- Errores: nunca silenciar excepciones; usar el logger del proyecto.
+- Commits: `tipo(ámbito): descripción` (feat, fix, refactor, docs, test).
+
+## Reglas
+- No modificar migraciones ya aplicadas: crear una nueva.
+- No tocar /infra sin pedir confirmación.
+- No desactivar ni modificar tests para que pasen: si un test falla,
+  investigar si el error está en el código o en el test y preguntar.
+- Antes de terminar: tests + lint + resumen de cambios y riesgos.
+
+## Contexto de negocio
+- Usuarios principales: [x]. Lo más crítico: [flujo de pago].
+```
+
+## 14.6 Métricas: ¿está funcionando?
+
+Para equipos que adoptan Claude Code, mide de forma honesta:
+- **Tiempo de ciclo** (de incidencia abierta a desplegada).
+- **Tasa de defectos** en producción (¿sube o baja?).
+- **Tiempo dedicado a revisión** (suele subir al principio: es esperable y sano).
+- **Satisfacción del equipo.**
+
+No midas líneas de código generadas: más código no es mejor código.
+
+## 14.7 Programar sin ser programador: hasta dónde llegar
+
+Con Claude Code, personas sin formación técnica construyen webs, herramientas internas y automatizaciones. Una guía de prudencia:
+
+| Puedes construir con tranquilidad | Con supervisión técnica |
+|---|---|
+| Webs informativas y landing pages | Aplicaciones con cuentas de usuario |
+| Scripts para tus propios archivos | Cualquier cosa que gestione pagos |
+| Paneles con datos propios | Datos personales de clientes |
+| Prototipos para validar ideas | Sistemas que otros dependan de ellos a diario |
+| Automatizaciones personales | Integraciones con sistemas críticos de la empresa |
+
+La regla: cuanto mayor es el daño posible si algo falla, más necesaria es la revisión de alguien que entienda el código.
+
 ✍️ **TU EXPERIENCIA** — *Si programas: tu flujo real. Si no: pide a un desarrollador de confianza una entrevista para este capítulo.*

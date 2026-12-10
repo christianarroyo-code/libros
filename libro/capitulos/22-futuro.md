@@ -75,7 +75,31 @@ Pide a Claude que te ayude a pensar sobre ellas: *"Hazme una entrevista sobre mi
 | Trimestral | Revisión de Skills, Projects y automatizaciones; actualizar preferencias | 2 h |
 | Anual | Repasar este libro (o su nueva edición) y redefinir tu sistema | 1 día |
 
-## 22.8 Despedida
+## 22.8 Escenarios de trabajo para los próximos años
+
+Nadie sabe con exactitud cómo evolucionará la IA, pero sí podemos pensar en escenarios y prepararnos para todos:
+
+**Escenario 1 — Mejora continua y gradual.** Los modelos siguen mejorando a buen ritmo; los agentes asumen cada vez más tareas completas. *Cómo prepararte:* sistemas bien documentados, procesos claros, capacidad de supervisar agentes.
+
+**Escenario 2 — Saltos bruscos de capacidad.** Aparecen capacidades que cambian sectores enteros en pocos meses. *Cómo prepararte:* hábito de experimentar, revisión mensual, red de contactos que comparta novedades, finanzas personales y de negocio con margen para adaptarte.
+
+**Escenario 3 — Regulación más estricta y costes más altos.** Más obligaciones de transparencia, limitaciones en ciertos usos. *Cómo prepararte:* buenas prácticas desde ahora (privacidad, transparencia, revisión humana), que te sitúan por delante del cumplimiento.
+
+En los tres escenarios ganan las mismas habilidades: saber delegar, saber verificar, criterio propio y relaciones de confianza.
+
+## 22.9 El papel de las personas
+
+Cuanto más capaz es la IA, más importante se vuelve lo que aporta la persona que la dirige:
+
+- **Elegir qué problemas merecen resolverse.** La IA es excelente respondiendo; decidir qué preguntar sigue siendo humano.
+- **Gusto y criterio.** Distinguir lo correcto de lo excelente, lo genérico de lo memorable.
+- **Responsabilidad.** Alguien firma, decide y responde ante clientes, equipos y la sociedad.
+- **Confianza.** Las personas compran a personas y siguen a personas.
+- **Experiencia vivida.** Lo que te ha pasado, lo que has visto funcionar y fracasar, no lo puede generar ningún modelo.
+
+Este libro no te ha enseñado a sustituirte por Claude. Te ha enseñado a multiplicarte con él.
+
+## 22.10 Despedida
 
 Si has llegado hasta aquí y has hecho los casos prácticos, ya no usas Claude como la mayoría. Lo usas como un equipo. El siguiente paso es tuyo: elige una tarea de tu semana que todavía haces a mano y conviértela, hoy, en un sistema.
 

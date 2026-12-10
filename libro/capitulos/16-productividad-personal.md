@@ -131,6 +131,45 @@ en IA o en otras personas, y tareas que debería proteger porque me
 importan. Propón cómo invertiría las horas recuperadas.
 ```
 
+## Caso 16.19 — Preparar una presentación
+
+```text
+Presentación de [duración] para [público] sobre [tema]. Objetivo:
+que al final [decidan/aprueben/entiendan x].
+1. Estructura narrativa (problema, tensión, propuesta, prueba, petición).
+2. Diapositiva a diapositiva: título-afirmación, contenido mínimo,
+   visual sugerido y lo que diré.
+3. Las 5 preguntas más difíciles que me pueden hacer y cómo responder.
+```
+
+Después: crea las diapositivas con la Skill de presentaciones (si la tienes activa) o un Artifact, y ensaya por voz con la app móvil pidiendo feedback sobre claridad y ritmo.
+
+## Caso 16.20 — Negociar en la vida diaria
+
+Subida del alquiler, reclamación a una compañía, compra de un coche, precio de una reforma:
+```text
+Voy a negociar [situación]. Mi objetivo: [x]. Mi alternativa si no hay
+acuerdo: [x]. Lo que sé de la otra parte: [x].
+Prepárame: argumentos ordenados por fuerza, qué concesiones puedo
+ofrecer que me cuesten poco, frases para las respuestas típicas,
+y cuándo levantarme de la mesa. Luego simulemos la conversación.
+```
+
+## Caso 16.21 — Gestionar la información que consumes
+
+```text
+Te paso [newsletters/artículos/enlaces] que he guardado esta semana y
+no he leído. Para cada uno: idea principal en una frase, si merece mi
+tiempo leerlo entero según mis intereses ([x]) y, si no, lo esencial
+que debo saber.
+```
+
+Recuperas el control de la lista de "leer más tarde".
+
+## Caso 16.22 — Escribir mejor en tu día a día
+
+Activa un estilo personalizado a partir de tus mejores textos y pide, para cada email importante: *"Hazlo más claro y más corto sin cambiar mi tono. Dime qué cambiaste."* En unas semanas, habrás interiorizado los cambios y escribirás mejor también sin ayuda.
+
 ## Una rutina diaria de ejemplo
 
 | Momento | Acción con Claude | Tiempo |
