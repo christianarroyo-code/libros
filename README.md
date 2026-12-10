@@ -19,7 +19,9 @@ multimedia/
 marca-y-redes/       ← estrategia de TikTok/Reels, 30 guiones, portadas y página de enlaces
 PLAN-EDITORIAL.md   ← opinión, mejoras, modelo de negocio y hoja de ruta
 entregables/        ← PDF y EPUB generados (borrador de revisión)
-maquetar.sh         ← regenera PDF/EPUB/HTML desde el Markdown
+maquetar.sh         ← regenera PDF/EPUB/HTML desde el Markdown con el estilo de chrisarroyo.com
+estilo-libro.css    ← diseño del libro (azul #1230E6, Archivo condensada, Instrument Serif, Manrope)
+maquetacion/        ← fuentes incrustadas (licencia OFL), CSS del EPUB y postproceso de portada y aperturas
 ```
 
 ## Estado
