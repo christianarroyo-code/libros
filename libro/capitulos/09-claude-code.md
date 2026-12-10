@@ -220,7 +220,32 @@ Claude Code trabaja en sesiones que pueden durar horas. Para mantener la calidad
 4. **Un hook de notificación** para que te avise cuando termine una tarea larga.
 5. **Git en cada proyecto**, aunque no seas programador: es tu botón de deshacer ilimitado. Pide: "Inicializa git y haz un commit después de cada cambio importante".
 
-## 9.16 Preguntas frecuentes
+## 9.16 Técnicas avanzadas
+
+### Varias sesiones en paralelo
+Con *git worktrees* (copias de trabajo independientes del mismo repositorio) puedes tener varias sesiones de Claude Code trabajando a la vez en tareas distintas sin pisarse. Pide: *"Crea un worktree para la tarea X y trabaja ahí"*. También puedes lanzar sesiones en la nube que trabajan en segundo plano y te avisan al terminar. ⚠️ **VERIFICAR** disponibilidad por plan.
+
+### Comandos y Skills de proyecto
+En `.claude/` del repositorio puedes guardar comandos y Skills del proyecto. Ejemplos:
+- `/publicar`: ejecuta tests, genera la versión, actualiza el registro de cambios y prepara la publicación.
+- `/informe-semanal`: resume los commits de la semana para el equipo no técnico.
+- `/nuevo-articulo`: crea la estructura de un artículo del blog con el formato del sitio.
+
+### Hooks útiles (ejemplos conceptuales)
+- **Después de editar un archivo:** ejecutar el formateador.
+- **Antes de ejecutar un comando:** bloquear comandos peligrosos (borrados masivos, despliegues a producción).
+- **Al terminar:** notificación al móvil o al ordenador.
+- **Al empezar la sesión:** cargar información de contexto (estado del proyecto, tareas abiertas).
+
+Los hooks se configuran en los archivos de ajustes de Claude Code; puedes pedirle a Claude que te los configure: *"Configura un hook que ejecute el formateador después de cada edición de archivos Python"*.
+
+### Plugins y marketplaces
+Si encuentras una combinación de Skills, comandos, subagentes y hooks que funciona, empaquétala como plugin para tu equipo. Y explora los marketplaces de plugins para no reinventar la rueda (revisando siempre lo que instalas).
+
+### Estilos de salida
+Puedes ajustar cómo explica Claude Code lo que hace: más conciso para usuarios expertos o más didáctico si estás aprendiendo (por ejemplo, que explique cada decisión o que te deje escribir partes del código a ti). ⚠️ **VERIFICAR** opciones vigentes.
+
+## 9.17 Preguntas frecuentes
 
 **¿Puede romper mi ordenador?**
 Claude Code pide permiso antes de acciones potencialmente peligrosas y trabaja en la carpeta donde lo inicias. Aun así, no le des permisos amplios en carpetas importantes sin copia de seguridad, y lee lo que vas a aprobar.
@@ -234,7 +259,7 @@ Se incluye en ciertos planes de suscripción (con límites de uso) o se paga por
 **¿Funciona en Windows?**
 Sí. ⚠️ **VERIFICAR** requisitos de instalación vigentes para cada sistema operativo.
 
-## 9.17 Resumen
+## 9.18 Resumen
 - Claude Code es Claude con capacidad de actuar sobre archivos y comandos.
 - CLAUDE.md = memoria del proyecto. Añade reglas cuando veas errores repetidos.
 - Modo plan para tareas grandes. Verificación siempre.

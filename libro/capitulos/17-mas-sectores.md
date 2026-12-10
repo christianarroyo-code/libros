@@ -136,7 +136,42 @@ Procesado de facturas de proveedores (caso 9.13), seguimiento de cobros, recorda
 - Preparación de proyectos para convocatorias: *"Analiza las bases de esta convocatoria y crea una checklist de requisitos, criterios de puntuación y documentación. Después, revisa mi borrador contra los criterios."*
 - Comunicación con voluntarios y socios.
 
-## 17.9 Tabla resumen de precauciones por sector
+## 17.9 Finanzas, seguros y banca
+
+⚠️ **Precauciones:** sector muy regulado. El asesoramiento financiero personalizado requiere habilitación; la información a clientes debe ser clara, completa y no engañosa; los datos financieros son sensibles.
+
+- **Explicar productos en lenguaje claro:** *"Explica este producto [fondo, seguro, préstamo] a un cliente sin conocimientos: cómo funciona, costes, riesgos y para quién no es adecuado."* (Revisión por cumplimiento normativo.)
+- **Preparar reuniones con clientes:** resumen de su situación (con datos anonimizados o en entorno corporativo autorizado), preguntas para conocer sus objetivos y tolerancia al riesgo.
+- **Análisis de documentación:** pólizas, condiciones generales, folletos: tablas comparativas de coberturas y exclusiones.
+- **Formación interna** sobre nuevos productos y normativa.
+- **Hojas de cálculo:** modelos de amortización, simulaciones, conciliaciones con la herramienta de análisis.
+
+## 17.10 Turismo y agencias de viajes
+
+- **Itinerarios personalizados** a partir de un cuestionario al cliente (intereses, ritmo, presupuesto), con alternativas y tiempos realistas. Verifica horarios, precios y requisitos de entrada en fuentes oficiales.
+- **Fichas de destino** en varios idiomas.
+- **Respuestas a consultas** y presupuestos con la plantilla de la agencia (Skill).
+- **Contenido** para redes y newsletter por temporada.
+- **Gestión de incidencias:** mensajes empáticos ante cancelaciones o retrasos con las opciones disponibles según las condiciones.
+
+## 17.11 Agricultura, industria y logística
+
+- **Documentación técnica y de calidad:** procedimientos, instrucciones de trabajo, checklists de seguridad a partir de la explicación de un operario experto (grabada y transcrita).
+- **Análisis de datos de producción** (rendimientos, paradas, consumos) con la herramienta de análisis o Claude Code.
+- **Normativa y certificaciones:** checklists de requisitos para una auditoría a partir del texto de la norma (verificando versión vigente).
+- **Comunicación con proveedores** en otros idiomas.
+- **Formación** de nuevos operarios con materiales visuales y cuestionarios.
+
+⚠️ En seguridad laboral e industrial, cualquier procedimiento debe validarlo la persona técnica responsable.
+
+## 17.12 Deporte, fitness y entrenamiento
+
+- **Planes de entrenamiento** genéricos por objetivo y nivel, que el entrenador personaliza.
+- **Contenido educativo** para clientes (técnica, nutrición general, descanso), sin consejos médicos.
+- **Gestión del centro:** horarios, comunicación con socios, campañas de captación y retención (*"Email para socios que no vienen desde hace 30 días: motivador, sin culpabilizar"*).
+- **Análisis** de datos de asistencia y bajas.
+
+## 17.13 Tabla resumen de precauciones por sector
 
 | Sector | Principal precaución |
 |---|---|

@@ -214,7 +214,31 @@ Depende del modelo, la longitud de los textos y la frecuencia. Un clasificador c
 **¿Qué pasa si el agente se equivoca?**
 Por eso se empieza en modo borradores, con registro y con revisión humana. Cada error es información para mejorar las instrucciones.
 
-## 10.14 Resumen
+## 10.14 Ejemplo multiagente: informe de mercado
+
+Para entender cómo funciona un sistema multiagente, veamos cómo se organizaría un informe de mercado sobre "academias online de idiomas en España":
+
+**Orquestador** (modelo grande): recibe el objetivo, lo divide en subtareas y define qué debe entregar cada agente.
+
+**Agentes investigadores** (en paralelo, cada uno con su contexto limpio):
+- Agente 1: tamaño de mercado y tendencias (fuentes públicas, informes sectoriales).
+- Agente 2: competidores principales (oferta, precios, posicionamiento).
+- Agente 3: opinión de clientes (reseñas en plataformas y foros).
+- Agente 4: regulación y aspectos fiscales relevantes.
+
+Cada uno devuelve un resumen estructurado **con fuentes**, no todo lo que ha leído.
+
+**Agente redactor:** integra los resúmenes en un informe coherente.
+
+**Agente revisor** (contexto limpio): comprueba que cada afirmación tiene fuente, detecta contradicciones entre secciones y señala lo que falta.
+
+**Orquestador:** decide si hace falta otra ronda de investigación y entrega el resultado.
+
+Ventajas: paralelismo (más rápido), cada agente con un contexto limpio y enfocado, revisión independiente. Inconvenientes: más coste en tokens y más complejidad. La función de investigación de las apps de Claude funciona con una lógica similar, así que para muchos casos no necesitas construirlo tú: basta con usarla bien.
+
+En Claude Code puedes reproducir este patrón con subagentes: *"Lanza cuatro subagentes en paralelo para investigar estos cuatro aspectos, cada uno debe devolver un resumen de 300 palabras con fuentes; después integra y revisa."*
+
+## 10.15 Resumen
 - Un agente trabaja en bucle con herramientas hasta cumplir un objetivo.
 - Diseña con el lienzo: disparador, objetivo, datos, herramientas, límites, salida, verificación.
 - Empieza preparando borradores; da autonomía poco a poco.
