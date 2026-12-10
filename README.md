@@ -17,6 +17,8 @@ multimedia/
   videos/           ← guiones de vídeo por capítulo + plan de QR
   audiolibro/       ← guía de producción y adaptación del audiolibro
 PLAN-EDITORIAL.md   ← opinión, mejoras, modelo de negocio y hoja de ruta
+entregables/        ← PDF y EPUB generados (borrador de revisión)
+maquetar.sh         ← regenera PDF/EPUB/HTML desde el Markdown
 ```
 
 ## Estado

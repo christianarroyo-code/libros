@@ -35,7 +35,8 @@ Lanzamiento sugerido: preventa con descuento a tu lista de correo con el capítu
 
 ## Hoja de ruta
 
-1. ✅ Estructura, índice y manuscrito base (este repositorio).
+1. ✅ Estructura, índice y manuscrito base: 19 capítulos + 5 anexos (~19.500 palabras, ~150 páginas A5 maquetadas), kit de 8 Skills, plantillas, plan de vídeos, guía de audiolibro y script de maquetación (`./maquetar.sh`).
+1b. ⬜ **Ampliación a 45.000–60.000 palabras** (tamaño de libro de no ficción estándar): más casos prácticos por capítulo, ejemplos de resultados reales (entrada → salida), capturas y anécdotas. Recomendado hacerlo capítulo a capítulo junto con tu revisión.
 2. ⬜ Tu revisión: añadir experiencias personales (marcadores ✍️) y capturas de pantalla.
 3. ⬜ Verificar todos los datos marcados ⚠️ contra la documentación oficial vigente.
 4. ⬜ Grabar los vídeos prioritarios (lista en `multimedia/videos/plan-de-videos.md`).
