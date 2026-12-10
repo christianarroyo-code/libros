@@ -71,6 +71,90 @@ Para validar una idea: *"Prototipo funcional de [app] con [stack simple]. Priori
 - **Permisos** acotados en repositorios con secretos o infraestructura.
 - **Integración continua:** Claude puede actuar en GitHub Actions para revisar PRs o resolver incidencias etiquetadas.
 
+## Caso 14.9 — Especificación antes de código: ejemplo
+
+Un buen documento de especificación es la mejor inversión en un proyecto con Claude. Ejemplo para una funcionalidad de "cupones de descuento" en una tienda:
+
+```markdown
+# Funcionalidad: cupones de descuento
+
+## Objetivo
+Permitir a marketing crear cupones para campañas sin pedir cambios a desarrollo.
+
+## Reglas
+- Tipos: porcentaje (1–90 %) o importe fijo.
+- Opcional: importe mínimo de pedido, fecha de inicio/fin, usos máximos
+  totales y por cliente, productos o categorías excluidos.
+- Un solo cupón por pedido.
+- No acumulable con productos ya rebajados (configurable).
+
+## Casos límite
+- Cupón caducado → mensaje "Este cupón caducó el DD/MM".
+- Pedido por debajo del mínimo → indicar cuánto falta.
+- Descuento fijo mayor que el total → total 0, nunca negativo.
+- Dos pestañas aplicando el último uso disponible a la vez → solo uno.
+
+## Criterios de aceptación
+- Tests para cada regla y caso límite.
+- Panel de administración para crear/editar/desactivar.
+- Registro de cada uso (pedido, cliente, importe descontado).
+```
+
+Con esto, Claude Code puede planificar, escribir los tests y implementar con muy pocas idas y vueltas. Sin esto, tendrás que descubrir cada caso límite en producción.
+
+💡 **Truco:** pide a Claude que te ayude a escribir la especificación: *"Entrevístame para escribir la especificación de [funcionalidad]. Céntrate en casos límite y en lo que puede salir mal."*
+
+## Caso 14.10 — Trabajar con código heredado (legacy)
+
+```text
+Este módulo tiene 8 años, sin tests y nadie lo entiende bien.
+1. Explícame qué hace, con un diagrama.
+2. Escribe tests de caracterización que capturen el comportamiento
+   ACTUAL (aunque parezca incorrecto); no cambies código.
+3. Lista los riesgos y propón una refactorización por pasos pequeños,
+   cada uno verificable con los tests.
+```
+
+Los tests de caracterización son la red de seguridad: después puedes refactorizar con confianza.
+
+## Caso 14.11 — Rendimiento
+
+```text
+Esta página tarda 4 segundos en cargar. Mide primero (perfilado,
+consultas a base de datos, tamaño de recursos), identifica los 3
+cuellos de botella principales con datos, y propón cambios ordenados
+por impacto/esfuerzo. No optimices nada sin medir antes y después.
+```
+
+## Caso 14.12 — Infraestructura y despliegue
+
+Claude Code puede escribir configuraciones de contenedores, flujos de integración continua y scripts de despliegue. Precauciones:
+- Revisa **especialmente** todo lo que toque permisos, redes y secretos.
+- Nunca pegues credenciales de producción en el chat; usa variables de entorno y gestores de secretos.
+- Prueba en un entorno de pruebas antes que en producción.
+- Usa un hook o permisos para impedir comandos destructivos contra producción.
+
+## Caso 14.13 — Aprender un lenguaje o framework nuevo
+
+```text
+Soy desarrollador de [lenguaje que conozco] y necesito ser productivo
+en [nuevo] en dos semanas. Explícame [nuevo] comparándolo con lo que
+ya sé: equivalencias, diferencias que suelen confundir, convenciones
+de la comunidad. Después, propón un proyecto pequeño para practicar
+y revisa mi código como lo haría un experto en [nuevo].
+```
+
+## 14.4 Un día de un desarrollador con Claude Code
+
+- **9:00** — Lee los resúmenes que dejaron por la noche las sesiones en la nube que lanzó ayer: dos PR listas para revisar, una que se atascó (con explicación del bloqueo).
+- **9:30** — Revisa las PR con ayuda de un subagente revisor. Aprueba una, pide cambios en otra.
+- **10:30** — Nueva funcionalidad: escribe la especificación con Claude (entrevista), modo plan, ajusta el plan, ejecuta. Mientras tanto, en otra terminal, otra sesión investiga un error reportado por un cliente.
+- **13:00** — El error tenía causa raíz en una condición de carrera. Claude escribió un test que lo reproduce y la corrección. Lo revisa con cuidado: es código delicado.
+- **15:00** — Reunión de arquitectura: usa Claude para preparar una comparativa de dos enfoques con pros, contras y riesgos.
+- **17:00** — Lanza dos tareas en la nube para la noche (actualizar dependencias y ampliar la documentación) con instrucciones claras de verificación.
+
+Su trabajo ha cambiado: menos teclear, más especificar, revisar y decidir.
+
 ## 14.3 Errores típicos
 - Aceptar código que no entiendes.
 - Pedir "arregla los tests" sin ver si el test o el código es el que está mal (Claude podría modificar el test para que pase: indícale que no lo haga).

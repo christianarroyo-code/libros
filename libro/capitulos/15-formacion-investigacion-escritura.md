@@ -84,4 +84,66 @@ se aburrirá, y frases que suenan genéricas. No reescribas: señala y
 sugiere. Sé directo.
 ```
 
+## Parte E — Más casos de formación
+
+### Caso 15.11 — Curso online completo
+Cadena de trabajo para crear un curso:
+1. **Promesa y alumno:** *"Quiero crear un curso sobre [tema]. Ayúdame a definir alumno ideal, transformación prometida (de dónde a dónde) y por qué pagaría."*
+2. **Temario:** módulos y lecciones con objetivo de aprendizaje cada una.
+3. **Guiones** de cada lección (formato de dos columnas: texto | pantalla).
+4. **Materiales:** ejercicios, plantillas, cuestionarios.
+5. **Página de venta y emails** de lanzamiento (capítulo 12).
+6. **Revisión pedagógica:** *"Revisa el temario como diseñador instruccional: progresión, carga cognitiva, práctica suficiente, evaluación."*
+
+### Caso 15.12 — Adaptar materiales a la diversidad
+```text
+Adapta esta actividad para: 1) un alumno con dislexia (texto, formato
+y tipografía), 2) un alumno con altas capacidades (reto adicional),
+3) un alumno que está aprendiendo español (vocabulario y apoyos visuales).
+Mantén el mismo objetivo de aprendizaje.
+```
+
+### Caso 15.13 — Formación interna en empresas
+Convierte el conocimiento de la empresa en formación: *"A partir de este procedimiento interno, crea un módulo de formación de 30 minutos con explicación, 3 casos prácticos realistas, un cuestionario de 10 preguntas con explicación de cada respuesta y una guía rápida de una página."*
+
+## Parte F — Investigación rigurosa
+
+### El protocolo de las tres verificaciones
+Para cualquier investigación que vayas a publicar o usar en decisiones:
+1. **Existencia:** ¿la fuente existe? (abre el enlace, busca el título exacto).
+2. **Fidelidad:** ¿dice lo que Claude dice que dice? (lee el fragmento).
+3. **Calidad:** ¿es una fuente fiable para esta afirmación? (primaria vs. secundaria, fecha, autor, posibles intereses).
+
+Claude con búsqueda web cita fuentes, lo que facilita mucho este trabajo, pero la responsabilidad de verificar sigue siendo tuya.
+
+### Caso 15.14 — Revisión de literatura
+```text
+Necesito una revisión de la literatura sobre [tema] de los últimos
+[n] años. Busca estudios relevantes, agrúpalos por enfoque o
+conclusión, señala consensos y controversias, tamaño y calidad de
+las muestras cuando esté disponible, y huecos de investigación.
+Tabla final: autor, año, método, muestra, conclusión, enlace.
+```
+
+### Caso 15.15 — Diseño de una investigación propia
+Encuestas sin sesgos, guiones de entrevista, criterios de muestreo, plan de análisis. Pide: *"Revisa mi cuestionario: preguntas sesgadas, dobles, ambiguas o que inducen la respuesta. Reescríbelas."*
+
+## Parte G — Escritura larga: técnicas de autor
+
+### Mantener la coherencia en un texto largo
+- **Biblia del proyecto** en el Project: tesis central, lector ideal, glosario de términos que usas, decisiones de estilo ("decimos 'prompt', no 'instrucción'"), lista de anécdotas ya usadas (para no repetirlas).
+- **Resumen de cada capítulo terminado** (5 líneas) en un documento acumulado: así Claude sabe qué se ha dicho sin leer todo el libro cada vez.
+- **Revisión de coherencia** al final: *"Lee estos resúmenes de capítulo y señala contradicciones, repeticiones y conceptos que se usan antes de explicarse."*
+
+### Ficción y escritura creativa
+Claude es un buen compañero creativo si lo usas como tal:
+- Lluvia de ideas de tramas, giros y conflictos.
+- Fichas de personajes con contradicciones internas.
+- "Escribe esta escena desde el punto de vista de otro personaje" para descubrir matices.
+- Críticas de ritmo y diálogo.
+La voz, las decisiones y lo que quieres decir son tuyos. Los textos más interesantes salen cuando Claude te desafía, no cuando escribe por ti.
+
+### El método del "borrador sucio"
+Si te bloqueas: dicta o escribe sin parar lo que quieres decir, desordenado, durante 10 minutos. Pásaselo a Claude: *"Esto es mi borrador sucio. Ordénalo manteniendo mis palabras y mis ideas todo lo posible. No añadas ideas nuevas; marca con [?] lo que no se entienda."* Así el texto sigue siendo tuyo.
+
 ✍️ **TU EXPERIENCIA** — *Cómo has usado Claude para aprender algo nuevo o para escribir este libro.*

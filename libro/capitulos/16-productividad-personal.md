@@ -59,4 +59,87 @@ Haz una foto a: la nevera (receta con lo que hay), un mueble a montar (instrucci
 ## Caso 16.11 — El "segundo cerebro" por voz
 Dicta ideas sueltas durante el día en la app móvil dentro de un Project "Ideas". Cada viernes: *"Organiza las ideas de esta semana por temas y dime cuáles merece la pena desarrollar."*
 
+## Caso 16.12 — Revisión semanal guiada
+
+Cada viernes, 20 minutos:
+```text
+Hazme mi revisión semanal. Pregúntame de una en una:
+1. ¿Qué terminé esta semana?
+2. ¿Qué quedó pendiente y por qué?
+3. ¿Qué me dio energía y qué me la quitó?
+4. ¿Qué aprendí?
+5. ¿Cuáles son las 3 prioridades de la semana que viene?
+Al final, resume y señala patrones respecto a semanas anteriores
+(si están en este Project).
+```
+
+Al hacerlo dentro de un Project "Revisiones", con el tiempo Claude puede detectar patrones: "Llevas cuatro semanas dejando pendiente la contabilidad; ¿la delegamos o la automatizamos?".
+
+## Caso 16.13 — Gestión de proyectos personales
+
+Reformar la casa, organizar una boda, mudarse a otra ciudad, preparar una oposición. Project dedicado con:
+- Objetivo, presupuesto y fecha.
+- Lista de tareas con dependencias (Claude la genera y la mantiene).
+- Documentos: presupuestos, contratos, ideas.
+- Cada semana: *"Estado del proyecto: qué toca esta semana, qué está en riesgo, qué decisiones tengo pendientes."*
+
+## Caso 16.14 — Comparar compras importantes
+
+```text
+Quiero comprar [producto] por unos [presupuesto]. Uso principal: [x].
+Busca en la web las opciones actuales mejor valoradas, compara en una
+tabla las características que me importan (no todas), señala los
+puntos débiles que mencionan los usuarios en las reseñas, y
+recomiéndame dos opciones razonando por qué.
+```
+
+⚠️ Comprueba precio y disponibilidad en la tienda antes de comprar.
+
+## Caso 16.15 — Trámites y burocracia
+
+```text
+Tengo que [trámite: pedir una ayuda, recurrir una multa, darme de alta
+como autónomo] en [país/comunidad]. Busca la información oficial
+actual y dame: requisitos, documentos, plazos, dónde se hace y pasos
+en orden. Enlaza a las fuentes oficiales. Señala lo que no esté claro.
+```
+
+Claude puede redactar el escrito o la reclamación; tú verificas requisitos y plazos en la web oficial.
+
+## Caso 16.16 — Aprender a cocinar, a arreglar, a cuidar
+
+- *"Tengo estos ingredientes [foto de la nevera]. Tres recetas de menos de 30 minutos, una apta para niños."*
+- *"El grifo gotea [foto]. ¿Qué puede ser? Pasos para arreglarlo, herramientas y cuándo llamar a un profesional."*
+- *"Plan de entrenamiento de 8 semanas para correr 5 km partiendo de cero, 3 días a la semana."*
+
+## Caso 16.17 — Familia y educación de los hijos
+
+- Explicar deberes sin hacerlos: *"Mi hijo de 12 años no entiende las fracciones. Explícame cómo explicárselo con ejemplos de pizza y dinero, y 5 ejercicios graduados."*
+- Planificar actividades, cumpleaños, viajes en familia.
+- Preparar conversaciones importantes con adolescentes (con empatía y sin sermones).
+
+💡 Si tus hijos usan IA para estudiar, configura con ellos un Project "Tutor" en modo socrático (Anexo C.4): les ayuda a aprender en lugar de copiar.
+
+## Caso 16.18 — Bienestar digital
+
+Paradójicamente, Claude puede ayudarte a pasar menos tiempo delante de pantallas: delegar lo repetitivo, decidir más rápido, eliminar tareas. Haz este ejercicio:
+
+```text
+Te describo cómo uso mi tiempo en un día normal: [descripción].
+Identifica: tareas que podría eliminar, tareas que podría delegar
+en IA o en otras personas, y tareas que debería proteger porque me
+importan. Propón cómo invertiría las horas recuperadas.
+```
+
+## Una rutina diaria de ejemplo
+
+| Momento | Acción con Claude | Tiempo |
+|---|---|---|
+| Al empezar | Briefing (correo + calendario + tareas) | 5 min |
+| Antes de cada reunión | Preparación con conectores | 3 min |
+| Después de cada reunión | Acta y seguimiento con la Skill | 2 min |
+| Durante el día | Captura de ideas por voz | — |
+| Final del día | "Qué dejo cerrado, qué queda para mañana" | 5 min |
+| Viernes | Revisión semanal | 20 min |
+
 ✍️ **TU EXPERIENCIA** — *Tu rutina diaria real con Claude.*
