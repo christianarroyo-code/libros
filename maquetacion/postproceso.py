@@ -1,44 +1,98 @@
 """Aplica la estructura visual de chrisarroyo.com al HTML que genera Pandoc.
 
-Uso: python maquetacion/postproceso.py entrada.html salida.html [--sin-portada]
+Uso: python maquetacion/postproceso.py entrada.html salida.html
 
-- Sustituye el bloque de título de 00-portada por una portada tipográfica.
-- Convierte cada «Capítulo N. Título» y «Anexo X. Título» en una página de apertura
-  (ceja con rectángulo azul, número grande en serif cursiva y título condensado).
-- Separa la numeración de los H2 («7.1», «Caso 12.5», «Bloque A», «K.1») para pintarla en azul.
-- Convierte en tarjetas los párrafos que empiezan por 💡, ⚠️, 📅 o 🎬.
+- Cubierta a sangre, página de créditos e índice con números de página (marcadores ⟦pag:…⟧
+  que rellena maquetacion/pdf.py tras la primera pasada).
+- Páginas de parte a sangre en azul.
+- Aperturas de capítulo y anexo (ceja, número grande en serif cursiva, título condensado).
+- Numeración de H2 en azul y avisos (💡 ⚠️ 📅 🎬) en tarjetas.
+- Marcas invisibles ⟦c07⟧, ⟦aK⟧, ⟦p1⟧… para que pdf.py sepa qué hay en cada página.
 """
+import html as h
 import re
 import sys
+from pathlib import Path
 
 entrada, salida = sys.argv[1], sys.argv[2]
-sin_portada = "--sin-portada" in sys.argv
-html = open(entrada, encoding="utf-8").read()
+raiz = Path(__file__).resolve().parent.parent
+doc = open(entrada, encoding="utf-8").read()
 
-# El índice automático de Pandoc sobra en el PDF: el libro ya trae su índice detallado
-html = re.sub(r'<nav id="TOC".*?</nav>', "", html, flags=re.S)
+# El índice automático de Pandoc sobra: el libro trae el suyo
+doc = re.sub(r'<nav id="TOC".*?</nav>', "", doc, flags=re.S)
 
-PORTADA = """<section class="portada">
-  <div>
+
+def marca(clave):
+    return f'<span class="marca">⟦{clave}⟧</span>'
+
+
+# ---------- Cubierta y créditos ----------
+CUBIERTA = f"""<section class="cubierta">{marca('cub')}
+  <div class="cub-arriba">
     <p class="ceja">IA con método · Edición 2027</p>
     <h1 class="titulo" id="dominar-claude">Dominar<span class="acento">Claude.</span></h1>
     <p class="sub">Guía práctica para trabajar con IA en 2027: prompting, Skills, agentes, automatización y casos reales.</p>
-    <ul class="pildoras"><li>Prompting</li><li>Skills</li><li>Agentes</li><li>Claude Code</li><li>API</li><li>Casos reales</li></ul>
+    <ul class="pildoras"><li>Prompting</li><li>Skills</li><li>Agentes</li><li>Claude Code</li><li>API</li><li>110 casos reales</li></ul>
   </div>
-  <div class="pie"><span class="autor">Chris Arroyo</span><span class="web">chrisarroyo.com</span></div>
-</section>"""
+  <div class="cub-banda"><span class="autor">Chris Arroyo</span><span class="web">chrisarroyo.com</span></div>
+</section>
+<section class="portadilla">
+  <p class="ceja">Chris Arroyo</p>
+  <p class="pt-titulo">{marca('tit')}Dominar<span class="acento">Claude.</span></p>
+  <p class="sub">Guía práctica para trabajar con IA en 2027</p>
+  <p class="pt-pie">Edición 2027.1</p>
+</section>
+<section class="creditos">""" + marca("cred")
 
-# Portada: del H1 «Dominar Claude» hasta el primer <hr />
-patron_portada = re.compile(r'<h1 id="dominar-claude">.*?<hr />', re.S)
-html = patron_portada.sub("" if sin_portada else PORTADA, html, count=1)
+doc = re.sub(r'<h1 id="dominar-claude">.*?<hr />', lambda _: CUBIERTA, doc, count=1, flags=re.S)
+# Cierra créditos antes de «Cómo usar este libro»
+doc = re.sub(r'<hr />\s*<h2 id="cómo-usar-este-libro">(.*?)</h2>',
+             r'</section><h1 class="pagina" id="cómo-usar-este-libro">\1</h1>', doc, count=1)
 
-# «Cómo usar este libro» e «Índice» empiezan en página nueva con titular grande
-html = re.sub(r'<h2 id="(cómo-usar-este-libro|índice)">(.*?)</h2>',
-              r'<h1 class="pagina" id="\1">\2</h1>', html)
+# ---------- Índice con números de página ----------
+indice_md = (raiz / "libro/01-indice.md").read_text(encoding="utf-8")
+PARTES = []  # (romano, título, [(n, título)])
+for bloque in re.split(r"^### ", indice_md, flags=re.M)[1:]:
+    cab, *lineas = bloque.strip().splitlines()
+    if cab.startswith("Parte"):
+        rom, titulo = re.match(r"Parte ([IVX]+) — (.*)", cab).groups()
+        caps = [re.match(r"(\d+)\. (.*)", l).groups() for l in lineas if re.match(r"\d+\. ", l)]
+        PARTES.append((rom, titulo, caps))
+    elif cab.startswith("Anexos"):
+        ANEXOS = [re.match(r"- ([A-Z])\. (.*)", l).groups() for l in lineas if l.startswith("- ")]
 
 
+def fila(num, titulo, clave, clase=""):
+    return (f'<li class="{clase}"><span class="ix-n">{num}</span><span class="ix-t">{h.escape(titulo)}</span>'
+            f'<span class="ix-p">⟦pag:{clave}⟧</span></li>')
+
+
+ix = ['<section class="indice"><h1 class="pagina" id="índice">' + marca("ix") + 'Índice</h1><ol class="ix">']
+ix.append(fila("", "Cómo usar este libro", "uso", "ix-suelta"))
+ix.append(fila("", "Introducción", "i", "ix-suelta"))
+for rom, titulo, caps in PARTES:
+    ix.append(f'<li class="ix-parte"><span class="ix-n">{rom}</span><span class="ix-t">{h.escape(titulo)}</span>'
+              f'<span class="ix-p">⟦pag:p{rom}⟧</span></li>')
+    ix += [fila(n, t, f"c{int(n):02d}") for n, t in caps]
+ix.append('<li class="ix-parte"><span class="ix-n"></span><span class="ix-t">Anexos</span><span class="ix-p">⟦pag:pAN⟧</span></li>')
+ix += [fila(l, t, f"a{l}") for l, t in ANEXOS]
+ix.append("</ol></section>")
+doc = re.sub(r'<h2 id="índice">.*?(?=<h1 id="introducción)', lambda _: "\n".join(ix), doc, count=1, flags=re.S)
+doc = doc.replace('<h1 class="pagina" id="cómo-usar-este-libro">',
+                  '<h1 class="pagina" id="cómo-usar-este-libro">' + marca("uso"), 1)
+
+# ---------- Páginas de parte ----------
+INICIO_PARTE = {f"c{int(caps[0][0]):02d}": (rom, t, caps) for rom, t, caps in PARTES}
+
+
+def pagina_parte(rom, titulo, caps):
+    lista = "".join(f'<li><span>{n}</span>{h.escape(t)}</li>' for n, t in caps)
+    return (f'<section class="parte">{marca("p" + rom)}<p class="ceja">Parte</p><span class="num">{rom}</span>'
+            f'<h2 class="parte-t">{h.escape(titulo)}</h2><ol>{lista}</ol></section>')
+
+
+# ---------- Aperturas ----------
 def titulo_partido(texto):
-    """«Skills: enseña a Claude…» → Skills + subtítulo en serif cursiva azul."""
     if ":" in texto:
         principal, resto = texto.split(":", 1)
         return f'{principal.strip()}<span class="acento sub-h1">{resto.strip()}</span>'
@@ -49,32 +103,43 @@ def apertura(m):
     attrs, texto = m.group(1), m.group(2).strip()
     cap = re.match(r"Capítulo (\d+)\.\s*(.*)", texto, re.S)
     anx = re.match(r"Anexo ([A-Z])\.\s*(.*)", texto, re.S)
+    previo = ""
     if cap:
-        ceja, num, titulo = "Capítulo", cap.group(1).zfill(2), cap.group(2)
+        ceja, num, titulo, clave = "Capítulo", cap.group(1).zfill(2), cap.group(2), "c" + cap.group(1).zfill(2)
+        if clave in INICIO_PARTE:
+            previo = pagina_parte(*INICIO_PARTE[clave])
     elif anx:
-        ceja, num, titulo = "Anexo", anx.group(1), anx.group(2)
+        ceja, num, titulo, clave = "Anexo", anx.group(1), anx.group(2), "a" + anx.group(1)
+        if anx.group(1) == "A":
+            lista = [(l, t) for l, t in ANEXOS]
+            previo = pagina_parte("AN", "Anexos", lista).replace('<span class="num">AN</span>', '<span class="num">A–K</span>')
     else:
-        ceja, num, titulo = "Dominar Claude", "", texto
+        ceja, num, titulo, clave = "Dominar Claude", "", texto, "i"
     clase = "apertura" + ("" if num else " sin-num")
-    return (f'<section class="{clase}"><p class="ceja">{ceja}</p>'
+    return (f'{previo}<section class="{clase}">{marca(clave)}<p class="ceja">{ceja}</p>'
             f'<span class="num">{num}</span><h1{attrs}>{titulo_partido(titulo)}</h1></section>')
 
 
-html = re.sub(r'<h1((?: id="[^"]*")?)>(.*?)</h1>', apertura, html, flags=re.S)
+doc = re.sub(r'<h1((?: id="[^"]*")?)>(.*?)</h1>', apertura, doc, flags=re.S)
 
 
+# ---------- H2 numerados ----------
 def h2(m):
     attrs, texto = m.group(1), m.group(2)
-    num = re.match(r"((?:Caso |Bloque |Fase |Semana )?[0-9A-Z]+(?:\.[0-9]+)*(?:\.[0-9]+)?)\s*(?:—\s*)?(.*)", texto, re.S)
-    if num and re.search(r"[0-9]|^(Bloque|Fase|Semana) ", num.group(1)) and num.group(2):
-        return f'<h2{attrs}><span class="n">{num.group(1)}</span>{num.group(2)}</h2>'
-    if num and re.fullmatch(r"[A-K]\.[0-9]+", num.group(1)):
+    num = re.match(r"((?:Caso |Bloque |Fase |Semana )?[0-9A-Z]+(?:\.[0-9]+)*)\s*(?:—\s*)?(.*)", texto, re.S)
+    if num and num.group(2) and (re.search(r"[0-9]|^(Bloque|Fase|Semana) ", num.group(1))
+                                 or re.fullmatch(r"[A-K]\.[0-9]+", num.group(1))):
         return f'<h2{attrs}><span class="n">{num.group(1)}</span>{num.group(2)}</h2>'
     return m.group(0)
 
 
-html = re.sub(r'<h2((?: id="[^"]*")?)>(.*?)</h2>', h2, html, flags=re.S)
+doc = re.sub(r'<h2((?: id="[^"]*")?)>(.*?)</h2>', h2, doc, flags=re.S)
 
+# ---------- Titulares que no se quedan solos al pie ----------
+SIGUIENTE = r'(<p>(?:(?!</p>).){0,600}</p>)'
+doc = re.sub(r'(<h([23])[^>]*>(?:(?!</h[23]>).)*</h\2>\s*)' + SIGUIENTE, r'<div class="junto">\1\3</div>', doc, flags=re.S)
+
+# ---------- Avisos ----------
 AVISOS = {"💡": "aviso truco", "⚠️": "aviso alerta", "⚠": "aviso alerta", "📅": "aviso", "🎬": "aviso video"}
 
 
@@ -86,7 +151,7 @@ def aviso(m):
     return m.group(0)
 
 
-html = re.sub(r"<p>(.*?)</p>", aviso, html, flags=re.S)
+doc = re.sub(r"<p>(.*?)</p>", aviso, doc, flags=re.S)
 
-open(salida, "w", encoding="utf-8").write(html)
+open(salida, "w", encoding="utf-8").write(doc)
 print(f"Postproceso aplicado: {salida}")
