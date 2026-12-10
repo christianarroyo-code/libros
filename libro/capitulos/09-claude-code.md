@@ -151,7 +151,90 @@ Crea una carpeta con 10 facturas PDF. En Claude Code: *"Lee todas las facturas d
 
 Sigue el vídeo 9.3: desde una carpeta vacía hasta una web publicada.
 
-## 9.11 Resumen
+## 9.11 Guía de supervivencia en la terminal (para no programadores)
+
+Si nunca has usado una terminal, estos son los únicos conceptos que necesitas para empezar con Claude Code:
+
+| Concepto | Qué es | Ejemplo |
+|---|---|---|
+| Terminal | Ventana donde escribes órdenes en texto | "Terminal" en Mac, "PowerShell" o "Terminal" en Windows |
+| Carpeta actual | Dónde "estás" | `pwd` la muestra |
+| Cambiar de carpeta | Moverte a otra | `cd Documentos/mi-web` |
+| Listar archivos | Ver qué hay | `ls` (Mac/Linux) o `dir` (Windows) |
+| Iniciar Claude Code | Arrancarlo en la carpeta actual | `claude` |
+
+Eso es todo. A partir de ahí hablas con Claude en español y él ejecuta los comandos que hagan falta (pidiéndote permiso).
+
+💡 **Truco:** si no sabes cómo hacer algo en la terminal, pregúntaselo a Claude Code: "¿Cómo abro esta carpeta en el explorador de archivos?" o "Instala lo que necesites para convertir Markdown a PDF".
+
+Si prefieres no usar la terminal, usa la versión de escritorio o web de Claude Code, que ofrece la misma potencia con interfaz visual.
+
+## 9.12 Ejemplo completo: de carpeta vacía a web publicada
+
+**Objetivo:** web para "Estudio Ana Ruiz — Fotografía de familia".
+
+**1. Contexto inicial (en modo plan):**
+> Quiero crear la web de mi estudio de fotografía de familia en Valladolid. Secciones: inicio con foto grande y frase, servicios (sesión embarazo, recién nacido, familia; con precios desde), galería, sobre mí, testimonios, contacto con formulario y WhatsApp. Estilo: cálido, luminoso, tipografía elegante, mucho espacio. Debe verse perfecta en móvil y cargar rápido. Tengo las fotos en la carpeta /fotos. Propón el plan, la tecnología más simple posible y cómo publicarla gratis o casi gratis.
+
+**2. Claude propone:** web estática en HTML y CSS (sin complicaciones), optimizar las fotos a WebP, formulario mediante un servicio externo sencillo, publicación en un hosting estático gratuito. Tú ajustas: "El formulario prefiero que abra un email".
+
+**3. Ejecución:** apruebas el plan. Claude crea los archivos, optimiza las 40 fotos (de 8 MB a 200 KB cada una), escribe los textos de muestra y te pide los datos reales que faltan.
+
+**4. Verificación visual:**
+> Abre la web en un navegador automatizado, haz capturas en móvil y en escritorio, y revisa: contraste, tamaños de letra, que nada se salga de la pantalla, que todos los enlaces funcionen.
+
+Claude detecta que en móvil el menú tapa el título y lo corrige.
+
+**5. SEO básico:**
+> Añade títulos y descripciones para cada página, textos alternativos a las fotos, datos estructurados de negocio local y un sitemap.
+
+**6. Publicación:** Claude te guía paso a paso (o lo hace él si le das acceso) para publicarla y conectar tu dominio.
+
+**7. Mantenimiento:** crea un `CLAUDE.md` con la estructura y las reglas para que dentro de seis meses, cuando quieras añadir "sesiones de Navidad", baste con pedirlo.
+
+Tiempo realista: una tarde. Coste: el dominio.
+
+## 9.13 Ejemplo completo: automatizar el trabajo administrativo
+
+**Situación:** Marcos, fontanero autónomo, recibe cada mes unas 80 facturas de proveedores en PDF por email y las tiene que pasar a una hoja para su gestoría.
+
+**Sesión de Claude Code:**
+> En la carpeta /facturas-marzo hay 83 PDF. Crea un Excel para la gestoría con: fecha, proveedor, NIF, concepto resumido, base, tipo de IVA, cuota de IVA, total. Hoja 2: totales por proveedor. Hoja 3: facturas con problemas (datos ilegibles, totales que no cuadran, duplicadas). Después crea un script que yo pueda reutilizar cada mes con solo cambiar la carpeta, y explícame cómo ejecutarlo.
+
+**Resultado:** el Excel del mes, una lista de 4 facturas a revisar a mano (una duplicada, dos escaneadas torcidas, una con error de suma del proveedor) y un script reutilizable. El trabajo de una mañana, en 15 minutos, más 10 minutos de revisión.
+
+## 9.14 Gestión del contexto en sesiones largas
+
+Claude Code trabaja en sesiones que pueden durar horas. Para mantener la calidad:
+
+- **Una tarea por sesión** cuando sea posible. Al cambiar de tema, `/clear`.
+- **Compactación:** cuando el contexto se llena, Claude Code resume automáticamente la conversación. Puedes forzarlo con `/compact` indicando qué conservar: `/compact conserva las decisiones de diseño y la lista de pendientes`.
+- **Notas en archivos:** para trabajos de varios días, pide a Claude que mantenga un archivo `PROGRESO.md` con lo hecho y lo pendiente. Al día siguiente: "Lee PROGRESO.md y continúa".
+- **Subagentes para explorar:** "Usa un subagente para investigar cómo está organizada la carpeta /legacy y tráeme solo un resumen". Así la exploración no llena tu conversación principal.
+
+## 9.15 Configuración recomendada para empezar
+
+1. **CLAUDE.md personal** (`~/.claude/CLAUDE.md`) con tus preferencias generales: idioma, estilo, que pregunte antes de borrar.
+2. **CLAUDE.md por proyecto** con `/init`.
+3. **Permisos:** permite sin preguntar los comandos de solo lectura que usas a menudo; mantén la confirmación para borrar, publicar o instalar.
+4. **Un hook de notificación** para que te avise cuando termine una tarea larga.
+5. **Git en cada proyecto**, aunque no seas programador: es tu botón de deshacer ilimitado. Pide: "Inicializa git y haz un commit después de cada cambio importante".
+
+## 9.16 Preguntas frecuentes
+
+**¿Puede romper mi ordenador?**
+Claude Code pide permiso antes de acciones potencialmente peligrosas y trabaja en la carpeta donde lo inicias. Aun así, no le des permisos amplios en carpetas importantes sin copia de seguridad, y lee lo que vas a aprobar.
+
+**¿Necesito saber qué hace el código que escribe?**
+Para una web personal o un script de uso propio, no es imprescindible si verificas que el resultado funciona. Para algo que manejará datos de clientes o dinero, sí necesitas a alguien que entienda y revise el código.
+
+**¿Cuánto cuesta?**
+Se incluye en ciertos planes de suscripción (con límites de uso) o se paga por consumo con una cuenta de API. ⚠️ **VERIFICAR** condiciones vigentes.
+
+**¿Funciona en Windows?**
+Sí. ⚠️ **VERIFICAR** requisitos de instalación vigentes para cada sistema operativo.
+
+## 9.17 Resumen
 - Claude Code es Claude con capacidad de actuar sobre archivos y comandos.
 - CLAUDE.md = memoria del proyecto. Añade reglas cuando veas errores repetidos.
 - Modo plan para tareas grandes. Verificación siempre.

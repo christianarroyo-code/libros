@@ -140,7 +140,164 @@ Toma el prompt que más repites (del caso 4.1). Sigue el proceso de la sección 
 
 ✍️ **TU EXPERIENCIA** — *Qué Skill te ha ahorrado más tiempo y cuánto.*
 
-## 7.10 Resumen
+## 7.10 Taller: construimos una Skill completa paso a paso
+
+Vamos a crear juntos una Skill real: **"respuesta-resenas"**, para responder reseñas de Google de un restaurante.
+
+### Paso 1 — Hacer la tarea a mano con Claude
+
+En un chat normal:
+
+> Tengo un restaurante de cocina vasca en Madrid ("Txoko Lavapiés"). Quiero responder reseñas de Google. Aquí tienes 6 reseñas reales (3 positivas, 2 negativas, 1 mixta) y las respuestas que escribí yo el mes pasado, que me gustaron. Ayúdame a definir cómo respondemos.
+
+Iteras hasta tener respuestas que te encantan. Durante la conversación salen reglas que no habías pensado: "nunca discutir el precio", "si mencionan a un camarero por su nombre, mencionarlo en la respuesta", "en negativas, ofrecer el email del encargado, nunca descuentos públicos".
+
+### Paso 2 — Pedir la Skill
+
+> Convierte todo lo que hemos definido en una Skill llamada respuesta-resenas: SKILL.md con descripción, proceso, reglas y checklist, y un archivo ejemplos.md con las mejores respuestas de esta conversación clasificadas por tipo.
+
+### Paso 3 — Revisar el resultado
+
+Claude genera algo así:
+
+```markdown
+---
+name: respuesta-resenas
+description: Redacta respuestas a reseñas de clientes del restaurante
+  Txoko Lavapiés (Google, TripAdvisor, redes). Úsala cuando el usuario
+  pegue una o varias reseñas o pida responder opiniones de clientes.
+---
+
+# Respuesta a reseñas
+
+## Proceso
+1. Clasifica la reseña: positiva, negativa o mixta.
+2. Identifica lo concreto que menciona (plato, persona, momento).
+3. Redacta según el tipo (ver reglas) y los modelos de ejemplos.md.
+
+## Reglas generales
+- Firma: "Iñaki y el equipo del Txoko".
+- Menciona algo concreto de la reseña: demuestra que la hemos leído.
+- Si nombran a alguien del equipo, nómbralo en la respuesta.
+- Máximo 70 palabras en positivas, 90 en negativas.
+- Sin emojis salvo que el cliente los use.
+
+## Negativas
+- Agradece y reconoce sin excusas largas.
+- Nunca discutas datos (precio, tiempos) en público.
+- Ofrece hablar: encargado@txokolavapies.es
+- Nunca ofrezcas descuentos ni invitaciones en público.
+
+## Checklist
+- [ ] Menciona algo específico de la reseña
+- [ ] Longitud dentro del límite
+- [ ] Ninguna promesa ni compensación pública
+- [ ] Firma correcta
+```
+
+Revisa: ¿falta alguna regla? ¿hay alguna que sobre? ¿la descripción incluye las palabras que tú usarás al pedirlo?
+
+### Paso 4 — Instalar y probar
+
+Instala la Skill y, **en un chat nuevo sin ningún contexto**, pega una reseña nueva sin decir nada más. Observa:
+- ¿Se activó la Skill sola? Si no, mejora la descripción.
+- ¿Respetó todas las reglas?
+- ¿El tono es el tuyo?
+
+### Paso 5 — Iterar
+
+Tras una semana, anota los fallos ("en reseñas en inglés respondió en español") y actualiza: *"Responde en el idioma de la reseña"*. Versión 2.
+
+**Tiempo total:** unos 45 minutos. **Ahorro:** si respondes 20 reseñas a la semana a 5 minutos cada una, recuperas más de 6 horas al mes con mejores respuestas que antes.
+
+## 7.11 Skills con scripts: cuándo y cómo
+
+Los scripts convierten una Skill en una herramienta fiable. Úsalos cuando:
+- Haya **cálculos** (precios, impuestos, estadísticas).
+- Haya **conversiones de formato** (CSV a Excel con formato, Markdown a Word).
+- Haya **validaciones** (¿el JSON cumple el esquema? ¿todos los enlaces funcionan?).
+- Necesites **resultados idénticos** siempre.
+
+Ejemplo de instrucción en SKILL.md:
+
+```markdown
+## Cálculo del presupuesto
+Ejecuta `python scripts/presupuesto.py --horas N --tipo TIPO` y usa
+exactamente el resultado. No calcules a mano. Si el script da error,
+muestra el error al usuario y no inventes la cifra.
+```
+
+Y el script, que Claude puede escribirte:
+
+```python
+# scripts/presupuesto.py
+import argparse
+TARIFAS = {"diseno": 55, "desarrollo": 65, "consultoria": 90}
+IVA = 0.21
+
+p = argparse.ArgumentParser()
+p.add_argument("--horas", type=float, required=True)
+p.add_argument("--tipo", choices=TARIFAS, required=True)
+a = p.parse_args()
+
+base = a.horas * TARIFAS[a.tipo]
+print(f"Base: {base:.2f} €  IVA: {base*IVA:.2f} €  Total: {base*(1+IVA):.2f} €")
+```
+
+⚠️ Para que una Skill ejecute código, el entorno debe tener habilitada la ejecución de código (en la app) o permitirlo (en Claude Code).
+
+## 7.12 Organizar una biblioteca de Skills
+
+Cuando tengas más de cinco, organízalas:
+
+- **Nombres claros y consistentes:** `verbo-objeto` o `objeto-tipo` (`propuesta-comercial`, `informe-mensual`).
+- **Descripciones que no se solapen:** si dos Skills podrían activarse para la misma petición, Claude puede elegir la equivocada. Diferéncialas: "para clientes nuevos" / "para renovaciones".
+- **Un README** con la lista de Skills, para qué sirve cada una y su versión.
+- **Control de versiones:** si trabajas en equipo, guárdalas en un repositorio (Git) o carpeta compartida.
+- **Revisión trimestral:** ¿cuáles se usan? ¿cuáles fallan?
+
+## 7.13 Skills para equipos y empresas
+
+Las Skills son la mejor forma de **convertir el conocimiento de los mejores profesionales de la empresa en algo que todo el equipo puede usar**:
+
+- La forma en que tu mejor comercial prepara una reunión.
+- El checklist de revisión de tu mejor editor.
+- El procedimiento de cierre mensual de tu responsable financiero.
+
+Proceso para equipos:
+1. Entrevista (con ayuda de Claude) a la persona experta: *"Hazme una entrevista de 20 preguntas para extraer cómo hace [tarea] alguien muy bueno, incluidos los trucos que no están escritos en ningún sitio."*
+2. Convierte la entrevista en Skill.
+3. Que la persona experta la valide.
+4. Distribúyela al equipo.
+5. Recoge feedback y mejora.
+
+## 7.14 Errores comunes con Skills
+
+| Error | Síntoma | Solución |
+|---|---|---|
+| Descripción vaga | No se activa nunca | Qué hace + cuándo + palabras clave |
+| Descripción demasiado amplia | Se activa cuando no toca | Acotar el caso de uso |
+| SKILL.md enorme | Claude se salta partes | Mover detalle a archivos de referencia |
+| Explicar lo obvio | Instrucciones largas sin efecto | Quitar lo que Claude ya sabe hacer |
+| Sin ejemplos | Resultado correcto pero sin tu estilo | Añadir 1–2 ejemplos reales |
+| Cálculos "a mano" | Errores numéricos | Script |
+| Nunca se actualiza | Se queda obsoleta | Revisión trimestral |
+
+## 7.15 Preguntas frecuentes
+
+**¿Las Skills funcionan en el plan gratuito?**
+⚠️ **VERIFICAR** disponibilidad por plan en el momento de publicar.
+
+**¿Puedo vender Skills?**
+Son archivos de texto y código que tú creas, así que puedes distribuirlas como producto o como bonus (como hace este libro). Cuida la calidad y la documentación.
+
+**¿Una Skill puede usar conectores?**
+Sí. Las instrucciones de una Skill pueden indicar que use los conectores disponibles (por ejemplo, "busca los datos en el CRM"). Es una de las combinaciones más potentes.
+
+**¿Las Skills de otros son seguras?**
+Revisa siempre su contenido antes de instalarlas, especialmente scripts e instrucciones que envíen información a sitios externos.
+
+## 7.16 Resumen
 - Una Skill = carpeta con `SKILL.md` + recursos opcionales.
 - La descripción decide cuándo se usa: qué hace + cuándo.
 - Concisa, enfocada, con ejemplos y scripts para lo determinista.
