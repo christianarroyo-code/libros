@@ -74,4 +74,76 @@ Claude Code empezó como herramienta de terminal para programadores y hoy existe
 - **¿Hay archivos, carpetas o código de por medio?** → Claude Code.
 - **¿Quieres que pase automáticamente sin ti?** → agentes, tareas programadas o API (capítulos 10 y 11).
 
+## 3.7 La app móvil: más que un chat de bolsillo
+
+La app móvil suele infrautilizarse. Usos con mucho retorno:
+
+- **Modo voz para pensar en voz alta.** Mientras caminas: "Ayúdame a ordenar las ideas para la presentación del jueves. Hazme preguntas". Al llegar, pide un resumen estructurado.
+- **Cámara como entrada.** Una pizarra después de una reunión, el ticket de un proveedor, una etiqueta de un producto de la competencia, un escaparate que te inspira, un error en la pantalla del ordenador de un cliente.
+- **Dictado de notas largas.** Hablar es tres veces más rápido que escribir. Dicta el borrador de un email o de un artículo y pide que lo ordene.
+- **Continuidad.** Los chats y Projects se sincronizan: empiezas en el móvil, sigues en el ordenador.
+
+💡 **Truco:** crea un Project "Bandeja de ideas" y úsalo solo desde el móvil para capturar ideas por voz. Una vez a la semana, desde el ordenador, pide que las clasifique.
+
+## 3.8 La app de escritorio: tu centro de trabajo
+
+Ventajas sobre la web:
+- **Atajo de teclado global** para abrir Claude desde cualquier aplicación sin cambiar de ventana. ⚠️ **VERIFICAR** el atajo vigente.
+- **Conectores locales:** acceso a archivos y aplicaciones de tu ordenador mediante servidores MCP locales o extensiones de escritorio.
+- **Claude Code integrado** en algunas versiones, para trabajar con carpetas sin usar la terminal.
+- **Dictado y capturas de pantalla** rápidas.
+
+Si usas Claude más de una hora al día, instala la app de escritorio.
+
+## 3.9 Claude dentro de otras herramientas
+
+Claude también está presente en herramientas que probablemente ya usas: extensiones para el navegador, integraciones con hojas de cálculo y documentos de oficina, con Slack, con editores de código y con plataformas de terceros que usan Claude por dentro. ⚠️ **VERIFICAR** el catálogo vigente.
+
+La lógica para decidir:
+- Si la tarea **vive dentro de una herramienta** (una hoja de cálculo, un hilo de Slack, una página web), usar Claude ahí evita copiar y pegar.
+- Si la tarea **cruza varias herramientas** (correo + calendario + documentos), mejor la app de Claude con conectores.
+
+## 3.10 Artifacts: ejemplos que puedes pedir hoy
+
+Para que te hagas una idea del alcance, todos estos se pueden pedir en un solo mensaje y luego refinar:
+
+| Artifact | Prompt de partida |
+|---|---|
+| Calculadora de presupuesto | "Calculadora para que mis clientes estimen el coste de una reforma de baño según metros, calidad y extras" |
+| Cuestionario de diagnóstico | "Test de 10 preguntas que diga al usuario qué plan de mi gimnasio le conviene" |
+| Panel de datos | "Con este CSV de ventas, un panel con filtros por mes y producto y 4 gráficos" |
+| Simulador financiero | "Simulador de hipoteca con amortización anticipada y gráfico" |
+| Juego educativo | "Juego de preguntas sobre la tabla periódica para 2º de ESO con puntuación" |
+| Diagrama | "Diagrama de flujo del proceso de alta de un cliente en mi empresa" |
+| Mini-CRM personal | "Una app para apuntar contactos, última interacción y próximo paso, que guarde los datos" |
+| Presentación | "Presentación de 8 diapositivas para presentar mi proyecto a inversores" |
+
+Algunos Artifacts pueden incluso **usar a Claude por dentro** (por ejemplo, un generador de ideas que llama a la IA cuando el usuario pulsa un botón) o **guardar datos** entre visitas. ⚠️ **VERIFICAR** qué capacidades están disponibles y en qué planes.
+
+### Cómo iterar un Artifact como un profesional
+1. **Primera versión funcional**: pide lo mínimo que funcione.
+2. **Diseño**: "Hazlo más limpio, con más espacio en blanco, tipografía más grande, colores de mi marca (#2B4C7E y #F2A541)".
+3. **Usabilidad**: "Pruébalo como lo haría un usuario de 60 años en móvil. ¿Qué le confundiría? Arréglalo".
+4. **Detalles**: textos de ayuda, validaciones, mensajes de error amables.
+5. **Compartir**: publícalo y envía el enlace, o pide el código para incrustarlo en tu web.
+
+## 3.11 Combinaciones ganadoras
+
+Las superficies no son excluyentes. Algunas combinaciones de usuarios avanzados:
+
+- **Móvil (captura por voz) → Project (organiza) → Artifact (entregable)**: de idea suelta a documento compartible.
+- **Chat (diseña) → Claude Code (construye)**: defines una web o herramienta conversando y luego Claude Code la construye en archivos reales.
+- **Project (contexto) + conectores (datos) + Skill (procedimiento)**: el informe semanal que se hace casi solo.
+
+## 3.12 Preguntas frecuentes
+
+**¿Lo que hago en la web aparece en el móvil?**
+Sí, los chats y Projects se sincronizan con tu cuenta.
+
+**¿Claude Code consume el mismo límite que el chat?**
+En los planes de suscripción, el uso suele compartirse entre superficies. ⚠️ **VERIFICAR** cómo se contabiliza en tu plan.
+
+**¿Puedo compartir un Project con mi equipo?**
+En los planes de equipo y empresa, sí, con distintos niveles de permiso.
+
 ✍️ **TU EXPERIENCIA** — *Describe tu configuración diaria: qué superficies usas, en qué momento del día, para qué.*

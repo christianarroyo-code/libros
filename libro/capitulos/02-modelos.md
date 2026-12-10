@@ -77,7 +77,82 @@ Claude está disponible en:
 
 Toma una tarea real y difícil de tu trabajo. Ejecútala con el modelo mediano sin pensamiento, con el mediano con pensamiento, y con el grande con pensamiento. Anota calidad y tiempo. Ahora tienes tu propia tabla de decisión, que vale más que cualquier benchmark.
 
-## 2.6 Resumen
+## 2.6 Ejemplo real: la misma tarea en tres configuraciones
+
+**Tarea:** "Tengo una tienda online de café de especialidad. Las ventas han caído un 18 % en tres meses. Te adjunto el informe de ventas por producto, el de tráfico web y las reseñas del trimestre. ¿Qué está pasando y qué hago?"
+
+**Modelo pequeño, sin pensamiento extendido.** Responde en segundos. Resume bien los datos y da recomendaciones razonables pero genéricas: "mejora el SEO, lanza promociones, cuida las reseñas". No cruza fuentes.
+
+**Modelo mediano, con pensamiento extendido.** Tarda algo más. Detecta que la caída se concentra en dos productos, que el tráfico no ha caído (el problema es la conversión) y que en las reseñas aparece varias veces "llegó tarde". Propone revisar la logística y la ficha de esos dos productos.
+
+**Modelo grande, con pensamiento extendido.** Además de lo anterior, observa que la caída empezó la misma semana en que cambiaron los gastos de envío (dato que aparecía en una nota del informe), estima el impacto de cada causa, propone un experimento para confirmar la hipótesis y prioriza acciones por impacto y esfuerzo.
+
+**Conclusión:** para resumir datos, el pequeño basta. Para *diagnosticar*, el razonamiento marca la diferencia. Para decisiones con dinero en juego, el grande con pensamiento extendido paga su coste.
+
+## 2.7 Coste, velocidad y calidad: el triángulo
+
+Siempre eliges dos de tres:
+
+```
+          Calidad
+            /\
+           /  \
+          /    \
+   Velocidad ── Coste bajo
+```
+
+- **Calidad + velocidad** → modelo grande sin pensamiento extendido (caro).
+- **Calidad + coste bajo** → modelo mediano con buen prompt y pensamiento (más lento).
+- **Velocidad + coste bajo** → modelo pequeño (menos profundo).
+
+En las apps de suscripción, "coste" se traduce en consumo de tu límite de uso: el modelo grande con pensamiento extendido agota el límite más deprisa. Úsalo para lo que lo merece.
+
+## 2.8 Estrategia de "escalado": empieza abajo, sube si hace falta
+
+Los profesionales no usan siempre el modelo más potente. Usan este flujo:
+
+1. **Borrador con el mediano.** La mayoría de las veces es suficiente.
+2. **Si falla, ¿es el prompt o el modelo?** Revisa contexto y ejemplos primero.
+3. **Sube al grande** solo para la parte difícil (por ejemplo, la sección de estrategia del informe, no el informe entero).
+4. **Baja al pequeño** para tareas mecánicas derivadas: formatear, clasificar, extraer.
+
+En la API y en los agentes esto se automatiza: un modelo grande planifica y modelos pequeños ejecutan subtareas (capítulo 10).
+
+## 2.9 Señales de que necesitas otro modelo
+
+**Sube de nivel si:**
+- Ignora alguna de tus instrucciones aunque estén claras.
+- Se pierde en documentos largos o mezcla datos de fuentes distintas.
+- Las conclusiones son superficiales en un análisis complejo.
+- En programación, propone soluciones que no funcionan una y otra vez.
+
+**Baja de nivel si:**
+- La tarea es mecánica y el resultado ya era perfecto con un modelo menor.
+- Necesitas respuesta inmediata.
+- Estás procesando volumen en la API y el coste se dispara.
+
+## 2.10 Modelos y "personalidad"
+
+Distintos modelos y generaciones tienen matices de estilo: unos son más concisos, otros más exhaustivos; unos siguen las instrucciones de forma más literal. Cuando cambias de modelo (o cuando sale una generación nueva):
+
+1. **Prueba tus prompts y Skills más importantes** con el modelo nuevo antes de cambiarlo todo.
+2. **Revisa las instrucciones demasiado insistentes.** Lo que antes necesitaba "SIEMPRE haz X" puede provocar exceso de celo en un modelo más obediente.
+3. **Ajusta la longitud** si el nuevo es más escueto o más extenso de lo que quieres.
+
+💡 **Truco:** mantén un pequeño "banco de pruebas" personal: 5 tareas reales con un resultado que consideres excelente. Cuando cambie el modelo, ejecútalas y compara. En diez minutos sabes si tienes que ajustar algo.
+
+## 2.11 Preguntas frecuentes
+
+**¿El modelo más nuevo es siempre mejor?**
+Normalmente sí en capacidad general, pero no necesariamente en *tu* tarea concreta con *tu* prompt. Por eso existe el banco de pruebas.
+
+**¿Por qué a veces responde distinto a la misma pregunta?**
+Los modelos tienen un componente aleatorio. Para tareas donde necesitas consistencia, da instrucciones y ejemplos más precisos o, en la API, ajusta los parámetros.
+
+**¿Puedo cambiar de modelo en mitad de una conversación?**
+En muchas superficies, sí. Es útil: empieza con el mediano y, cuando llegues a la parte difícil, cambia al grande.
+
+## 2.12 Resumen
 
 - Pequeño = rápido y barato; mediano = equilibrio; grande = máxima capacidad.
 - El pensamiento extendido mejora tareas de razonamiento; no lo necesitas para todo.
