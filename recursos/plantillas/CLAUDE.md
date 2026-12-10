@@ -18,4 +18,3 @@
 - Antes de terminar una tarea: [verificación].
 - No modificar [archivos/carpetas] sin preguntar.
 - Commits pequeños con mensajes descriptivos.
-```

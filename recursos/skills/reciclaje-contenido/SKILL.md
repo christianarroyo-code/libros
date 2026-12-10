@@ -24,3 +24,11 @@ Si no se indica, pregunta qué canales usa el usuario. Por defecto: blog, Linked
 ## Reglas
 - Mantén la voz del autor; aplica los criterios de la Skill humanizar-texto si está disponible.
 - No añadas datos que no estén en el original.
+
+## Ejemplo
+**Entrada:** transcripción de un vídeo de 20 minutos sobre cómo elegir hosting.
+
+**Salida (extracto):** idea 3 "el hosting barato sale caro cuando hay que migrar" → post de LinkedIn con gancho "Me ahorré 60 € al año en hosting. La migración costó 400." y guion de vídeo corto con la misma historia.
+
+## Requisitos
+Ninguno especial. Si el original es un vídeo, pásale la transcripción.

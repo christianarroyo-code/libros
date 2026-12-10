@@ -203,3 +203,4 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 - Política de una página, piloto con grupo motor, despliegue por departamentos.
 - Formación con trabajo real, corta y frecuente.
 - Mide adopción e impacto; gobierna con ligereza.
+- Para dirección: plantillas de coste total, riesgos, proveedores, RACI e incidentes en el Anexo K.

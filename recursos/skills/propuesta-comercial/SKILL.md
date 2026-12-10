@@ -26,3 +26,14 @@ Sigue `plantilla.md` en este orden. Mantén la propuesta en 2–4 páginas.
 - [ ] 3 opciones de precio claras, con lo que incluye cada una
 - [ ] Próximos pasos con fecha
 - [ ] Sin precios inventados
+
+## Ejemplo
+**Entrada:** "Propuesta para una clínica dental de Castellón que quiere web nueva con reserva online. Tarifas en tarifas.md."
+
+**Salida (extracto):** abre con "Hoy el 70 % de vuestras citas entran por teléfono en horario de consulta…" (si el dato lo dio el cliente), tres opciones con lo que incluye cada una y totales calculados con `scripts/totales.py`.
+
+## Cálculo de precios
+Si hay que sumar partidas, ejecuta `python scripts/totales.py partidas.csv` (columnas: concepto, horas, precio_hora, opcion). Nunca sumes de cabeza.
+
+## Requisitos
+Ejecución de código activada para el script. Sin ella, la Skill funciona pero avisa de que los totales deben revisarse a mano.

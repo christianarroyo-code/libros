@@ -29,3 +29,14 @@ Asistentes: [lista]
 - Solo lo que se dijo. Si un responsable o plazo no está claro, escribe "por confirmar"; no lo inventes.
 - Distingue decisiones (acordadas) de ideas (mencionadas).
 - Si la transcripción tiene errores evidentes de reconocimiento de voz, corrige el sentido, no inventes contenido.
+
+## Ejemplo
+**Entrada:** "Marta: vale, entonces lanzamos la web el 15. Luis, ¿te encargas de los textos? Luis: sí, pero necesito las fotos antes del 10. Marta: las pido yo. Lo del blog lo vemos más adelante."
+
+**Salida (extracto):**
+- Decisión: lanzar la web el día 15.
+- Tareas: Textos de la web — Luis — antes del 15 · Conseguir fotos — Marta — antes del 10.
+- Temas abiertos: blog — falta decidir si entra en esta fase.
+
+## Requisitos
+Ninguno especial. Con una grabación, transcríbela antes (la app no transcribe audio largo dentro de una Skill).

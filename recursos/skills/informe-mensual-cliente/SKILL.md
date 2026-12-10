@@ -20,3 +20,11 @@ Usa los archivos o conectores disponibles. Haz todos los cálculos con la herram
 - Lenguaje para alguien que no es experto.
 - No ocultes los malos resultados; explícalos y propone acción.
 - Si faltan datos, dilo explícitamente.
+
+## Ejemplo
+**Entrada:** CSV de Google Analytics de octubre y septiembre + "Cliente: tienda de muebles. Este mes cambiamos las fotos de producto."
+
+**Salida (extracto del resumen ejecutivo):** "Las sesiones bajaron un 4 % (estacional, igual que en 2025), pero la conversión subió del 1,1 % al 1,4 %, coincidiendo con las fotos nuevas. Probable, no seguro: hay que confirmarlo en noviembre. Próximo paso: aplicar las fotos nuevas a las 30 fichas restantes."
+
+## Requisitos
+Ejecución de código o herramienta de análisis activada para los cálculos y gráficos.

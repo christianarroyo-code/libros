@@ -47,3 +47,4 @@
 - H. Autoevaluación por capítulo
 - I. Proyecto final integrador
 - J. Recursos y fuentes oficiales
+- K. Kit para dirección: coste, riesgos y gobierno

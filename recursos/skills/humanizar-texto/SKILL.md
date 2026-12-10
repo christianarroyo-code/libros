@@ -25,3 +25,13 @@ description: Revisa y reescribe textos para eliminar rasgos típicos de escritur
 - Preferir lo concreto: un ejemplo, un número, un nombre.
 - Permitir opinión y algo de imperfección natural.
 - Mantener el registro del autor (tuteo/usted, español de España o de América).
+
+## Ejemplo
+**Antes:** "En el mundo actual, la IA no es solo una herramienta, sino un aliado fundamental para potenciar tu negocio y llevarlo al siguiente nivel."
+
+**Después:** "Llevo seis meses usando IA para escribir presupuestos. Tardo la mitad y los clientes no han notado la diferencia, salvo que respondo antes."
+
+Cambios: quitada la estructura "no solo… sino", tres comodines y la promesa vaga; añadido un ejemplo concreto (pide al usuario el dato real si no lo da).
+
+## Requisitos
+Ninguno especial.

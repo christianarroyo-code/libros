@@ -17,3 +17,11 @@ description: Escribe posts de LinkedIn con la voz del usuario, ganchos fuertes y
 - Sin hashtags en el cuerpo; 0–3 al final.
 - Nada de frases de autoayuda genérica. Experiencia concreta > consejo abstracto.
 - Si el usuario tiene ejemplos de posts suyos, imita su estilo.
+
+## Ejemplo
+**Entrada:** "Post sobre que he dejado de hacer presupuestos gratis de diseño web."
+
+**Ganchos propuestos:** "He dejado de hacer presupuestos gratis. Y cierro más proyectos." / "El presupuesto gratis me costaba 4 horas por cliente." / "Cobro por la primera reunión. Esto es lo que pasó."
+
+## Requisitos
+Ninguno especial. Funciona mejor con 3–5 posts tuyos de ejemplo en el Project.

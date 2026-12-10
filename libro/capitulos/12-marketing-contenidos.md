@@ -70,10 +70,15 @@ Ejemplos de cómo escribo yo: [pega 2–3 textos tuyos].
 
 ## Caso 12.5 — SEO: del keyword al artículo
 
-1. **Investigación:** *"Busca en la web qué responden los 5 primeros resultados para '[keyword]'. Resume qué cubren, qué les falta y qué intención de búsqueda hay detrás."*
-2. **Brief:** *"Crea un brief de artículo que supere a esos resultados: ángulo diferencial, estructura H2/H3, preguntas a responder, datos propios a incluir, enlaces internos a [mis URLs]."*
-3. **Redacción** por secciones con tu experiencia (añade datos y ejemplos propios: es lo que te diferencia de los artículos genéricos).
-4. **Optimización:** title, meta description, FAQ, datos estructurados.
+Claude no tiene volúmenes de búsqueda ni posiciones fiables: esos datos vienen de tus herramientas. Empieza por ellos.
+
+1. **Datos de partida:** exporta de Google Search Console (Rendimiento → Consultas) las búsquedas por las que ya apareces, con clics, impresiones y posición media. Si usas Semrush, Ahrefs o similares, añade volumen y dificultad, ya sea con su exportación o con su conector.
+2. **Elección del tema:** *"Con este CSV de Search Console, detecta consultas con muchas impresiones y posición entre 8 y 20 (oportunidades cercanas), y agrúpalas por intención. Propón 5 artículos, cada uno con su consulta principal y secundarias."*
+3. **Investigación de resultados:** *"Busca en la web qué responden los primeros resultados para '[consulta]'. Resume qué cubren, qué les falta y qué intención hay detrás. Cita las URL."* Ábrelas tú: la búsqueda web puede no ver lo mismo que tu Google local.
+4. **Brief:** *"Crea un brief que aporte algo que esos resultados no tienen: ángulo diferencial, estructura H2/H3, preguntas a responder, datos propios a incluir y enlaces internos a [mis URL]."*
+5. **Redacción** por secciones con tu experiencia (añade datos y ejemplos propios: es lo que te diferencia de los artículos genéricos).
+6. **Optimización:** title (unos 60 caracteres), meta description (unos 155), FAQ y datos estructurados. Pide a Claude que cuente los caracteres con la herramienta de análisis: contando "a ojo" falla.
+7. **Medición:** a las 6–8 semanas, compara en Search Console impresiones, clics y posición de esa URL.
 
 💡 **Visibilidad en buscadores de IA (GEO/AEO):** para que asistentes como Claude te citen, escribe respuestas directas al principio de cada sección, incluye datos concretos y propios, estructura clara y señales de autoría y experiencia.
 
@@ -91,11 +96,19 @@ inmediato; email 5 es la oferta con fecha límite real.
 
 ```text
 Producto: [x]. Público: [x]. Beneficio principal: [x]. Objeción principal: [x].
-Genera 30 variantes de anuncio para [Meta/Google/LinkedIn], respetando
-los límites de caracteres de cada campo. Organízalas por ángulo:
-dolor, deseo, prueba social, urgencia, curiosidad, comparación.
-Tabla: ángulo | titular | texto | CTA.
+Plataforma: [Meta / Google Ads búsqueda / LinkedIn].
+Límites de caracteres de cada campo: [pega los límites actuales de la
+plataforma].
+Genera 30 variantes organizadas por ángulo: dolor, deseo, prueba social,
+comparación, curiosidad y urgencia (solo si hay una fecha límite real).
+Tabla: ángulo | titular | nº caracteres | texto | nº caracteres | CTA.
+Calcula los caracteres con la herramienta de análisis y descarta las
+variantes que se pasen del límite.
 ```
+
+📅 Los límites cambian. Como referencia, en Google Ads (anuncios de búsqueda adaptables) los títulos tienen 30 caracteres y las descripciones 90. Compruébalos en la ayuda de cada plataforma antes de lanzar.
+
+**Cómo testear sin engañarte:** no lances las 30 a la vez. Elige 3–5 por ángulo, deja que cada una acumule suficientes impresiones y conversiones (cientos de clics, no decenas) y cambia una sola variable cada vez. Prueba social solo con testimonios reales y cifras verificables: la normativa de publicidad y de consumo te obliga a poder demostrarlas.
 
 ## Caso 12.8 — Landing page que convierte
 
@@ -118,11 +131,18 @@ Respeta mi voz. Cada pieza debe sostenerse sola.
 Sube la exportación de tu analítica (CSV) o conéctala vía conector:
 
 ```text
-Analiza estos datos de [periodo]. 1) Qué ha cambiado y por qué
-(hipótesis). 2) Qué contenido/campaña rinde por encima y por debajo.
-3) 5 acciones concretas priorizadas por impacto/esfuerzo.
-Usa la herramienta de análisis para los cálculos y crea gráficos.
+Analiza estos datos de [periodo] comparados con [periodo anterior].
+1) Qué ha cambiado, con cifras absolutas y porcentajes.
+2) Qué contenido o campaña rinde por encima y por debajo de la media.
+3) Hipótesis de por qué, marcadas como hipótesis.
+4) 5 acciones concretas priorizadas por impacto y esfuerzo.
+Reglas: usa la herramienta de análisis para todos los cálculos; no saques
+conclusiones de elementos con menos de [100] visitas o [20] conversiones;
+indica cuándo una diferencia puede ser ruido; si comparo periodos,
+avisa de efectos de estacionalidad o festivos; crea gráficos.
 ```
+
+**Antes de actuar:** una subida del 40 % sobre 15 conversiones puede ser casualidad. Para test A/B, pide a Claude que calcule la significación estadística y el tamaño de muestra necesario, y desconfía de cualquier conclusión que no sobreviva a otro periodo. Comprueba también que los datos están completos (filtros, cambios de etiquetado, consentimiento de cookies) antes de culpar o premiar a una campaña.
 
 ## Caso 12.11 — Análisis de competencia
 
