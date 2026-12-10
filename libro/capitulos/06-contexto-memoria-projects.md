@@ -83,10 +83,7 @@ Incluye un documento "Ejemplos de referencia" con tus mejores trabajos y por qu�
 
 Síntomas de un chat "saturado": Claude olvida instrucciones del principio, repite cosas, mezcla versiones.
 
-**Solución: el relevo.**
-> Resume esta conversación para continuarla en un chat nuevo: objetivo, decisiones tomadas, estado actual, próximos pasos y cualquier preferencia que te haya indicado. Formato listo para pegar.
-
-Abre chat nuevo, pega el resumen, sigue. Resultado: Claude "fresco" con todo lo importante.
+**Solución: el relevo.** Pide a Claude un documento de relevo (tienes la plantilla completa en la sección 6.11), abre chat nuevo, pega el resumen, sigue. Resultado: Claude "fresco" con todo lo importante.
 
 💡 **Truco:** una conversación = un tema. Si cambias de tema, cambia de chat.
 

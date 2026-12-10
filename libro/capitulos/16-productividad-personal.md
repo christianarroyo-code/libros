@@ -182,3 +182,8 @@ Activa un estilo personalizado a partir de tus mejores textos y pide, para cada 
 | Final del día | "Qué dejo cerrado, qué queda para mañana" | 5 min |
 | Viernes | Revisión semanal | 20 min |
 
+## Resumen
+
+- En lo personal, Claude ordena, prepara y explica: planificación, correo, documentos, trámites y decisiones.
+- Salud, dinero y asuntos legales: úsalo para entender y preparar preguntas, y decide con un profesional.
+- Una rutina corta (inicio del día, cierre y revisión semanal) rinde más que usarlo a ratos.

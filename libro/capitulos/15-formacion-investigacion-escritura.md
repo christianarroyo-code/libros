@@ -127,6 +127,8 @@ Convierte el conocimiento de la empresa en formación: *"A partir de este proced
 
 ## Bloque F — Investigación rigurosa
 
+*Este bloque amplía el C con un método más exigente, para trabajos académicos o informes que otros van a citar.*
+
 ### El protocolo de las tres verificaciones
 Para cualquier investigación que vayas a publicar o usar en decisiones:
 
@@ -150,6 +152,8 @@ Encuestas sin sesgos, guiones de entrevista, criterios de muestreo, plan de aná
 
 ## Bloque G — Escritura larga: técnicas de autor
 
+*Complementa el bloque D: allí está el proceso; aquí, técnicas para mantener la voz y el ritmo.*
+
 ### Mantener la coherencia en un texto largo
 - **Biblia del proyecto** en el Project: tesis central, lector ideal, glosario de términos que usas, decisiones de estilo ("decimos 'prompt', no 'instrucción'"), lista de anécdotas ya usadas (para no repetirlas).
 - **Resumen de cada capítulo terminado** (5 líneas) en un documento acumulado: así Claude sabe qué se ha dicho sin leer todo el libro cada vez.
@@ -167,3 +171,9 @@ La voz, las decisiones y lo que quieres decir son tuyos. Los textos más interes
 ### El método del "borrador sucio"
 Si te bloqueas: dicta o escribe sin parar lo que quieres decir, desordenado, durante 10 minutos. Pásaselo a Claude: *"Esto es mi borrador sucio. Ordénalo manteniendo mis palabras y mis ideas todo lo posible. No añadas ideas nuevas; marca con [?] lo que no se entienda."* Así el texto sigue siendo tuyo.
 
+## Resumen
+
+- Para aprender, usa a Claude como tutor que pregunta y corrige, no como atajo que te da la respuesta.
+- Para enseñar, prepara materiales y evaluaciones con criterios claros y revisa siempre el contenido.
+- Para investigar, exige fuentes, compruébalas y distingue lo verificado de lo probable.
+- Para escribir textos largos, trabaja por partes con un documento de referencia y conserva tu voz.

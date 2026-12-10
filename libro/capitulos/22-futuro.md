@@ -100,7 +100,13 @@ Cuanto más capaz es la IA, más importante se vuelve lo que aporta la persona q
 
 Este libro no te ha enseñado a sustituirte por Claude. Te ha enseñado a multiplicarte con él.
 
-## 22.10 Despedida
+## 22.10 Resumen
 
-Si has llegado hasta aquí y has hecho los casos prácticos, ya no usas Claude como la mayoría. Lo usas como un equipo. El siguiente paso es tuyo: elige una tarea de tu semana que todavía haces a mano y conviértela, hoy, en un sistema.
+- Las herramientas cambian cada pocos meses; el método (contexto, instrucciones claras, revisión y medición) se mantiene.
+- Dedica un rato fijo a ponerte al día y evalúa cada novedad con tus tareas reales, no con titulares.
+- Las habilidades que más valdrán son criterio, conocimiento del oficio y saber delegar y revisar.
+
+## 22.11 Despedida
+
+Si has llegado hasta aquí y has hecho los casos prácticos, tienes un método para trabajar con Claude que seguirá sirviéndote cuando cambien las herramientas. El siguiente paso es tuyo: elige una tarea de tu semana que todavía haces a mano y conviértela, hoy, en un sistema.
 

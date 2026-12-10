@@ -310,3 +310,9 @@ Unas 5 horas a la semana para una presencia constante en varios canales. Lo que 
 - Publicar sin revisión humana.
 - Sustituir tu experiencia: es lo que te diferencia de miles de contenidos generados.
 
+## Resumen
+
+- Empieza por un Project de marca con tu manual de voz y ejemplos reales: es la base de todos los casos.
+- Los datos (Search Console, analítica, plataformas de anuncios) los pones tú; Claude los ordena, analiza y redacta.
+- Cuenta caracteres y haz cálculos con la herramienta de análisis, y no saques conclusiones de muestras pequeñas.
+- Nada de testimonios, cifras ni urgencias inventadas, y siempre revisión humana antes de publicar.

@@ -215,3 +215,8 @@ Regla práctica: la IA ayuda a **preparar** (redactar, estructurar, resumir lo q
 | RR. HH. | Nada de decisiones automatizadas sobre personas |
 | Sector público | Transparencia y lenguaje claro |
 
+## Resumen
+
+- Cada sector reutiliza el mismo método: Project con contexto, Skills para lo repetitivo y revisión humana.
+- Lo que cambia son los límites: datos de salud, secreto profesional, decisiones sobre personas, normativa técnica.
+- Antes de aplicar un caso, revisa la tabla de precauciones de tu sector y el capítulo 18.

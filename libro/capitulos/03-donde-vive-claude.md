@@ -189,3 +189,8 @@ Sí: en los planes de suscripción, el límite de uso es común a la app, Claude
 **¿Puedo compartir un Project con mi equipo?**
 En los planes de equipo y empresa, sí, con distintos niveles de permiso.
 
+## 3.13 Resumen
+
+- Claude vive en el chat (web, escritorio, móvil), en Projects, en Artifacts, en Cowork, en Claude Code y dentro de otras herramientas.
+- Elige la superficie por la tarea: conversación para pensar, Project para un ámbito con contexto, Cowork para tareas sobre tus archivos, Claude Code para proyectos técnicos.
+- La primera hora bien invertida (preferencias, un Project y un prompt guardado) marca la diferencia el resto del libro.

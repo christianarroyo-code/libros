@@ -220,3 +220,9 @@ Con Claude Code, personas sin formación técnica construyen webs, herramientas 
 
 La regla: cuanto mayor es el daño posible si algo falla, más necesaria es la revisión de alguien que entienda el código.
 
+## 14.8 Resumen
+
+- El desarrollador pasa de escribir cada línea a especificar, revisar y decidir.
+- Especificación antes de código, tareas pequeñas, tests y revisión humana de todo lo que llega a producción.
+- Un buen CLAUDE.md de equipo y métricas reales (calidad, no solo velocidad) son lo que hace que funcione.
+- Cuanto mayor es el daño posible si algo falla, más necesaria es la revisión de alguien que entienda el código.

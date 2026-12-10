@@ -252,3 +252,8 @@ Un esquema de Projects y Skills para un negocio pequeño:
 | Finanzas | "Números" | informe-mensual | Hoja de facturación |
 | Clientes | "Soporte" | respuesta-resenas | Correo, helpdesk |
 
+## Resumen
+
+- Claude sirve para validar ideas, fijar precios, preparar ventas, ordenar procesos y analizar números, siempre con tus datos.
+- Las decisiones sobre personas (contratación, evaluación) no se delegan: Claude ayuda a preparar, no a decidir (capítulo 17.7).
+- Los contratos y las finanzas se revisan con un profesional antes de firmar o presentar.

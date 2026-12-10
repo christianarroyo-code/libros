@@ -77,7 +77,7 @@ Llamadas a la acción (rótalas; solo 1 de cada 5 vídeos debe vender):
 
 ### 11. LA SKILL DE RESEÑAS · Cap. 7
 **Rótulo:** RESPONDE TUS RESEÑAS / EN 10 SEGUNDOS
-**Gancho:** "Si tienes un negocio con reseñas en Google, esto te va a ahorrar horas."
+**Gancho:** "Si tienes un negocio con reseñas en Google, esto te va a ahorrar tiempo cada semana."
 **Desarrollo:** "Le enseñé a Claude cómo respondemos: nombrar algo concreto de la reseña, en negativas nunca discutir en público, ofrecer el email del encargado. [Pantalla: pego reseña → respuesta.] Ahora pego la reseña y sale con nuestro estilo."
 **Cierre:** CTA-C ("Comenta RESEÑAS y te paso la Skill").
 
@@ -164,8 +164,8 @@ Llamadas a la acción (rótalas; solo 1 de cada 5 vídeos debe vender):
 **Cierre:** CTA-C ("Comenta RECICLAR").
 
 ### 25. EL INFORME DE LOS LUNES · Cap. 8
-**Rótulo:** 2 HORAS CADA LUNES / CONVERTIDAS EN 10 MIN
-**Gancho:** "Una directora tardaba dos horas cada lunes en saber cómo iba su empresa."
+**Rótulo:** EL INFORME DEL LUNES / SIN RECOPILAR A MANO
+**Gancho:** "Imagina que el lunes llegas y el informe de tu empresa ya está hecho." *(Caso ilustrativo: dilo así en el vídeo.)*
 **Desarrollo:** "Conectó CRM, facturación, tareas y correo. Ahora el informe está listo: ventas, cobros pendientes, tareas atrasadas, quejas de clientes y tres decisiones que debería tomar. Ella dedica el lunes a decidir, no a recopilar."
 **Cierre:** CTA-L (cap. 8).
 
