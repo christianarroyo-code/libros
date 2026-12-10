@@ -86,4 +86,89 @@ Project atención al cliente · Skills: descripción de producto, respuesta a re
 ### Formador/creador de contenido
 Project del curso · Skills: guion de vídeo, reciclaje de contenido, newsletter · Conectores: plataforma de cursos, redes · Agentes: reciclaje automático tras cada vídeo publicado.
 
+## 19.7 Ejemplo detallado: el sistema de una agencia de 4 personas
+
+**Agencia:** marketing digital para clínicas y centros de salud privados. 4 personas, 18 clientes con cuota mensual.
+
+**Problema inicial:** el 40 % del tiempo se iba en tareas repetitivas (informes, contenido estándar, propuestas, actas) y no quedaba tiempo para estrategia ni para captar clientes.
+
+**Capa 1 — Prompting y preferencias.** Formación interna de 2 sesiones con el método CLARO. Cada persona configura sus preferencias.
+
+**Capa 2 — Projects.**
+- Un Project por cliente: ficha del cliente, manual de voz, plan anual, informes anteriores.
+- Project "Agencia": servicios, precios, procesos, casos de éxito.
+
+**Capa 3 — Skills de equipo** (en un repositorio compartido):
+- `informe-mensual-cliente` (con script de cálculo de variaciones)
+- `propuesta-comercial`
+- `post-salud` (contenido sanitario sin promesas ni afirmaciones no verificadas, con checklist legal)
+- `acta-reunion`
+- `respuesta-resenas-clinica`
+
+**Capa 4 — Conectores.** Analítica web, gestor de anuncios, email marketing, Drive, gestor de proyectos, correo y calendario.
+
+**Capa 5 — Agentes.**
+- Día 1 de cada mes: borrador de informe mensual de cada cliente en su carpeta.
+- Cada lunes: resumen de estado de todos los proyectos y tareas atrasadas.
+- Tras cada reunión grabada: acta y tareas en el gestor de proyectos.
+
+**Resultados tras 4 meses** (✍️ *sustituye por datos reales si usas este caso*):
+- Informes mensuales: de 3 h a 45 min por cliente (revisión y conclusiones).
+- Contenido mensual: de 6 h a 2,5 h por cliente.
+- Capacidad: de 18 a 24 clientes sin contratar.
+- Lo que no cambió: las reuniones estratégicas, la relación con clientes y las decisiones creativas siguen siendo 100 % humanas, y son lo que los clientes más valoran.
+
+## 19.8 Cómo documentar tu sistema
+
+Un sistema que solo existe en tu cabeza no es un sistema. Mantén un documento "Mi sistema con Claude" (que también puede estar en un Project):
+
+```markdown
+# Mi sistema con Claude — actualizado [fecha]
+
+## Preferencias generales
+[copia de tus preferencias]
+
+## Projects
+| Nombre | Para qué | Documentos clave | Última revisión |
+
+## Skills
+| Nombre | Para qué | Versión | Problemas conocidos |
+
+## Conectores
+| Herramienta | Permisos | Para qué |
+
+## Automatizaciones
+| Nombre | Disparador | Qué hace | Dónde deja el resultado | Responsable |
+
+## Pendiente de mejorar
+- ...
+```
+
+Si trabajas en equipo, este documento es lo que permite que el sistema sobreviva a vacaciones, bajas o cambios de personal.
+
+## 19.9 Del sistema personal al activo de negocio
+
+Cuando tu sistema funciona, se convierte en un activo:
+- **Para ti:** capacidad para atender más clientes o trabajar menos horas.
+- **Para tu equipo:** cualquier persona nueva es productiva antes.
+- **Para tu negocio:** procesos documentados que aumentan su valor.
+- **Como producto:** tus Skills, plantillas y procesos pueden enseñarse o venderse (capítulo 21).
+
+## 19.10 Preguntas frecuentes
+
+**¿Cuánto tiempo lleva montar el sistema?**
+El plan de 30 días (19.3) con 2–4 horas a la semana es realista para una persona. Un equipo, con el plan de implantación del capítulo 20, unos 90 días.
+
+**¿Qué hago si cambia la herramienta?**
+Tus activos principales son portables: prompts, procedimientos y Skills son texto. Los principios (contexto, procedimientos claros, verificación, automatización con supervisión) se aplican a cualquier herramienta.
+
+**¿Y si no tengo tiempo para montar nada?**
+Empieza solo por la capa de preferencias y un Project. Son 30 minutos y ya notarás la diferencia. El resto, cuando el ahorro te libere tiempo.
+
+## 19.11 Resumen
+- Construye de abajo arriba: prompting, preferencias, Projects, Skills, conectores, agentes.
+- Audita tus tareas: repetitivas con poco criterio se automatizan; las de alto criterio, se colaboran.
+- Implanta en 30 días y revisa cada mes.
+- Documenta tu sistema: es un activo.
+
 ✍️ **TU EXPERIENCIA** — *Tu sistema completo, con capturas.*

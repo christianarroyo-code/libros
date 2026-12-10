@@ -46,7 +46,36 @@ Con la prudencia que exige cualquier predicción:
 4. **Pensar en sistemas:** procesos, no tareas sueltas.
 5. **Lo humano:** relaciones, confianza, experiencia vivida, responsabilidad.
 
-## 22.5 Despedida
+## 22.5 Cómo evaluar una novedad en 10 minutos
+
+Cada mes saldrán funciones nuevas. Para no perseguirlas todas:
+
+1. **¿Qué problema resuelve?** Si no es un problema que tengas, ignórala por ahora.
+2. **¿Sustituye algo que ya haces?** Si mejora un flujo existente, pruébala con un caso real.
+3. **¿Cuál es el coste de adoptarla?** Tiempo de aprendizaje, cambios en tu sistema, precio.
+4. **Prueba de 10 minutos:** usa tu banco de pruebas (capítulo 2.10) o una tarea real.
+5. **Decide:** adoptar, esperar o descartar. Anótalo en tu documento de sistema.
+
+## 22.6 Preguntas que conviene hacerse para 2027–2028
+
+- ¿Qué partes de mi trabajo serán delegables por completo a agentes en dos años? ¿Cómo me preparo?
+- ¿Qué parte de mi valor depende de tareas que la IA hará mejor y más barato? ¿Qué parte depende de criterio, relaciones y responsabilidad?
+- ¿Cómo me encontrarán mis clientes cuando busquen con asistentes de IA en lugar de buscadores tradicionales?
+- ¿Qué conocimiento mío podría empaquetar en Skills, productos o servicios?
+- ¿Qué habilidades debo reforzar en mi equipo?
+
+Pide a Claude que te ayude a pensar sobre ellas: *"Hazme una entrevista sobre mi trabajo y ayúdame a construir un plan de adaptación a la IA para los próximos dos años."*
+
+## 22.7 Tu plan personal de aprendizaje continuo
+
+| Frecuencia | Acción | Tiempo |
+|---|---|---|
+| Semanal | Probar una técnica o caso nuevo del libro | 30 min |
+| Mensual | Revisión del sistema + novedades | 30–60 min |
+| Trimestral | Revisión de Skills, Projects y automatizaciones; actualizar preferencias | 2 h |
+| Anual | Repasar este libro (o su nueva edición) y redefinir tu sistema | 1 día |
+
+## 22.8 Despedida
 
 Si has llegado hasta aquí y has hecho los casos prácticos, ya no usas Claude como la mayoría. Lo usas como un equipo. El siguiente paso es tuyo: elige una tarea de tu semana que todavía haces a mano y conviértela, hoy, en un sistema.
 

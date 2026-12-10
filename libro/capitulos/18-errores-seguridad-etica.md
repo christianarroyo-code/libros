@@ -71,4 +71,75 @@ Para cualquier contenido que vaya a publicarse o a usarse en una decisión:
 
 Anthropic publica los principios que guían el comportamiento de Claude (su "constitución") y políticas de uso. Entenderlas te ayuda a saber por qué Claude a veces rechaza algo o pide contexto. Si una petición legítima es rechazada, normalmente basta con **explicar el contexto y el propósito**: "Soy profesor de seguridad informática y preparo un ejercicio para mi clase…".
 
+## 18.9 Casos reales de errores (y cómo se habrían evitado)
+
+Estos tipos de incidentes se han repetido muchas veces en distintas empresas y profesiones. Los presentamos de forma genérica.
+
+**La cita que no existía.** Un profesional presentó un escrito con referencias a resoluciones que el asistente de IA había "recordado" con todo detalle: número, fecha, fragmento literal. No existían. *Prevención:* toda referencia se verifica en la fuente oficial antes de usarla. Sin excepciones.
+
+**El precio inventado.** Un chatbot de atención al cliente prometió un descuento que la empresa no ofrecía y el cliente exigió que se cumpliera. *Prevención:* el prompt de sistema prohíbe prometer precios o compensaciones; los precios solo pueden venir de una herramienta conectada a la fuente oficial; escalado a humano para cualquier compensación.
+
+**El email enviado a quien no debía.** Un flujo automático redactaba y **enviaba** respuestas. Un correo de un proveedor con instrucciones confusas hizo que se enviara información interna. *Prevención:* modo borrador para todo lo que sale fuera; listas de destinatarios permitidos; nunca dar autonomía de envío en flujos que leen contenido de terceros.
+
+**El análisis con un cálculo "a ojo".** Un informe financiero incluía un porcentaje calculado mentalmente por el modelo, con un error de varios puntos. *Prevención:* cálculos siempre con la herramienta de análisis o con código; pedir que muestre el cálculo.
+
+**El contenido que sonaba a todos los demás.** Una marca publicó durante meses contenido generado sin revisión. El alcance cayó y los comentarios empezaron a señalar que "parecía escrito por un robot". *Prevención:* manual de voz, aportación personal en cada pieza, Skill de humanización y revisión humana.
+
+**El dato confidencial en una cuenta personal.** Un empleado subió un documento estratégico a su cuenta personal gratuita de un asistente de IA para resumirlo. *Prevención:* política clara, herramientas corporativas aprobadas y formación.
+
+## 18.10 Señales de alarma en una respuesta
+
+Desconfía especialmente cuando veas:
+- **Precisión sospechosa** en datos que no le has dado (cifras exactas, fechas concretas, citas literales).
+- **Referencias muy convenientes** que encajan perfectamente con lo que querías oír.
+- **Tono de certeza absoluta** en temas discutidos.
+- **Respuestas que cambian** si repites la pregunta (indica incertidumbre).
+- **Datos "recientes"** sin búsqueda web activada.
+- **Código que "debería funcionar"** pero no se ha ejecutado.
+
+## 18.11 Seguridad práctica: configuración recomendada
+
+| Ámbito | Configuración |
+|---|---|
+| Cuenta | Autenticación en dos pasos; plan adecuado para datos profesionales |
+| Privacidad | Revisar si tus chats se usan para mejorar modelos y decidir conscientemente |
+| Projects | Separar clientes; no mezclar información confidencial de varios clientes |
+| Conectores | Solo los necesarios; revisar permisos cada trimestre; desconectar los que no uses |
+| Claude Code | Permisos acotados; sin acceso a carpetas con secretos; git para poder deshacer |
+| API | Claves en variables de entorno o gestor de secretos; límites de gasto; rotación de claves |
+| Agentes | Modo borrador; registro; confirmación humana en acciones irreversibles |
+| Skills/plugins | Solo de fuentes de confianza; revisar contenido y scripts |
+
+## 18.12 Accesibilidad e inclusión
+
+La IA puede ser una gran herramienta de inclusión, y también reproducir exclusiones si no se cuida:
+- **A favor:** lectura fácil, resúmenes, dictado por voz, descripción de imágenes, traducción, apoyo a personas con dislexia o TDAH para organizar tareas.
+- **Precauciones:** revisar que los textos generados usan lenguaje inclusivo cuando corresponde, que las imágenes y ejemplos representan la diversidad de tu público, y que los productos que construyes (webs, Artifacts) son accesibles (contraste, textos alternativos, navegación con teclado). Pide explícitamente: *"Revisa la accesibilidad de esta página según WCAG y corrige los problemas."*
+
+## 18.13 Impacto ambiental
+
+Entrenar y usar modelos grandes consume energía. Sin dramatizar ni ignorarlo, buenas prácticas que además ahorran dinero:
+- Usa el modelo adecuado: no el más grande para todo.
+- Evita regenerar decenas de veces: mejor un buen prompt.
+- Usa caché y lotes en la API.
+- No automatices por automatizar.
+
+## 18.14 Preguntas frecuentes
+
+**¿Puedo fiarme de Claude para temas médicos o legales?**
+Para entender, prepararte y hacer mejores preguntas, sí es muy útil. Para decidir, consulta a un profesional. Y verifica cualquier dato concreto.
+
+**¿Es legal usar textos generados por IA en mi web o mis libros?**
+En general, sí, aunque la protección por derechos de autor de lo generado puede ser limitada según el país. Tu aportación creativa refuerza tu posición. Revisa también las políticas de cada plataforma donde publiques.
+
+**¿Qué hago si Claude rechaza algo legítimo?**
+Explica el contexto profesional y el propósito. Si sigue sin poder ayudarte, reformula la tarea o divídela; a veces el rechazo se debe a cómo está formulada la petición.
+
+## 18.15 Resumen
+- Conoce los límites: alucinaciones, fecha de corte, cálculos, contexto, complacencia.
+- Verifica lo crítico con el protocolo de verificación.
+- Privacidad: plan adecuado, anonimizar, nada de secretos.
+- Agentes y conectores: mínimo privilegio, borradores y confirmación humana.
+- Responsabilidad, transparencia y honestidad: firmas lo que publicas.
+
 ✍️ **TU EXPERIENCIA** — *Un error real que cometiste con la IA y lo que aprendiste.*
