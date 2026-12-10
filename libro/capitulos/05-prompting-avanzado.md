@@ -61,6 +61,7 @@ quejas más repetidas de la encuesta sin aumentar costes.
 ```
 
 Reglas de oro:
+
 - **3–5 ejemplos** suelen bastar.
 - **Variados:** que cubran casos distintos, incluidos casos límite.
 - **Representativos** del caso real, no "de juguete".
@@ -186,6 +187,7 @@ Claude "ve" imágenes con gran detalle, pero sigue necesitando contexto sobre qu
 > Estas son dos versiones del anuncio. ¿Cuál comunica mejor el beneficio principal en un vistazo y por qué? ¿Qué tomarías de cada una?
 
 💡 **Trucos:**
+
 - Si la imagen tiene mucho texto pequeño, súbela en la máxima resolución disponible o recórtala por zonas.
 - Indica qué parte es importante: "fíjate en la tabla de la esquina inferior derecha".
 - Para extraer datos de imágenes, pide siempre que señale lo que no se lee con claridad en lugar de adivinarlo.

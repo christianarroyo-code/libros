@@ -5,12 +5,14 @@ Una guía rápida para los problemas más frecuentes. Busca el síntoma y aplica
 ## Respuestas y calidad
 
 **"Las respuestas son genéricas."**
+
 1. Añade contexto: quién eres, para quién es, para qué se usará (cap. 4.2).
 2. Da un ejemplo de lo que te gusta.
 3. Pide que te haga preguntas antes de empezar.
 4. Usa un Project con tu información.
 
 **"Ignora una de mis instrucciones."**
+
 1. Comprueba que no contradice otra instrucción.
 2. Explica el porqué de la instrucción.
 3. Muévela a un lugar destacado (inicio o final) y exprésala en positivo.
@@ -46,6 +48,7 @@ Cada chat empieza de cero salvo memoria o Projects. Guarda lo importante en pref
 ## Projects y Skills
 
 **"El Project no usa mis documentos."**
+
 1. Menciona el documento por su nombre en la petición.
 2. Comprueba que el documento tiene texto (no es un escaneado sin texto).
 3. Elimina documentos contradictorios o duplicados.

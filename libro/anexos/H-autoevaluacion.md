@@ -5,86 +5,103 @@ Tres preguntas por capítulo para comprobar que has entendido lo esencial. Las r
 ## Preguntas
 
 **Capítulo 1 — Qué es Claude**
+
 1. ¿Qué es la ventana de contexto y qué ocurre con lo que no está en ella?
 2. ¿Por qué conviene a veces empezar un chat nuevo en lugar de seguir el mismo?
 3. ¿Cuáles son los cuatro niveles de uso de Claude?
 
 **Capítulo 2 — Modelos**
+
 1. ¿Qué modelo usarías para clasificar 10.000 comentarios y por qué?
 2. ¿Cuándo merece la pena el pensamiento extendido?
 3. ¿Qué es un "banco de pruebas" personal y para qué sirve?
 
 **Capítulo 3 — Superficies**
+
 1. ¿Cuál es la diferencia entre un chat y un Project?
 2. Cita tres tipos de Artifact útiles para un negocio.
 3. ¿Por qué es mejor editar el mensaje original que corregir con "no, así no"?
 
 **Capítulo 4 — Principios del prompt**
+
 1. ¿Qué significa cada letra de CLARO?
 2. ¿Qué es la prueba del becario brillante?
 3. ¿Por qué es mejor explicar el porqué de una instrucción?
 
 **Capítulo 5 — Prompting avanzado**
+
 1. ¿Dónde colocar los documentos largos en un prompt: arriba o abajo?
 2. ¿Qué riesgo tienen los ejemplos demasiado parecidos entre sí?
 3. ¿Qué es una cadena de prompts y qué ventaja tiene?
 
 **Capítulo 6 — Contexto y Projects**
+
 1. ¿Qué tres capas de contexto existen?
 2. ¿Qué cuatro pasos sigues para preparar el conocimiento de un Project?
 3. ¿Qué incluye un documento de relevo?
 
 **Capítulo 7 — Skills**
+
 1. ¿Qué es la divulgación progresiva y por qué importa?
 2. ¿Qué dos cosas debe decir la descripción de una Skill?
 3. ¿Cuándo conviene incluir scripts en una Skill?
 
 **Capítulo 8 — MCP y conectores**
+
 1. ¿Qué es MCP en una frase?
 2. ¿Qué es la inyección de prompts y cómo te proteges?
 3. ¿Por qué empezar con conectores en modo borrador?
 
 **Capítulo 9 — Claude Code**
+
 1. ¿Para qué sirve CLAUDE.md?
 2. ¿Qué diferencia hay entre una regla en CLAUDE.md y un hook?
 3. ¿Por qué usar el modo plan en tareas grandes?
 
 **Capítulo 10 — Agentes**
+
 1. ¿Qué hace que un sistema sea un "agente"?
 2. Enumera los siete elementos del lienzo del agente.
 3. ¿Cuándo NO conviene automatizar?
 
 **Capítulo 11 — API**
+
 1. ¿Qué dos funciones de la API ahorran más dinero en tareas repetidas o masivas?
 2. ¿Quién ejecuta realmente una herramienta en el *tool use*?
 3. ¿Por qué nunca debe estar la clave API en el navegador?
 
 **Capítulos 12–17 — Casos prácticos**
+
 1. ¿Qué aporta tu experiencia que Claude no puede generar?
 2. ¿Por qué no deben generarse testimonios con IA?
 3. Cita una precaución específica de los sectores salud, legal y hostelería.
 
 **Capítulo 18 — Errores y seguridad**
+
 1. ¿Qué cinco pasos tiene el protocolo de verificación?
 2. Cita tres señales de alarma en una respuesta.
 3. ¿Qué es el principio de mínimo privilegio?
 
 **Capítulo 19 — Sistemas**
+
 1. ¿Cuáles son las capas de la pirámide del sistema, de abajo arriba?
 2. ¿Qué tareas se automatizan y cuáles se colaboran?
 3. ¿Por qué documentar tu sistema?
 
 **Capítulo 20 — Empresa**
+
 1. ¿Por qué suelen fracasar las implantaciones de IA?
 2. ¿Qué es un grupo motor?
 3. ¿Qué preguntas debe responder la política de uso?
 
 **Capítulo 21 — Productos digitales**
+
 1. ¿Qué cuatro elementos diferencian un producto digital valioso de uno genérico?
 2. ¿Por qué validar antes de producir?
 3. Cita dos aspectos legales a revisar al vender un producto hecho con IA.
 
 **Capítulo 22 — Futuro**
+
 1. ¿Qué cambia rápido y qué no?
 2. ¿Cómo evalúas una novedad en 10 minutos?
 3. ¿Qué cinco habilidades valdrán más?

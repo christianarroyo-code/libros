@@ -106,6 +106,7 @@ sugiere. Sé directo.
 
 ### Caso 15.13 — Curso online completo
 Cadena de trabajo para crear un curso:
+
 1. **Promesa y alumno:** *"Quiero crear un curso sobre [tema]. Ayúdame a definir alumno ideal, transformación prometida (de dónde a dónde) y por qué pagaría."*
 2. **Temario:** módulos y lecciones con objetivo de aprendizaje cada una.
 3. **Guiones** de cada lección (formato de dos columnas: texto | pantalla).
@@ -128,6 +129,7 @@ Convierte el conocimiento de la empresa en formación: *"A partir de este proced
 
 ### El protocolo de las tres verificaciones
 Para cualquier investigación que vayas a publicar o usar en decisiones:
+
 1. **Existencia:** ¿la fuente existe? (abre el enlace, busca el título exacto).
 2. **Fidelidad:** ¿dice lo que Claude dice que dice? (lee el fragmento).
 3. **Calidad:** ¿es una fuente fiable para esta afirmación? (primaria vs. secundaria, fecha, autor, posibles intereses).
@@ -155,6 +157,7 @@ Encuestas sin sesgos, guiones de entrevista, criterios de muestreo, plan de aná
 
 ### Ficción y escritura creativa
 Claude es un buen compañero creativo si lo usas como tal:
+
 - Lluvia de ideas de tramas, giros y conflictos.
 - Fichas de personajes con contradicciones internas.
 - "Escribe esta escena desde el punto de vista de otro personaje" para descubrir matices.

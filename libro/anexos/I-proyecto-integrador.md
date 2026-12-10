@@ -15,6 +15,7 @@ Este proyecto reúne todo el libro en un solo caso guiado. Puedes seguirlo con e
 **1.2 Manual de voz** (caso 12.14). Sube 8 publicaciones suyas que funcionaron y 3 textos de competidores que no le gustan. Resultado: personalidad "cálida pero no cursi, artesana pero no antigua, cercana pero profesional"; palabras que usa ("barro", "manos", "tiempo") y que evita ("experiencia única", "mágico").
 
 **1.3 Projects.**
+
 - "Raíz — Marca y comunicación": manual de voz, catálogo de clases y precios, 10 mejores posts, FAQ.
 - "Raíz — Curso online": idea, alumno ideal, notas.
 - "Raíz — Administración": tarifas, proveedores, condiciones.
@@ -34,6 +35,7 @@ Lucía identifica sus tareas más repetitivas (auditoría del capítulo 19.2):
 | Administración y facturas | 2 | Claude Code |
 
 **Skills creadas:**
+
 1. `respuesta-consultas-raiz`: detecta qué quiere la persona (iniciación, torno, regalo, grupo), responde con fechas y plazas del documento del Project, y termina siempre con un siguiente paso claro.
 2. `presupuesto-taller-grupo`: pregunta número de personas, duración, fecha y si incluyen cocción y envío de piezas; calcula con un script; genera el presupuesto con la plantilla.
 3. `ficha-pieza`: a partir de una foto y cuatro datos (medidas, tipo de barro, esmalte, uso), escribe la descripción con la voz de la marca.

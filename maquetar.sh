@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 mkdir -p dist
-FILES="libro/00-portada-y-creditos.md libro/01-indice.md $(ls libro/capitulos/*.md | sort) $(ls libro/anexos/*.md | sort)"
+FILES="libro/00-portada-y-creditos.md libro/01-indice.md libro/02-introduccion.md $(ls libro/capitulos/*.md | sort) $(ls libro/anexos/*.md | sort)"
 cat $FILES > dist/dominar-claude-completo.md
 pandoc $FILES -o dist/dominar-claude.epub --toc --toc-depth=1 --metadata title="Dominar Claude" --metadata lang=es
 pandoc $FILES -s -o dist/dominar-claude.html --toc --toc-depth=1 --embed-resources --css estilo-libro.css --metadata title="Dominar Claude" --metadata lang=es

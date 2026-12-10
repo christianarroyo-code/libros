@@ -11,6 +11,7 @@
 **Cambia rápido:** nombres de modelos, precios, menús, límites, funciones concretas.
 
 **No cambia (o cambia muy despacio):**
+
 - Dar contexto claro produce mejores resultados.
 - Verificar lo importante.
 - Descomponer problemas grandes.

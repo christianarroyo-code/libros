@@ -11,6 +11,7 @@
 Un **agente** es un modelo que, en lugar de responder una vez, trabaja en bucle: **piensa → usa una herramienta → observa el resultado → decide el siguiente paso**, hasta cumplir un objetivo. Claude Code es un agente. La función de investigación de Claude es un agente. Y puedes construir los tuyos.
 
 La diferencia práctica:
+
 - **Chat:** "Redacta un email de seguimiento para este cliente."
 - **Agente:** "Cada viernes, revisa los clientes potenciales del CRM sin respuesta, redacta seguimientos personalizados, déjalos como borradores en mi correo y mándame un resumen."
 
@@ -143,6 +144,7 @@ Devuelve SOLO un JSON con:
 ```
 
 **3. Pasos siguientes:**
+
 - Guardar todo en la hoja/CRM de leads.
 - Crear borrador de email con `email_respuesta` (no enviar).
 - Si `puntuacion` ≥ 8 o `urgencia` ≥ 4 → mensaje a la directora: "Lead prioritario: {{resumen}}".
@@ -158,12 +160,14 @@ Devuelve SOLO un JSON con:
 Algunas superficies de Claude permiten programar tareas recurrentes sin herramientas externas: le das un prompt y una frecuencia, y Claude lo ejecuta con tus conectores. ⚠️ **VERIFICAR** disponibilidad y nombre de la función.
 
 Buenas tareas programadas:
+
 - Briefing diario (correo + calendario).
 - Revisión semanal de métricas.
 - Resumen de noticias del sector cada lunes.
 - Recordatorio de seguimiento a clientes sin respuesta.
 
 Cómo escribir el prompt de una tarea programada (no estarás ahí para aclarar nada):
+
 1. **Autosuficiente:** todo el contexto necesario dentro del prompt o en el Project.
 2. **Qué hacer si falta algo:** "Si un conector no responde, indícalo en el informe y continúa con el resto".
 3. **Formato fijo:** para que puedas leerlo en un minuto.
@@ -221,6 +225,7 @@ Para entender cómo funciona un sistema multiagente, veamos cómo se organizarí
 **Orquestador** (modelo grande): recibe el objetivo, lo divide en subtareas y define qué debe entregar cada agente.
 
 **Agentes investigadores** (en paralelo, cada uno con su contexto limpio):
+
 - Agente 1: tamaño de mercado y tendencias (fuentes públicas, informes sectoriales).
 - Agente 2: competidores principales (oferta, precios, posicionamiento).
 - Agente 3: opinión de clientes (reseñas en plataformas y foros).

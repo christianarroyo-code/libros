@@ -11,6 +11,7 @@
 Claude reduce drásticamente el coste de **producir**. Un curso, un libro, una plantilla o una pequeña aplicación que antes llevaba meses hoy puede tener un primer borrador en días.
 
 La trampa: **si producir es fácil para ti, también lo es para todos**. El mercado se está llenando de productos genéricos generados en una tarde. Lo que se vende y se recomienda es lo que tiene:
+
 - **Experiencia real** del autor (resultados, casos, errores).
 - **Especificidad** (un público concreto con un problema concreto).
 - **Calidad verificada** (información correcta, probada).
@@ -93,6 +94,7 @@ Recoge preguntas y feedback de los compradores. Cada pregunta frecuente es una m
 **Idea:** "Kit de IA para asesorías": 10 Skills para tareas repetitivas de asesorías (revisar documentación de clientes, calendario fiscal, emails de recordatorio, explicación de impuestos a clientes…).
 
 **Producción:**
+
 1. Entrevistas con 3 asesores (guion con Claude).
 2. Por cada tarea: hacerla con Claude con casos reales anonimizados, convertir en Skill (capítulo 7.6), probar.
 3. Documentación: guía de instalación, vídeo de 10 minutos, ejemplos.
@@ -107,6 +109,7 @@ Recoge preguntas y feedback de los compradores. Cada pregunta frecuente es una m
 **Idea:** generador de descripciones de anuncios para inmobiliarias pequeñas.
 
 **Construcción con Claude Code:**
+
 1. Especificación (caso 14.9): formulario con características del inmueble → 3 versiones de anuncio.
 2. Backend mínimo que llama a la API de Claude con un prompt de sistema cuidado (capítulo 11).
 3. Cuentas de usuario y pagos mediante un servicio externo.
@@ -120,6 +123,7 @@ Recoge preguntas y feedback de los compradores. Cada pregunta frecuente es una m
 ## 21.6 Escribir un libro con Claude: lecciones de este libro
 
 Este libro es, en sí mismo, un caso práctico. Proceso seguido:
+
 1. **Concepto y público** definidos antes de escribir.
 2. **Índice detallado** iterado.
 3. **Manuscrito base** capítulo a capítulo con estructura fija (objetivos, contenido, casos, resumen, checklist).
@@ -171,6 +175,7 @@ Ejemplo de estructura para vender un libro como este en tu web. Pide a Claude el
 12. **Llamada a la acción** clara, repetida en la página.
 
 **Secuencia de lanzamiento sugerida:**
+
 - Semanas −4 a −2: contenido gratuito sobre el tema, capítulo 1 como lead magnet, lista de espera.
 - Semana −1: emails con historias y casos del libro, anuncio de la fecha y del precio de lanzamiento.
 - Semana 0: apertura con precio de lanzamiento y bonus por tiempo limitado (por ejemplo, sesión en directo).
@@ -180,6 +185,7 @@ Ejemplo de estructura para vender un libro como este en tu web. Pide a Claude el
 ## 21.10 Caso: servicio "hecho con IA" para pymes
 
 Otra opción es vender servicios en lugar de productos: implantar Claude en empresas pequeñas (capítulo 20). Un paquete típico:
+
 1. **Diagnóstico** (2 horas): auditoría de tareas con el equipo.
 2. **Configuración:** Projects, 3–5 Skills a medida, conectores.
 3. **Formación:** dos sesiones prácticas con su trabajo real.

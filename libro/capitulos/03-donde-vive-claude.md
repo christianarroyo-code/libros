@@ -36,11 +36,13 @@ Funciones que mucha gente no usa:
 ## 3.3 Projects
 
 Un **Project** es un espacio de trabajo con:
+
 - **Instrucciones personalizadas** que se aplican a todos los chats del proyecto.
 - **Conocimiento**: documentos que Claude tiene siempre disponibles (manual de marca, catálogo, guías de estilo, datos).
 - **Historial** de chats agrupado.
 
 Ejemplos de Projects que todo profesional debería tener:
+
 - "Mi marca": voz, público, productos, ejemplos de contenido que funcionó.
 - "Cliente X": brief, reuniones, entregables.
 - "Mi libro/curso": estructura, capítulos, notas.
@@ -52,6 +54,7 @@ Lo vemos a fondo en el capítulo 6.
 Cuando Claude genera algo "con entidad propia" —un documento, un fragmento de código, una web, un diagrama, una pequeña aplicación interactiva— lo muestra en un panel aparte: un **Artifact**.
 
 Usos potentes:
+
 - **Mini-aplicaciones**: calculadoras de presupuesto, simuladores, cuestionarios, juegos educativos. Sin programar.
 - **Páginas web y landing pages** de prueba.
 - **Diagramas y esquemas** (flujos, mapas mentales).
@@ -88,6 +91,7 @@ La app móvil suele infrautilizarse. Usos con mucho retorno:
 ## 3.8 La app de escritorio: tu centro de trabajo
 
 Ventajas sobre la web:
+
 - **Atajo de teclado global** para abrir Claude desde cualquier aplicación sin cambiar de ventana. ⚠️ **VERIFICAR** el atajo vigente.
 - **Conectores locales:** acceso a archivos y aplicaciones de tu ordenador mediante servidores MCP locales o extensiones de escritorio.
 - **Claude Code integrado** en algunas versiones, para trabajar con carpetas sin usar la terminal.
@@ -100,6 +104,7 @@ Si usas Claude más de una hora al día, instala la app de escritorio.
 Claude también está presente en herramientas que probablemente ya usas: extensiones para el navegador, integraciones con hojas de cálculo y documentos de oficina, con Slack, con editores de código y con plataformas de terceros que usan Claude por dentro. ⚠️ **VERIFICAR** el catálogo vigente.
 
 La lógica para decidir:
+
 - Si la tarea **vive dentro de una herramienta** (una hoja de cálculo, un hilo de Slack, una página web), usar Claude ahí evita copiar y pegar.
 - Si la tarea **cruza varias herramientas** (correo + calendario + documentos), mejor la app de Claude con conectores.
 
@@ -135,7 +140,43 @@ Las superficies no son excluyentes. Algunas combinaciones de usuarios avanzados:
 - **Chat (diseña) → Claude Code (construye)**: defines una web o herramienta conversando y luego Claude Code la construye en archivos reales.
 - **Project (contexto) + conectores (datos) + Skill (procedimiento)**: el informe semanal que se hace casi solo.
 
-## 3.12 Preguntas frecuentes
+## 3.12 Tu primera hora con Claude: configuración paso a paso
+
+Si empiezas hoy, esta es la mejor forma de invertir los primeros 60 minutos:
+
+**Minutos 0–10 — Cuenta y apps.**
+
+- Crea tu cuenta (o revisa la que tienes) y activa la verificación en dos pasos.
+- Instala la app de escritorio y la app móvil, e inicia sesión en ambas.
+- Revisa la configuración de privacidad y decide conscientemente sobre el uso de tus datos (capítulo 18).
+
+**Minutos 10–20 — Preferencias.**
+
+- Escribe tus preferencias de perfil con la plantilla del Anexo C.1.
+- Elige el idioma y, si quieres, un estilo de respuesta.
+- Decide si activas la memoria.
+
+**Minutos 20–35 — Tu primer Project.**
+
+- Elige tu área de trabajo principal.
+- Escribe instrucciones breves (Anexo C.2).
+- Sube 2–3 documentos esenciales y limpios.
+
+**Minutos 35–50 — Primera tarea real.**
+
+- Dentro del Project, pide una tarea que tengas pendiente hoy usando el método CLARO (capítulo 4).
+- Itera hasta que el resultado sea bueno.
+- Pide: "Escribe el prompt que me habría dado este resultado a la primera" y guárdalo.
+
+**Minutos 50–60 — Exploración.**
+
+- Activa la búsqueda web y haz una pregunta sobre algo reciente de tu sector.
+- Sube una foto o captura y pide un análisis.
+- Pide un pequeño Artifact relacionado con tu trabajo.
+
+Al acabar tienes Claude configurado para ti, un espacio de trabajo con contexto y tu primer prompt guardado. Es más de lo que la mayoría de usuarios consigue en meses.
+
+## 3.13 Preguntas frecuentes
 
 **¿Lo que hago en la web aparece en el móvil?**
 Sí, los chats y Projects se sincronizan con tu cuenta.

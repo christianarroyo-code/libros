@@ -12,6 +12,7 @@
 Una **Skill** es una carpeta con instrucciones (y opcionalmente plantillas, scripts y recursos) que enseña a Claude a hacer una tarea concreta de una manera concreta. Piensa en ella como un **procedimiento de empresa** que Claude consulta cuando lo necesita.
 
 Ejemplos:
+
 - "Cómo redactamos las propuestas comerciales en mi agencia."
 - "Cómo creo los informes mensuales de cliente con nuestra plantilla de Excel."
 - "Cómo reviso un contrato de alquiler."
@@ -103,6 +104,7 @@ La forma más rápida: **pídele a Claude que la cree.** Existe una Skill oficia
 > Quiero crear una Skill para [tarea]. Hazme las preguntas necesarias sobre cómo lo hago yo, qué formato uso, qué errores quiero evitar, y genera la carpeta completa con SKILL.md, plantillas y ejemplos. Después la probaremos con un caso real.
 
 Proceso recomendado:
+
 1. Haz la tarea una vez con Claude en un chat, iterando hasta que quede perfecta.
 2. Pide: "Convierte lo que hemos hecho en esta conversación en una Skill reutilizable".
 3. Descarga la carpeta (ZIP), revísala, instálala.
@@ -200,6 +202,7 @@ Revisa: ¿falta alguna regla? ¿hay alguna que sobre? ¿la descripción incluye 
 ### Paso 4 — Instalar y probar
 
 Instala la Skill y, **en un chat nuevo sin ningún contexto**, pega una reseña nueva sin decir nada más. Observa:
+
 - ¿Se activó la Skill sola? Si no, mejora la descripción.
 - ¿Respetó todas las reglas?
 - ¿El tono es el tuyo?
@@ -213,6 +216,7 @@ Tras una semana, anota los fallos ("en reseñas en inglés respondió en españo
 ## 7.11 Skills con scripts: cuándo y cómo
 
 Los scripts convierten una Skill en una herramienta fiable. Úsalos cuando:
+
 - Haya **cálculos** (precios, impuestos, estadísticas).
 - Haya **conversiones de formato** (CSV a Excel con formato, Markdown a Word).
 - Haya **validaciones** (¿el JSON cumple el esquema? ¿todos los enlaces funcionan?).
@@ -265,6 +269,7 @@ Las Skills son la mejor forma de **convertir el conocimiento de los mejores prof
 - El procedimiento de cierre mensual de tu responsable financiero.
 
 Proceso para equipos:
+
 1. Entrevista (con ayuda de Claude) a la persona experta: *"Hazme una entrevista de 20 preguntas para extraer cómo hace [tarea] alguien muy bueno, incluidos los trucos que no están escritos en ningún sitio."*
 2. Convierte la entrevista en Skill.
 3. Que la persona experta la valide.

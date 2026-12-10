@@ -188,6 +188,7 @@ Súbelo a tu Project de marca. Es el documento más rentable que tendrás.
 ## Caso 12.15 — Newsletter semanal sin bloqueo
 
 Sistema en tres pasos:
+
 1. Durante la semana, guarda en un Project "Newsletter" enlaces, ideas y notas de voz.
 2. El jueves: *"Con el material de esta semana, propón 3 enfoques para la newsletter, cada uno con asunto y estructura."*
 3. Eliges y pides la redacción con tu manual de voz. Añades tu opinión personal en el párrafo central. Revisas con la Skill humanizar-texto.

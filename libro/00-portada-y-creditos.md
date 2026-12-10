@@ -22,10 +22,11 @@ La inteligencia artificial evoluciona muy rápido. Los nombres de modelos, preci
 
 | Si eres… | Lee primero | Después |
 |---|---|---|
-| Principiante absoluto | 1, 2, 3, 4 | 6, 16, Anexo A |
-| Profesional no técnico (marketing, negocio, formación) | 1–7 | Tu capítulo de la Parte IV, 8, 10, 18 |
+| Principiante absoluto | Introducción, 1, 2, 3, 4 | 6, 16, Anexos A y F |
+| Profesional no técnico (marketing, negocio, formación) | 1–7 | Tu capítulo de la Parte IV (12–17), 8, 10, 19 |
 | Programador | 2, 4, 5 | 9, 10, 11, 14, 7, 8 |
-| Emprendedor que quiere automatizar | 1–8 | 10, 13, 18 |
+| Directivo o responsable de equipo | 1, 4, 6, 7 | 18, 19, 20 |
+| Emprendedor que quiere automatizar o vender productos | 1–8 | 10, 13, 19, 21, Anexo I |
 
 ### Iconos
 

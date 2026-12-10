@@ -13,6 +13,7 @@
 **Claude Code** es Claude convertido en agente: en lugar de solo conversar, **actúa**. Lee y escribe archivos, ejecuta comandos, busca en tu proyecto, instala herramientas, prueba lo que hace y corrige sus errores, en un ciclo continuo hasta terminar la tarea.
 
 Disponible como:
+
 - **Terminal (CLI):** la versión original y más completa.
 - **App de escritorio y web:** con interfaz visual; la versión web trabaja en entornos en la nube conectados a tus repositorios.
 - **Extensiones de editor:** VS Code, JetBrains.
@@ -23,6 +24,7 @@ Disponible como:
 ## 9.2 No solo para programadores
 
 Usos de Claude Code sin escribir una línea de código:
+
 - **Crear webs, landing pages y herramientas internas** completas.
 - **Organizar archivos:** "Renombra estas 400 fotos por fecha y clasifícalas por evento".
 - **Procesar documentos en masa:** "Lee los 60 PDF de facturas de esta carpeta y crea un Excel con proveedor, fecha, base, IVA y total".
@@ -46,6 +48,7 @@ Claude Code pide permiso antes de acciones potencialmente peligrosas. Puedes aju
 ## 9.4 CLAUDE.md: la memoria del proyecto
 
 `CLAUDE.md` es un archivo en la raíz de tu proyecto que Claude Code lee automáticamente al empezar. Es el lugar para:
+
 - Qué es el proyecto y su estructura.
 - Comandos importantes (cómo arrancar, probar, publicar).
 - Convenciones (estilo, nombres, idioma).
@@ -105,6 +108,7 @@ Ejemplos: un subagente "revisor de código", otro "investigador" que explora el 
 ## 9.7 Hooks
 
 Los **hooks** son comandos que se ejecutan automáticamente en momentos concretos: antes o después de que Claude use una herramienta, al terminar, al empezar una sesión. Ejemplos:
+
 - Formatear el código automáticamente tras cada edición.
 - Bloquear la edición de ciertos archivos.
 - Enviarte una notificación cuando Claude termina.
@@ -227,6 +231,7 @@ Con *git worktrees* (copias de trabajo independientes del mismo repositorio) pue
 
 ### Comandos y Skills de proyecto
 En `.claude/` del repositorio puedes guardar comandos y Skills del proyecto. Ejemplos:
+
 - `/publicar`: ejecuta tests, genera la versión, actualiza el registro de cambios y prepara la publicación.
 - `/informe-semanal`: resume los commits de la semana para el equipo no técnico.
 - `/nuevo-articulo`: crea la estructura de un artículo del blog con el formato del sitio.

@@ -50,6 +50,7 @@ Usa la estructura del capítulo 5.6.
 
 ### 2. Conocimiento (el "qué sabes")
 Sube documentos que:
+
 - Son **estables** (no cambian cada día).
 - **Usarías como referencia** al hacer el trabajo.
 - Están **limpios**: mejor un documento de 5 páginas bien escrito que 50 páginas de notas caóticas.

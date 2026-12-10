@@ -49,7 +49,7 @@ Adapta este capítulo para audiolibro en español. Reglas:
 - Silencio al inicio (0,5–1 s) y al final (1–5 s) de cada archivo.
 
 ## Estimación
-- Por cada 10.000 palabras del libro → ~7.500 adaptadas → **≈ 50 min de audio**. Manuscrito actual (~20.000 palabras): ≈ 1 h 45 min; libro ampliado a 50.000: ≈ 4–4,5 h.
+- Por cada 10.000 palabras del libro → ~7.500 adaptadas → **≈ 50 min de audio**. Manuscrito actual (~49.000 palabras, de las que unas 40.000 son narrables; anexos de prompts y autoevaluación van solo en el PDF complementario): **≈ 3,5–4 h de audio**.
 
 ## Distribución
 - **Tu web** (incluido en el pack completo): descarga MP3 + PDF complementario, o reproductor en área de miembros.

@@ -22,4 +22,4 @@ El kit incluye 8 Skills listas para instalar (carpeta `recursos/skills/` y archi
 2. Ajusta las reglas de tono a tu marca.
 3. Pruébala con un caso real y corrige lo que falle.
 
-Consulta el capítulo 7 para crear las tuyas.
+Consulta el capítulo 7 para crear las tuyas. El capítulo 7.10 incluye un taller completo con una novena Skill de ejemplo (respuesta-resenas) que puedes reproducir.

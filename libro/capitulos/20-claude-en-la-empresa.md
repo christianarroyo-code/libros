@@ -11,6 +11,7 @@
 En la mayoría de empresas el patrón se repite: se compran licencias, se envía un email "ya tenéis IA", se hace una formación genérica de una hora y, tres meses después, lo usan de verdad un 15 % de las personas, casi siempre las que ya lo usaban antes.
 
 Causas habituales:
+
 1. **Formación genérica**: ejemplos que no tienen nada que ver con el trabajo real de cada persona.
 2. **Miedo**: "si la IA hace mi trabajo, ¿qué pasa conmigo?". Nadie lo dice en voz alta, pero frena la adopción.
 3. **Sin reglas claras**: la gente no sabe qué datos puede usar y, por prudencia, no lo usa (o lo usa a escondidas con herramientas no aprobadas).
@@ -49,11 +50,13 @@ La política debe caber en una página y ser práctica. Usa la plantilla del Ane
 ## 20.4 Fase 2 — Piloto con un grupo motor
 
 No empieces con toda la empresa. Elige **un grupo motor de 5–15 personas**:
+
 - De varios departamentos.
 - Mezcla de entusiastas y escépticos razonables (los escépticos convencidos son tus mejores embajadores).
 - Con tareas repetitivas claras.
 
 Durante 4–6 semanas:
+
 1. **Taller inicial práctico** (2–3 horas): cada persona trae una tarea real y sale con ella resuelta y un prompt guardado.
 2. **Un caso de uso por persona** con objetivo medible ("reducir de 3 h a 1 h el informe mensual").
 3. **Sesión semanal de 30 minutos**: qué ha funcionado, qué no, qué hemos aprendido.
@@ -81,6 +84,7 @@ Con el material del piloto, despliega departamento a departamento, con formació
 ## 20.6 Formación que funciona
 
 Principios:
+
 - **Con trabajo real**, nunca con ejemplos genéricos.
 - **Por niveles**: básico (prompting y Projects), intermedio (Skills y conectores), avanzado (automatizaciones, Claude Code).
 - **Corta y frecuente**: sesiones de 60–90 minutos mejor que jornadas completas.
@@ -100,11 +104,13 @@ Programa tipo para un departamento:
 ## 20.7 Gestionar el miedo y la resistencia
 
 Habla del tema abiertamente. Mensajes que funcionan (si son verdad en tu empresa):
+
 - "El objetivo es quitarnos trabajo repetitivo, no personas."
 - "Lo que valoramos: criterio, relación con clientes, conocimiento del negocio. La IA amplifica eso."
 - "Quien aprenda a trabajar con IA será más valioso, aquí y en cualquier sitio."
 
 Y acciones coherentes:
+
 - Que las horas ahorradas se reinviertan visiblemente en trabajo de más valor, formación o mejor conciliación.
 - Reconocer públicamente a quien comparte buenas prácticas.
 - No usar la IA para vigilar a los empleados.
@@ -116,10 +122,12 @@ Y acciones coherentes:
 Mide poco, pero mide:
 
 **Indicadores de adopción**
+
 - Porcentaje de personas que lo usan cada semana.
 - Número de Skills y Projects de equipo activos.
 
 **Indicadores de impacto**
+
 - Horas ahorradas por caso de uso (estimación antes/después del piloto).
 - Tiempos de ciclo: tiempo de respuesta a clientes, tiempo de elaboración de propuestas, tiempo de cierre mensual.
 - Calidad: errores, satisfacción de clientes internos o externos.
@@ -169,6 +177,7 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 **Semanas 1–2.** Elección de un plan de equipo con garantías de privacidad, política de una página ("nunca datos de clientes en cuentas personales; en la cuenta corporativa, anonimizar siempre que sea posible; toda comunicación al cliente revisada por el responsable de la cuenta"). Responsable: la socia más interesada, con 3 horas semanales asignadas.
 
 **Semanas 3–8. Piloto** con 5 personas (una por área más recepción). Casos de uso:
+
 - Emails a clientes explicando novedades normativas (verificadas por el técnico).
 - Primera revisión de la documentación que envían los clientes (Skill con checklist por tipo de trámite).
 - Actas de reuniones con clientes.
@@ -180,6 +189,7 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 **Semanas 9–13. Despliegue** al resto del equipo con 4 sesiones de formación usando casos del propio despacho y la biblioteca de Skills creada en el piloto.
 
 **Aprendizajes:**
+
 - El miedo inicial ("¿nos va a sustituir?") se disipó cuando el tiempo ahorrado se dedicó a asesoramiento de más valor, que además se factura mejor.
 - La Skill de revisión documental fue la más valorada: convirtió el conocimiento de los técnicos más veteranos en un procedimiento que todos aplican igual.
 - La verificación de normativa nunca se delega: está escrita en la política y en cada Skill.

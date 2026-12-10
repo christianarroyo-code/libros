@@ -117,6 +117,7 @@ una síntesis y recomendación.
 **Situación:** Carmen tiene una gestoría con 120 clientes autónomos. Se plantea lanzar "Gestoría + asesor financiero": además de los impuestos, una revisión trimestral de finanzas personales y del negocio, por 40 € más al mes.
 
 **Paso 1 — Suposiciones críticas** (prompt del caso 13.1). Claude identifica:
+
 1. Los autónomos perciben un problema de gestión financiera (no solo fiscal).
 2. Están dispuestos a pagar 40 € más.
 3. Carmen puede dar el servicio sin ampliar plantilla hasta 30 clientes.
@@ -124,6 +125,7 @@ una síntesis y recomendación.
 5. Tiene autorización y capacitación para dar ese tipo de asesoramiento. ⚠️ (Claude lo señala como riesgo regulatorio a verificar.)
 
 **Paso 2 — Experimentos baratos:**
+
 - Encuesta de 5 preguntas a sus 120 clientes (Claude la redacta evitando preguntas sesgadas).
 - 10 llamadas de 15 minutos con un guion de descubrimiento.
 - Página de "lista de espera" con precio visible, enviada a los clientes.

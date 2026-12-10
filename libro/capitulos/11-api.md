@@ -9,6 +9,7 @@
 ## 11.1 Cuándo usar la API
 
 Usa la API cuando quieras:
+
 - **Integrar Claude en tu producto** (tu web, tu app, tu herramienta interna).
 - **Procesar volumen** (miles de documentos, emails, reseñas).
 - **Automatizar** flujos sin intervención humana.
@@ -132,12 +133,14 @@ herramientas = [{
 ```
 
 El flujo:
+
 1. El cliente escribe: "Hola, el pedido P-48213 no me ha llegado".
 2. Claude responde con una **petición de herramienta**: `consultar_pedido(numero_pedido="P-48213")`.
 3. **Tu código** consulta la base de datos y devuelve el resultado a Claude: `{"estado": "en reparto", "entrega_estimada": "mañana"}`.
 4. Claude redacta la respuesta final al cliente con ese dato.
 
 Claves:
+
 - **La descripción de la herramienta es un prompt:** cuanto más clara (qué hace, cuándo usarla, formato de los parámetros), mejor la usa Claude.
 - **Tu código decide qué se puede hacer:** Claude solo pide; tú ejecutas. Ahí pones la seguridad (por ejemplo, comprobar que el pedido pertenece a ese cliente).
 - **Varias herramientas:** Claude elige cuál usar y puede encadenar varias.
@@ -173,6 +176,7 @@ Usuario ─► Tu web/app ─► Tu servidor ─► API de Claude
 ```
 
 Componentes:
+
 1. **Prompt de sistema** con rol, tono, políticas y límites ("no prometas reembolsos; si lo piden, escala").
 2. **Base de conocimiento** en el prompt (con caché) o recuperada por búsqueda.
 3. **Herramientas:** consultar pedido, crear ticket, escalar a humano.
@@ -193,6 +197,7 @@ Componentes:
 ## 11.12 No-code con la API
 
 No necesitas programar para usar la API:
+
 - **Plataformas de automatización** (Zapier, Make, n8n) con módulos de Claude.
 - **Hojas de cálculo** con complementos que llaman a Claude para cada fila.
 - **Claude Code** como programador: describe lo que quieres y él escribe, ejecuta y prueba el script.

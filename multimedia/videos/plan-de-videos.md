@@ -31,11 +31,14 @@
 | 14.1 | Flujo profesional con Claude Code | 20' | P2 |
 | 15.1 | Aprende cualquier tema con Claude | 10' | P2 |
 | 16.1 | Mi semana con Claude | 12' | P1 |
-| 17.1 | Los 10 errores de todos | 10' | P1 |
-| 18.1 | Mi sistema completo por dentro | 20' | P1 |
-| 19.1 | Qué viene y cómo prepararte | 10' | P2 |
+| 17.1 | Claude en tu sector: 10 casos | 15' | P2 |
+| 18.1 | Los 10 errores de todos | 10' | P1 |
+| 19.1 | Mi sistema completo por dentro | 20' | P1 |
+| 20.1 | Implantar IA en un equipo sin que fracase | 15' | P2 |
+| 21.1 | De idea a producto digital en un fin de semana | 20' | P1 |
+| 22.1 | Qué viene y cómo prepararte | 10' | P2 |
 
-**P1: 14 vídeos (~3 h 20 min).** Suficiente para lanzar.
+**P1: 15 vídeos (~3 h 40 min) de un total de 26.** Suficiente para lanzar.
 
 ## Plantilla de guion (para cada vídeo)
 | Bloque | Tiempo | Qué se dice | Qué se ve |

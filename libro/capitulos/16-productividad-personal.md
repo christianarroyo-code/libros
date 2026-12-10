@@ -78,6 +78,7 @@ Al hacerlo dentro de un Project "Revisiones", con el tiempo Claude puede detecta
 ## Caso 16.13 — Gestión de proyectos personales
 
 Reformar la casa, organizar una boda, mudarse a otra ciudad, preparar una oposición. Project dedicado con:
+
 - Objetivo, presupuesto y fecha.
 - Lista de tareas con dependencias (Claude la genera y la mantiene).
 - Documentos: presupuestos, contratos, ideas.

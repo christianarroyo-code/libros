@@ -120,9 +120,9 @@
 
 ---
 
-# Bonus: 50 prompts por sector
+## Bonus: 50 prompts por sector
 
-## Salud y bienestar (101–106)
+### Salud y bienestar (101–106)
 101. Hoja informativa de una página para pacientes con [dolencia]: qué es, qué hacer en casa, señales de alarma. Lenguaje sencillo. (Revisión profesional obligatoria.)
 102. Guion de recepción telefónica para gestionar citas, cancelaciones y dudas frecuentes de la clínica.
 103. Respuesta a esta reseña sin confirmar que la persona es paciente ni revelar ningún dato.
@@ -130,7 +130,7 @@
 105. Plan de contenidos de 4 semanas para la clínica sin promesas de curación ni afirmaciones no verificadas.
 106. Prepara una charla de 20 minutos para empresas sobre [prevención de lesiones de oficina].
 
-## Legal y asesorías (107–112)
+### Legal y asesorías (107–112)
 107. Cronología de hechos a partir de esta documentación, con referencia a documento y página.
 108. Explica a mi cliente, sin tecnicismos, el procedimiento de [x], plazos y escenarios posibles.
 109. Lista de documentación que debo pedir a un cliente para [trámite], en formato checklist para enviarle.
@@ -138,7 +138,7 @@
 111. Calendario de obligaciones fiscales trimestrales para [tipo de cliente] con recordatorios por email. (Verificar fechas.)
 112. Guía para clientes: qué facturas y justificantes guardar y durante cuánto tiempo. (Verificar normativa vigente.)
 
-## Inmobiliario (113–118)
+### Inmobiliario (113–118)
 113. Anuncio de [inmueble] en tres versiones: portal, Instagram y ficha impresa, sin exageraciones.
 114. Analiza estas fotos del inmueble: puntos fuertes, orden recomendado y foto que falta.
 115. Argumentario de venta para [perfil de comprador] con respuestas a las 8 objeciones más probables.
@@ -146,7 +146,7 @@
 117. Informe de zona con servicios, transporte y colegios, citando fuentes.
 118. Guion de captación de propietarios: qué preguntar en la primera llamada.
 
-## Hostelería (119–124)
+### Hostelería (119–124)
 119. Descripciones de los platos de esta carta: apetecibles, concretas, máximo 20 palabras cada una.
 120. Calcula el escandallo de cada plato con este Excel de ingredientes y propone precios para un margen del [x] %.
 121. Ingeniería de menú con estos datos de ventas y márgenes: clasifica cada plato y propone acciones.
@@ -154,7 +154,7 @@
 123. Propuesta de menú para eventos de [n] personas con precio por persona y condiciones.
 124. Traduce la carta al inglés y al francés adaptando nombres y explicaciones, no literal.
 
-## Comercio y e-commerce (125–130)
+### Comercio y e-commerce (125–130)
 125. Fichas de producto para este CSV siguiendo la plantilla; marca los productos con datos insuficientes.
 126. Política de envíos y devoluciones clara y amable a partir de estas condiciones.
 127. Respuestas tipo para las 15 consultas más frecuentes de mi tienda.
@@ -162,7 +162,7 @@
 129. Analiza rotación de stock: productos estrella, productos parados y propuesta de pedido.
 130. Campaña de email para recuperar carritos abandonados: 3 emails con asunto y tiempos.
 
-## Oficios y servicios técnicos (131–136)
+### Oficios y servicios técnicos (131–136)
 131. Convierte esta descripción dictada del trabajo en un presupuesto con partidas, usando mi tarifa.
 132. Mensaje para avisar a un cliente de un retraso, explicando el motivo con tacto y nueva fecha.
 133. Instrucciones de uso y mantenimiento para el cliente tras [instalación].
@@ -170,7 +170,7 @@
 135. Plantilla de parte de trabajo con firma del cliente.
 136. Recordatorios de revisiones periódicas para mis clientes, personalizados por tipo de instalación.
 
-## Formación y educación (137–142)
+### Formación y educación (137–142)
 137. Situación de aprendizaje de [n] sesiones sobre [tema] para [curso], con evaluación y adaptaciones.
 138. Rúbrica de evaluación para [tarea] con 4 niveles y descriptores claros.
 139. Adapta esta actividad para un alumno con dislexia, uno con altas capacidades y uno que aprende español.
@@ -178,13 +178,13 @@
 141. Email a familias explicando [actividad/cambio] de forma clara y cercana.
 142. Banco de 20 preguntas de examen de [tema] de dificultad graduada con soluciones explicadas.
 
-## RR. HH. y equipos (143–146)
+### RR. HH. y equipos (143–146)
 143. Plan de onboarding de 30-60-90 días para [puesto] con responsables y objetivos.
 144. Encuesta de clima laboral de 15 preguntas, anónima y sin preguntas sesgadas.
 145. Analiza estas respuestas abiertas (anonimizadas) de la encuesta: temas, tono y propuestas.
 146. Comunicado interno sobre [cambio] que explique el porqué, qué cambia y qué no.
 
-## Creadores y freelance (147–150)
+### Creadores y freelance (147–150)
 147. Media kit de una página para marcas con mi audiencia, formatos y tarifas.
 148. Propuesta de colaboración para [marca] con idea creativa concreta.
 149. Contrato sencillo de servicios freelance para revisar con mi asesor: alcance, plazos, pagos, revisiones.

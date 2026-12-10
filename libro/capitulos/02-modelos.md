@@ -35,11 +35,13 @@ Si dudas, empieza con el modelo intermedio. Si el resultado no te convence y has
 Los modelos modernos de Claude pueden **pensar antes de responder**: generan un razonamiento interno (que a menudo puedes ver resumido) antes de la respuesta final. Esto mejora mucho el resultado en matemáticas, lógica, planificación, programación y análisis complejos.
 
 **Cuándo activarlo:**
+
 - Problemas con varios pasos o trampas.
 - Estrategia, planificación, decisiones.
 - Depurar código o analizar datos.
 
 **Cuándo no hace falta:**
+
 - Reescribir un texto, traducir, resumir algo sencillo.
 - Preguntas factuales directas.
 
@@ -121,12 +123,14 @@ En la API y en los agentes esto se automatiza: un modelo grande planifica y mode
 ## 2.9 Señales de que necesitas otro modelo
 
 **Sube de nivel si:**
+
 - Ignora alguna de tus instrucciones aunque estén claras.
 - Se pierde en documentos largos o mezcla datos de fuentes distintas.
 - Las conclusiones son superficiales en un análisis complejo.
 - En programación, propone soluciones que no funcionan una y otra vez.
 
 **Baja de nivel si:**
+
 - La tarea es mecánica y el resultado ya era perfecto con un modelo menor.
 - Necesitas respuesta inmediata.
 - Estás procesando volumen en la API y el coste se dispara.
@@ -141,7 +145,18 @@ Distintos modelos y generaciones tienen matices de estilo: unos son más conciso
 
 💡 **Truco:** mantén un pequeño "banco de pruebas" personal: 5 tareas reales con un resultado que consideres excelente. Cuando cambie el modelo, ejecútalas y compara. En diez minutos sabes si tienes que ajustar algo.
 
-## 2.11 Preguntas frecuentes
+## 2.11 Claude y otras herramientas de IA
+
+Dominar Claude no significa usar solo Claude. Muchos profesionales combinan herramientas:
+
+- **Generación de imágenes, vídeo o voz:** Claude escribe los briefings, los guiones y los prompts detallados para herramientas especializadas, y revisa el resultado (puede analizar imágenes).
+- **Transcripción:** herramientas de grabación y transcripción de reuniones cuyo texto luego procesa Claude (actas, tareas, seguimiento).
+- **Herramientas con IA integrada** (CRM, diseño, ofimática): para tareas que viven dentro de ellas.
+- **Otros modelos de lenguaje:** algunos equipos los comparan para tareas concretas. Tu banco de pruebas (sección 2.10) es la mejor forma de decidir con datos y no por modas.
+
+El método de este libro (contexto, estructura, verificación, sistemas) es transferible: lo que aprendas aquí te servirá con cualquier herramienta.
+
+## 2.12 Preguntas frecuentes
 
 **¿El modelo más nuevo es siempre mejor?**
 Normalmente sí en capacidad general, pero no necesariamente en *tu* tarea concreta con *tu* prompt. Por eso existe el banco de pruebas.
@@ -152,7 +167,7 @@ Los modelos tienen un componente aleatorio. Para tareas donde necesitas consiste
 **¿Puedo cambiar de modelo en mitad de una conversación?**
 En muchas superficies, sí. Es útil: empieza con el mediano y, cuando llegues a la parte difícil, cambia al grande.
 
-## 2.12 Resumen
+## 2.13 Resumen
 
 - Pequeño = rápido y barato; mediano = equilibrio; grande = máxima capacidad.
 - El pensamiento extendido mejora tareas de razonamiento; no lo necesitas para todo.

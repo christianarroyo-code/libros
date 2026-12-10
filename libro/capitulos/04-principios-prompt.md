@@ -185,6 +185,7 @@ Elige una tarea real. Sigue estos pasos con un cronómetro:
 **Minuto 0–2.** Escribe el prompt como lo harías normalmente. Guárdalo.
 
 **Minuto 2–5.** Rellena CLARO en papel:
+
 - C: ¿quién soy, para quién es, situación?
 - L: ¿qué es un resultado excelente? ¿cómo lo voy a usar?
 - A: ¿qué material tengo? ¿tengo un ejemplo de algo parecido que me guste?

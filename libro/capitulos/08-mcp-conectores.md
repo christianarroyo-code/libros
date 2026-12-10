@@ -16,6 +16,7 @@ Sin conectores, Claude solo sabe lo que tú le pegas. Con conectores, puede **le
 El **Model Context Protocol (MCP)** es un estándar abierto, creado por Anthropic a finales de 2024 y adoptado después por buena parte de la industria, para conectar asistentes de IA con herramientas y datos. Es como un "USB-C para la IA": cualquier herramienta que ofrezca un servidor MCP se puede conectar a cualquier asistente compatible.
 
 Conceptos básicos:
+
 - **Servidor MCP:** el "adaptador" de una herramienta (Gmail, GitHub, Notion…). Expone *herramientas* (acciones), *recursos* (datos) y *prompts*.
 - **Cliente:** la app que usa el servidor (Claude, Claude Code…).
 - **Local vs. remoto:** algunos servidores corren en tu ordenador (acceso a archivos locales); otros están en la nube y te conectas con tu cuenta (OAuth).
@@ -27,6 +28,7 @@ En la interfaz de Claude, a los servidores MCP listos para usar se les suele lla
 En la app: Configuración → Conectores (o desde el menú de herramientas del chat). Buscas el servicio, autorizas con tu cuenta y listo. ⚠️ **VERIFICAR** la ruta exacta de menús y el directorio de conectores disponibles.
 
 **Los cinco conectores que recomiendo empezar a usar:**
+
 1. **Correo** (Gmail/Outlook) — resumir, buscar, redactar borradores.
 2. **Calendario** — preparar reuniones, encontrar huecos.
 3. **Documentos** (Google Drive/OneDrive/Notion) — buscar y analizar tus archivos.
@@ -116,6 +118,7 @@ Si algún dato no está disponible, dilo; no lo supongas.
 ## 8.10 Escritura con conectores: crear, no solo leer
 
 Los conectores no solo leen. Muchos permiten **crear y modificar**:
+
 - Crear borradores de correo (y, con permiso, enviarlos).
 - Crear eventos en el calendario.
 - Crear tareas en tu gestor de proyectos.
@@ -139,6 +142,7 @@ claude mcp add nombre-servidor -- comando-que-arranca-el-servidor
 y se comprueba con `/mcp` dentro de la sesión. ⚠️ **VERIFICAR** sintaxis vigente en la documentación.
 
 Ejemplos de servidores locales útiles:
+
 - **Sistema de archivos:** acceso a carpetas concretas de tu ordenador.
 - **Navegador automatizado:** para que Claude abra páginas, haga capturas y pruebe webs.
 - **Bases de datos:** consultar tu base de datos local en lenguaje natural.
@@ -153,7 +157,20 @@ Ejemplos de servidores locales útiles:
 4. **Sé explícito:** "Usa el conector de Drive para buscar…" ayuda cuando hay varias herramientas posibles.
 5. **Reconecta:** las autorizaciones a veces caducan.
 
-## 8.13 Preguntas frecuentes
+## 8.13 Recetas rápidas con conectores
+
+Prompts listos que cruzan varias herramientas:
+
+- **Cliente olvidado:** *"Busca en el correo clientes con los que no he hablado en 60 días y que tuvieron actividad el año pasado. Para cada uno, contexto de la última conversación y un email de reactivación en borrador."*
+- **Semana despejada:** *"Mira mi calendario de la semana que viene. Señala reuniones sin agenda, solapamientos y días sin bloques de concentración. Propón cambios y redacta los mensajes para mover lo necesario."*
+- **Documento perdido:** *"Encuentra en Drive la última versión del contrato con [cliente] y resume los cambios respecto a la anterior."*
+- **Seguimiento de promesas:** *"Revisa mis correos enviados de los últimos 14 días y lista lo que prometí hacer ('te envío', 'lo reviso', 'te digo algo'). Marca lo que aún no he hecho."*
+- **Preparación de viaje:** *"Busca en el correo las confirmaciones de mi viaje a [ciudad] y crea un itinerario con horarios, direcciones y números de reserva."*
+- **Cierre de mes:** *"Con la hoja de facturación y el gestor de tareas, resume el mes: facturado, cobrado, pendiente, proyectos terminados y en riesgo."*
+
+💡 La receta del "seguimiento de promesas" es de las más valoradas: convierte tu bandeja de enviados en una lista de tareas que, de otra forma, se olvidarían.
+
+## 8.14 Preguntas frecuentes
 
 **¿Claude guarda copia de mi correo?**
 Accede a la información cuando la necesita para responderte, dentro de la conversación. Revisa la política de privacidad de tu plan para el tratamiento de esos datos.
@@ -164,7 +181,7 @@ Si tiene servidor MCP (oficial o de la comunidad), sí, en las superficies que p
 **¿Los conectores funcionan en el móvil?**
 Los conectores en la nube suelen estar disponibles también en móvil. Los locales, solo en el ordenador donde están instalados.
 
-## 8.14 Resumen
+## 8.15 Resumen
 - MCP es el estándar abierto que conecta Claude con tus herramientas.
 - Empieza con correo, calendario, documentos y tu herramienta principal.
 - Conectores + Skills = sistemas que trabajan por ti.

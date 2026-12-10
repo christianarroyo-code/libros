@@ -129,6 +129,7 @@ por impacto/esfuerzo. No optimices nada sin medir antes y después.
 ## Caso 14.12 — Infraestructura y despliegue
 
 Claude Code puede escribir configuraciones de contenedores, flujos de integración continua y scripts de despliegue. Precauciones:
+
 - Revisa **especialmente** todo lo que toque permisos, redes y secretos.
 - Nunca pegues credenciales de producción en el chat; usa variables de entorno y gestores de secretos.
 - Prueba en un entorno de pruebas antes que en producción.
@@ -197,6 +198,7 @@ Su trabajo ha cambiado: menos teclear, más especificar, revisar y decidir.
 ## 14.6 Métricas: ¿está funcionando?
 
 Para equipos que adoptan Claude Code, mide de forma honesta:
+
 - **Tiempo de ciclo** (de incidencia abierta a desplegada).
 - **Tasa de defectos** en producción (¿sube o baja?).
 - **Tiempo dedicado a revisión** (suele subir al principio: es esperable y sano).

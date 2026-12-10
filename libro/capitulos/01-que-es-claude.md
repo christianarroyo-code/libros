@@ -33,6 +33,7 @@ Todo lo que Claude "ve" en una conversación —tus mensajes, sus respuestas, lo
 Las ventanas de contexto de Claude son muy grandes: caben libros enteros, bases de código o decenas de documentos. ⚠️ **VERIFICAR** el tamaño vigente según modelo y plan en la documentación oficial antes de publicar.
 
 **Consecuencias prácticas:**
+
 - Claude no recuerda conversaciones anteriores salvo que uses funciones de memoria o Projects (capítulo 6).
 - En conversaciones muy largas, la calidad puede degradarse: es mejor empezar un chat nuevo con un buen resumen que arrastrar 200 mensajes.
 - Lo que no está en el contexto, no existe para Claude. Si no le das el dato, lo supondrá.
@@ -129,6 +130,7 @@ Referencias prácticas (aproximadas):
 | Una imagen | Depende de la resolución; del orden de cientos a pocos miles |
 
 **Por qué te importa:**
+
 - **Límites de uso:** subir el mismo PDF de 100 páginas en diez chats distintos gasta diez veces su tamaño. Súbelo una vez a un Project.
 - **Calidad:** meter 40 documentos "por si acaso" diluye la atención del modelo. Mejor lo relevante.
 - **Coste en la API:** pagas cada token de entrada en cada llamada (salvo caché, capítulo 11).

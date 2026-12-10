@@ -31,6 +31,7 @@ El libro avanza en cinco partes, de lo básico a lo avanzado:
 5. **Maestría**: errores y seguridad, cómo construir tu sistema de trabajo, cómo implantarlo en una empresa, cómo crear productos digitales y cómo mantenerte al día.
 
 Además, el libro viene acompañado de:
+
 - **Vídeos** (señalados con 🎬) para todo lo que se entiende mejor viéndolo.
 - **Un kit de recursos** (🧰): Skills listas para instalar, plantillas y una biblioteca de prompts.
 - **Una web de actualizaciones**, porque en este campo lo que hoy es nuevo mañana es estándar.

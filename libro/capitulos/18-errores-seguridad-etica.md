@@ -34,6 +34,7 @@
 ## 18.3 Detectar errores: el protocolo de verificación
 
 Para cualquier contenido que vaya a publicarse o a usarse en una decisión:
+
 1. **Datos y cifras:** ¿de dónde salen? Comprueba la fuente.
 2. **Citas y referencias:** abre el enlace o busca la obra. ¿Existe? ¿Dice eso?
 3. **Nombres, fechas, leyes, precios:** verificación externa siempre.
@@ -90,6 +91,7 @@ Estos tipos de incidentes se han repetido muchas veces en distintas empresas y p
 ## 18.10 Señales de alarma en una respuesta
 
 Desconfía especialmente cuando veas:
+
 - **Precisión sospechosa** en datos que no le has dado (cifras exactas, fechas concretas, citas literales).
 - **Referencias muy convenientes** que encajan perfectamente con lo que querías oír.
 - **Tono de certeza absoluta** en temas discutidos.
@@ -113,12 +115,14 @@ Desconfía especialmente cuando veas:
 ## 18.12 Accesibilidad e inclusión
 
 La IA puede ser una gran herramienta de inclusión, y también reproducir exclusiones si no se cuida:
+
 - **A favor:** lectura fácil, resúmenes, dictado por voz, descripción de imágenes, traducción, apoyo a personas con dislexia o TDAH para organizar tareas.
 - **Precauciones:** revisar que los textos generados usan lenguaje inclusivo cuando corresponde, que las imágenes y ejemplos representan la diversidad de tu público, y que los productos que construyes (webs, Artifacts) son accesibles (contraste, textos alternativos, navegación con teclado). Pide explícitamente: *"Revisa la accesibilidad de esta página según WCAG y corrige los problemas."*
 
 ## 18.13 Impacto ambiental
 
 Entrenar y usar modelos grandes consume energía. Sin dramatizar ni ignorarlo, buenas prácticas que además ahorran dinero:
+
 - Usa el modelo adecuado: no el más grande para todo.
 - Evita regenerar decenas de veces: mejor un buen prompt.
 - Usa caché y lotes en la API.
