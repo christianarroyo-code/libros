@@ -162,9 +162,31 @@ Ejemplo ilustrativo: 20 personas que ahorran 4 horas a la semana cada una son un
 | 10–13 | Despliegue al primer departamento con formación específica |
 | Continuo | Un departamento nuevo cada 2–4 semanas; revisión trimestral |
 
+## 20.12 Caso: implantación en un despacho profesional de 12 personas
+
+**Situación:** asesoría con 12 personas (fiscal, laboral, contable). Tres empleados usaban IA por su cuenta con cuentas personales; la dirección estaba preocupada por la confidencialidad.
+
+**Semanas 1–2.** Elección de un plan de equipo con garantías de privacidad, política de una página ("nunca datos de clientes en cuentas personales; en la cuenta corporativa, anonimizar siempre que sea posible; toda comunicación al cliente revisada por el responsable de la cuenta"). Responsable: la socia más interesada, con 3 horas semanales asignadas.
+
+**Semanas 3–8. Piloto** con 5 personas (una por área más recepción). Casos de uso:
+- Emails a clientes explicando novedades normativas (verificadas por el técnico).
+- Primera revisión de la documentación que envían los clientes (Skill con checklist por tipo de trámite).
+- Actas de reuniones con clientes.
+- Respuestas a consultas frecuentes por email.
+- Análisis de extractos para la contabilidad (en entorno corporativo).
+
+**Resultados del piloto** (✍️ *ejemplo ilustrativo: sustituir por datos reales*): unas 5 horas semanales ahorradas por persona; errores detectados antes gracias a la checklist; clientes más satisfechos por la rapidez de respuesta.
+
+**Semanas 9–13. Despliegue** al resto del equipo con 4 sesiones de formación usando casos del propio despacho y la biblioteca de Skills creada en el piloto.
+
+**Aprendizajes:**
+- El miedo inicial ("¿nos va a sustituir?") se disipó cuando el tiempo ahorrado se dedicó a asesoramiento de más valor, que además se factura mejor.
+- La Skill de revisión documental fue la más valorada: convirtió el conocimiento de los técnicos más veteranos en un procedimiento que todos aplican igual.
+- La verificación de normativa nunca se delega: está escrita en la política y en cada Skill.
+
 ✍️ **TU EXPERIENCIA** — *Si has implantado IA en una empresa (la tuya o la de un cliente), cuenta qué funcionó y qué no.*
 
-## 20.12 Resumen
+## 20.13 Resumen
 - Las implantaciones fracasan por formación genérica, miedo, falta de reglas y falta de responsable.
 - Política de una página, piloto con grupo motor, despliegue por departamentos.
 - Formación con trabajo real, corta y frecuente.

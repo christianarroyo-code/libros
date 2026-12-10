@@ -203,6 +203,38 @@ tienen en común los mejores? ¿Cuáles están en riesgo de irse?
 Propón una acción para cada segmento.
 ```
 
+## Caso 13.20 — Gestión de cobros sin perder clientes
+
+```text
+Tengo estas facturas vencidas: [lista con cliente, importe, días de
+retraso, relación con el cliente]. Para cada una, redacta el mensaje
+adecuado según el retraso: recordatorio amable (<15 días), seguimiento
+firme (15–45 días), último aviso antes de acciones (>45 días), cuidando
+la relación con los clientes valiosos. Propón también cambios en mis
+condiciones de pago para reducir retrasos en el futuro.
+```
+
+## Caso 13.21 — Retención de clientes
+
+```text
+Estos son mis clientes que se han dado de baja en el último año con
+el motivo que dieron (si lo hay) y su historial: [datos].
+1. Patrones comunes antes de la baja (señales de alerta).
+2. Qué podríamos haber hecho en cada caso.
+3. Un sistema de alertas tempranas con las señales detectables.
+4. Email de "recuperación" para exclientes, honesto y sin presión.
+```
+
+## Caso 13.22 — Preparar una ronda de preguntas difíciles
+
+Antes de cualquier reunión importante (banco, inversor, cliente grande, socio):
+```text
+Te paso mi propuesta/plan. Eres [rol de la otra parte] y conoces bien
+el sector. Hazme, de una en una, las 10 preguntas más incómodas que
+me harías. Después de cada respuesta mía, valórala del 1 al 10 y dime
+cómo mejorarla. Al final, resume mis puntos débiles.
+```
+
 ## El emprendedor con un equipo de IA
 
 Un esquema de Projects y Skills para un negocio pequeño:

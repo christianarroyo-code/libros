@@ -197,7 +197,54 @@ No necesitas programar para usar la API:
 - **Hojas de cálculo** con complementos que llaman a Claude para cada fila.
 - **Claude Code** como programador: describe lo que quieres y él escribe, ejecuta y prueba el script.
 
-## 11.13 Preguntas frecuentes
+## 11.13 Script completo: clasificar reseñas desde un CSV
+
+Un ejemplo de principio a fin, para que veas que un script útil cabe en una página (Claude Code puede escribirlo, adaptarlo y ejecutarlo por ti):
+
+```python
+# clasificar_resenas.py  ·  Uso: python clasificar_resenas.py resenas.csv
+# ⚠️ VERIFICAR identificador de modelo y parámetros vigentes en la documentación
+import csv, json, sys
+import anthropic
+
+client = anthropic.Anthropic()
+MODELO = "claude-haiku-5-5"   # modelo pequeño: tarea simple y masiva
+
+SISTEMA = """Clasificas reseñas de una tienda online.
+Responde SOLO con JSON válido con las claves:
+tema (envio|producto|atencion|precio|web|otro),
+sentimiento (positivo|neutro|negativo),
+requiere_respuesta (true|false),
+resumen (máx. 12 palabras)."""
+
+def clasificar(texto):
+    r = client.messages.create(
+        model=MODELO, max_tokens=200, system=SISTEMA,
+        messages=[{"role": "user", "content": f"<resena>{texto}</resena>"}],
+    )
+    try:
+        return json.loads(r.content[0].text)
+    except json.JSONDecodeError:
+        return {"tema": "error", "sentimiento": "", "requiere_respuesta": True,
+                "resumen": "No se pudo clasificar: revisar a mano"}
+
+entrada = sys.argv[1]
+with open(entrada, encoding="utf-8") as f, \
+     open("resenas_clasificadas.csv", "w", newline="", encoding="utf-8") as out:
+    lector = csv.DictReader(f)
+    campos = lector.fieldnames + ["tema", "sentimiento", "requiere_respuesta", "resumen"]
+    escritor = csv.DictWriter(out, fieldnames=campos)
+    escritor.writeheader()
+    for fila in lector:
+        fila.update(clasificar(fila["texto"]))
+        escritor.writerow(fila)
+
+print("Hecho: resenas_clasificadas.csv")
+```
+
+Mejoras que pedirías a continuación: usar salidas estructuradas para garantizar el JSON, la API de lotes si hay miles de reseñas, un informe con gráficos al final y reintentos ante errores de red.
+
+## 11.14 Preguntas frecuentes
 
 **¿La API usa mis datos para entrenar?**
 Las condiciones comerciales de la API históricamente no usan los datos de los clientes para entrenar por defecto. ⚠️ **VERIFICAR** condiciones vigentes.
@@ -208,7 +255,7 @@ No: la API se factura aparte, por consumo, desde la consola de desarrolladores. 
 **¿Qué modelo uso en la API?**
 Aplica el capítulo 2: pequeño para volumen y tareas simples, mediano por defecto, grande para razonamiento complejo. Usa los identificadores exactos de la documentación.
 
-## 11.14 Resumen
+## 11.15 Resumen
 - La API es para integrar Claude en productos y procesar volumen.
 - Messages API + system prompt + herramientas = la base de todo.
 - Caché y lotes ahorran mucho dinero.

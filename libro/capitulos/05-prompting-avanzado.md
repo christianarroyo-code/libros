@@ -166,7 +166,33 @@ Sube tres presupuestos de proveedores (o tres ofertas de trabajo, o tres seguros
 
 > Tienes tres propuestas en los documentos adjuntos. 1) Extrae en una tabla todas las condiciones comparables. 2) Señala diferencias ocultas o letra pequeña. 3) Indica qué preguntaría a cada proveedor antes de decidir. 4) Recomendación razonada según mi prioridad, que es [x].
 
-## 5.9 Ejemplo completo: una cadena de 6 pasos de principio a fin
+## 5.9 Prompting con imágenes: cómo sacarles partido
+
+Claude "ve" imágenes con gran detalle, pero sigue necesitando contexto sobre qué buscar.
+
+**Capturas de pantalla de webs o apps**
+> Esta es la página de inicio de mi tienda (captura). Analízala como experto en conversión: qué ve el usuario en los primeros 3 segundos, qué le confunde, qué le falta para comprar. Propón 5 cambios priorizados.
+
+**Gráficos de informes**
+> Este gráfico es del informe de ventas que me ha pasado mi socio. Explícame qué muestra, si la escala o el formato pueden inducir a error, y qué preguntas le haría.
+
+**Documentos fotografiados**
+> Transcribe este ticket/albarán a una tabla (producto, cantidad, precio unitario, total) y comprueba que la suma es correcta.
+
+**Diseños y bocetos**
+> Este es un boceto a mano de la app que quiero. Conviértelo en un prototipo interactivo (Artifact) respetando la disposición.
+
+**Comparación de imágenes**
+> Estas son dos versiones del anuncio. ¿Cuál comunica mejor el beneficio principal en un vistazo y por qué? ¿Qué tomarías de cada una?
+
+💡 **Trucos:**
+- Si la imagen tiene mucho texto pequeño, súbela en la máxima resolución disponible o recórtala por zonas.
+- Indica qué parte es importante: "fíjate en la tabla de la esquina inferior derecha".
+- Para extraer datos de imágenes, pide siempre que señale lo que no se lee con claridad en lugar de adivinarlo.
+
+⚠️ Claude no identifica a personas por su cara. Y no subas imágenes con datos personales de terceros sin necesidad.
+
+## 5.10 Ejemplo completo: una cadena de 6 pasos de principio a fin
 
 Veamos una cadena real para crear un **webinar de captación** para una asesoría fiscal que trabaja con autónomos.
 
@@ -196,7 +222,7 @@ Veamos una cadena real para crear un **webinar de captación** para una asesorí
 
 En una tarde tienes un webinar completo, coherente y con tu conocimiento experto como base. Cada paso tuvo la atención completa del modelo y tu validación.
 
-## 5.10 Plantillas de etiquetas reutilizables
+## 5.11 Plantillas de etiquetas reutilizables
 
 Algunas estructuras que funcionan especialmente bien:
 
@@ -237,7 +263,7 @@ Algunas estructuras que funcionan especialmente bien:
 <tarea>Respuesta empática, resolutiva, máximo 120 palabras</tarea>
 ```
 
-## 5.11 Pensamiento guiado
+## 5.12 Pensamiento guiado
 
 Además del pensamiento extendido automático, puedes guiar *cómo* piensa Claude:
 
@@ -250,7 +276,7 @@ Además del pensamiento extendido automático, puedes guiar *cómo* piensa Claud
 
 Útil cuando quieres revisar el razonamiento o cuando la respuesta final debe ser corta pero bien fundamentada. Con el pensamiento extendido activado, instrucciones de alto nivel ("piensa a fondo en los riesgos antes de responder") suelen funcionar mejor que guiones paso a paso muy rígidos.
 
-## 5.12 Prompts largos: cómo mantenerlos legibles
+## 5.13 Prompts largos: cómo mantenerlos legibles
 
 Cuando un prompt de sistema o una Skill crece, se vuelve difícil de mantener. Reglas:
 
@@ -261,7 +287,7 @@ Cuando un prompt de sistema o una Skill crece, se vuelve difícil de mantener. R
 5. **Revisión periódica:** elimina reglas que ya no hacen falta. Cada regla innecesaria es ruido.
 6. **Pide a Claude que lo revise:** "Revisa este prompt de sistema: contradicciones, ambigüedades, reglas redundantes, y propón una versión más corta que conserve todo lo importante."
 
-## 5.13 Errores avanzados
+## 5.14 Errores avanzados
 
 - **Sobreingeniería:** prompts de tres páginas para tareas sencillas. Empieza simple y añade solo lo que resuelva un fallo observado.
 - **Ejemplos demasiado parecidos:** el resultado se vuelve monótono.
@@ -269,7 +295,7 @@ Cuando un prompt de sistema o una Skill crece, se vuelve difícil de mantener. R
 - **Cadenas sin validación:** si no revisas entre pasos, un error del paso 2 se propaga hasta el 6.
 - **Autocrítica sin criterios:** "mejóralo" produce cambios aleatorios. Define qué es mejor.
 
-## 5.14 Resumen
+## 5.15 Resumen
 - Etiquetas para separar instrucciones y material; documentos arriba, pregunta al final.
 - Ejemplos variados y representativos.
 - Encadena tareas complejas y valida entre pasos.

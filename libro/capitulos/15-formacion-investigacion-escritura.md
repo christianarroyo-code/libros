@@ -28,22 +28,40 @@ Eres mi tutor de [tema]. Mi nivel: [x]. Mi objetivo: [x] en [plazo].
 ### Caso 15.4 — Idiomas
 Conversación por voz con corrección: *"Habla conmigo en inglés sobre [tema]. Al final de cada respuesta mía, corrige como máximo 2 errores importantes con explicación breve."*
 
+### Caso 15.5 — Preparar oposiciones, certificaciones y exámenes
+Project "Oposición [x]" con el temario oficial y tus apuntes:
+```text
+Eres mi preparador. Temario: documentos del proyecto (es la única
+fuente válida; si algo no está en ellos, dilo).
+- Cada día, 10 preguntas tipo test del tema que te indique, con
+  4 opciones, solución razonada y referencia al apartado del temario.
+- Lleva un registro de mis fallos y repite esos conceptos al cabo
+  de 3 y 7 días (repaso espaciado).
+- Para los temas de desarrollo, dame un esquema y corrige mis
+  redacciones con los criterios de un tribunal exigente.
+```
+
+⚠️ Verifica que el temario y la normativa que subes son los vigentes para tu convocatoria: el modelo no conoce cambios posteriores a su fecha de corte.
+
+### Caso 15.6 — Aprender de un libro o un curso
+*"Estoy leyendo [libro]. Después de cada capítulo te contaré lo que he entendido. Hazme 3 preguntas para comprobarlo, relaciónalo con mi trabajo como [x] y propón un ejercicio para aplicarlo esta semana."*
+
 ## Parte B — Enseñar
 
-### Caso 15.5 — Diseñar una clase o curso
+### Caso 15.7 — Diseñar una clase o curso
 *"Diseña una sesión de 90 minutos sobre [tema] para [alumnos]. Objetivos de aprendizaje medibles, actividad inicial que enganche, bloques con tiempos, dinámica práctica, evaluación rápida. Materiales necesarios."*
 
-### Caso 15.6 — Material interactivo con Artifacts
+### Caso 15.8 — Material interactivo con Artifacts
 Cuestionarios con corrección automática, simuladores, tarjetas de memoria, juegos de repaso: pide un Artifact y compártelo con tus alumnos.
 
-### Caso 15.7 — Evaluación y feedback
+### Caso 15.9 — Evaluación y feedback
 Rúbrica clara → Claude propone feedback para cada trabajo según la rúbrica → **tú revisas y decides la nota**.
 
 ⚠️ Revisa la política de tu centro sobre IA y protección de datos de alumnos.
 
 ## Parte C — Investigar
 
-### Caso 15.8 — Investigación con fuentes
+### Caso 15.10 — Investigación con fuentes
 Usa el modo Research o la búsqueda web:
 
 ```text
@@ -55,10 +73,10 @@ Señala cuándo una afirmación tiene una sola fuente.
 
 ⚠️ **Verifica siempre las citas** que vayas a usar: abre el enlace y comprueba que dice lo que Claude afirma.
 
-### Caso 15.9 — Leer papers y documentos densos
+### Caso 15.11 — Leer papers y documentos densos
 *"Resume este artículo: pregunta de investigación, método, resultados principales con cifras, limitaciones que reconocen los autores y limitaciones que no reconocen. Después explícame el método como si no fuera experto."*
 
-### Caso 15.10 — Síntesis de entrevistas o encuestas
+### Caso 15.12 — Síntesis de entrevistas o encuestas
 Sube las transcripciones: temas recurrentes, frecuencia, citas literales representativas, contradicciones, insights inesperados.
 
 ## Parte D — Escribir textos largos (un libro, por ejemplo)
@@ -86,7 +104,7 @@ sugiere. Sé directo.
 
 ## Parte E — Más casos de formación
 
-### Caso 15.11 — Curso online completo
+### Caso 15.13 — Curso online completo
 Cadena de trabajo para crear un curso:
 1. **Promesa y alumno:** *"Quiero crear un curso sobre [tema]. Ayúdame a definir alumno ideal, transformación prometida (de dónde a dónde) y por qué pagaría."*
 2. **Temario:** módulos y lecciones con objetivo de aprendizaje cada una.
@@ -95,7 +113,7 @@ Cadena de trabajo para crear un curso:
 5. **Página de venta y emails** de lanzamiento (capítulo 12).
 6. **Revisión pedagógica:** *"Revisa el temario como diseñador instruccional: progresión, carga cognitiva, práctica suficiente, evaluación."*
 
-### Caso 15.12 — Adaptar materiales a la diversidad
+### Caso 15.14 — Adaptar materiales a la diversidad
 ```text
 Adapta esta actividad para: 1) un alumno con dislexia (texto, formato
 y tipografía), 2) un alumno con altas capacidades (reto adicional),
@@ -103,7 +121,7 @@ y tipografía), 2) un alumno con altas capacidades (reto adicional),
 Mantén el mismo objetivo de aprendizaje.
 ```
 
-### Caso 15.13 — Formación interna en empresas
+### Caso 15.15 — Formación interna en empresas
 Convierte el conocimiento de la empresa en formación: *"A partir de este procedimiento interno, crea un módulo de formación de 30 minutos con explicación, 3 casos prácticos realistas, un cuestionario de 10 preguntas con explicación de cada respuesta y una guía rápida de una página."*
 
 ## Parte F — Investigación rigurosa
@@ -116,7 +134,7 @@ Para cualquier investigación que vayas a publicar o usar en decisiones:
 
 Claude con búsqueda web cita fuentes, lo que facilita mucho este trabajo, pero la responsabilidad de verificar sigue siendo tuya.
 
-### Caso 15.14 — Revisión de literatura
+### Caso 15.16 — Revisión de literatura
 ```text
 Necesito una revisión de la literatura sobre [tema] de los últimos
 [n] años. Busca estudios relevantes, agrúpalos por enfoque o
@@ -125,7 +143,7 @@ las muestras cuando esté disponible, y huecos de investigación.
 Tabla final: autor, año, método, muestra, conclusión, enlace.
 ```
 
-### Caso 15.15 — Diseño de una investigación propia
+### Caso 15.17 — Diseño de una investigación propia
 Encuestas sin sesgos, guiones de entrevista, criterios de muestreo, plan de análisis. Pide: *"Revisa mi cuestionario: preguntas sesgadas, dobles, ambiguas o que inducen la respuesta. Reescríbelas."*
 
 ## Parte G — Escritura larga: técnicas de autor
