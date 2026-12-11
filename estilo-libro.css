@@ -117,7 +117,6 @@ pre code span.va,pre code span.at,pre code span.fu,pre code span.op{color:#E8E6F
 .cubierta .titulo .t1{display:block;font-stretch:62%;font-size:103pt;letter-spacing:-.005em}
 .cubierta .titulo .acento{display:block;color:var(--tinta);font-size:128pt;line-height:.86;margin:-2mm 0 0 -1mm;letter-spacing:-.025em;font-stretch:normal}
 .cubierta .sub{position:absolute;left:12mm;top:97mm;width:74mm;margin:0;font-size:10.4pt;line-height:1.5;color:#fff;text-align:left;font-weight:500}
-.sello{position:absolute;right:5mm;top:92mm;width:33mm;height:33mm;transform:rotate(-14deg);z-index:3}
 .ilus{position:absolute;right:4mm;top:106mm;width:96mm;z-index:2}
 .ilus svg{width:100%;height:auto;display:block}
 .pegatinas{position:relative;z-index:3}
