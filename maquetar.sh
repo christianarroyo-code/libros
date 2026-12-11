@@ -7,10 +7,6 @@ FILES="libro/00-portada-y-creditos.md libro/01-indice.md libro/02-introduccion.m
 META=(--metadata title="Dominar Claude" --metadata author="Chris Arroyo" --metadata lang=es)
 cat $FILES > dist/dominar-claude-completo.md
 
-# EPUB con las fuentes incrustadas
-pandoc $FILES -o dist/dominar-claude.epub --toc --toc-depth=1 "${META[@]}" \
-  --css maquetacion/epub.css $(for f in maquetacion/fuentes/*.woff2; do printf -- '--epub-embed-font=%s ' "$f"; done)
-
 # HTML base → estructura visual (portada, aperturas, avisos)
 pandoc $FILES -s --wrap=none -o dist/_base.html --css ../estilo-libro.css "${META[@]}"
 python3 maquetacion/postproceso.py dist/_base.html dist/_maquetado.html
@@ -31,5 +27,12 @@ PY
 
 # PDF en dos pasadas: índice con números, cabeceras y folios
 python3 maquetacion/pdf.py dist/_maquetado.html dist/dominar-claude.pdf
+# Portada en imagen (EPUB, tiendas y redes)
+pdftoppm -png -r 300 -f 1 -l 1 -singlefile dist/dominar-claude.pdf dist/portada
+
+# EPUB con las fuentes incrustadas
+pandoc $FILES -o dist/dominar-claude.epub --epub-cover-image=dist/portada.png --toc --toc-depth=1 "${META[@]}" \
+  --css maquetacion/epub.css $(for f in maquetacion/fuentes/*.woff2; do printf -- '--epub-embed-font=%s ' "$f"; done)
+
 rm -f dist/_base.html dist/_maquetado.html
 echo "Listo en dist/"

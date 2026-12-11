@@ -28,12 +28,23 @@ def marca(clave):
 
 # ---------- Cubierta y créditos ----------
 CUBIERTA = f"""<section class="cubierta">{marca('cub')}
-  <div class="cub-arriba">
-    <p class="ceja">IA con método · Edición 2027</p>
-    <h1 class="titulo" id="dominar-claude">Dominar<span class="acento">Claude.</span></h1>
-    <p class="sub">Guía práctica para trabajar con IA en 2027: prompting, Skills, agentes, automatización y casos reales.</p>
-    <ul class="pildoras"><li>Prompting</li><li>Skills</li><li>Agentes</li><li>Claude Code</li><li>API</li><li>110 casos reales</li></ul>
-  </div>
+  <div class="cub-top"><p class="ceja">IA con método</p><p class="ceja">Edición 2027</p></div>
+  <h1 class="titulo" id="dominar-claude"><span class="t1">Dominar</span><span class="acento">Claude.</span></h1>
+  <p class="sub">La guía práctica para trabajar con IA en 2027: prompting, Skills, agentes, automatización y 110 casos reales.</p>
+  <svg class="sello" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="circulo" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+    <circle cx="100" cy="100" r="98" fill="#0B0B0C"/>
+    <circle cx="100" cy="100" r="60" fill="none" stroke="#fff" stroke-width="1.2" stroke-dasharray="2 4"/>
+    <text font-family="Manrope" font-weight="800" font-size="15.5" letter-spacing="3.1" fill="#fff"><textPath href="#circulo">110 CASOS REALES · SKILLS · AGENTES · API ·</textPath></text>
+    <text x="100" y="104" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="50" fill="#fff">+150</text>
+    <text x="100" y="128" text-anchor="middle" font-family="Manrope" font-weight="800" font-size="11" letter-spacing="2.4" fill="#fff">PROMPTS</text>
+  </svg>
+  <div class="ilus">{(raiz / "maquetacion/ilustracion-portada.svg").read_text(encoding="utf-8")}</div>
+  <ul class="pegatinas" aria-hidden="true">
+    <li style="left:9mm;top:132mm;--r:-8deg">Prompting</li>
+    <li style="left:16mm;top:146mm;--r:6deg">Skills</li>
+    <li style="left:7mm;top:161mm;--r:-4deg">Agentes</li>
+  </ul>
   <div class="cub-banda"><span class="autor">Chris Arroyo</span><span class="web">chrisarroyo.com</span></div>
 </section>
 <section class="portadilla">

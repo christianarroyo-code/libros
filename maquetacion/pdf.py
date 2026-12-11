@@ -93,13 +93,16 @@ for clave, num, cuerpo in re.findall(r'⟦((?:c\d\d|a[A-Z]|i))⟧</span><p class
 
 SIN_FOLIO = {"cub", "tit", "cred"}
 lector = PdfReader(tmp_pdf)
-escritor = PdfWriter()
-actual = None
-fisica = 0
+w0, h0 = float(lector.pages[0].mediabox.width), float(lector.pages[0].mediabox.height)
+
+# Todas las cabeceras y folios en un solo PDF auxiliar: las fuentes se incrustan una vez
+buf = io.BytesIO()
+c = canvas.Canvas(buf, pagesize=(w0, h0))
+plan = []  # (página del lector, lleva capa, número físico)
+actual, fisica, capas = None, 0, 0
 for i, pg in enumerate(lector.pages):
     marcas, vacia = paginas[i]
     if i in huecos:
-        escritor.add_blank_page(float(pg.mediabox.width), float(pg.mediabox.height))
         fisica += 1
     fisica += 1
     nueva = [m for m in marcas if m in titulos]
@@ -107,47 +110,53 @@ for i, pg in enumerate(lector.pages):
         actual = nueva[-1]
     es_apertura = bool(nueva) or any(m.startswith("p") for m in marcas)
     omitir = vacia or es_apertura or any(m in SIN_FOLIO for m in marcas)
-    if not omitir:
-        w, hgt = float(pg.mediabox.width), float(pg.mediabox.height)
-        buf = io.BytesIO()
-        c = canvas.Canvas(buf, pagesize=(w, hgt))
-        recto = fisica % 2 == 1
-        ext, inn = 15 * MM, 19 * MM
-        y_pie, y_cab = 10 * MM, hgt - 11 * MM
-        folio = str(fisica)
-        c.setFont("Serif", 11)
-        c.setFillColor(AZUL)
-        if recto:
-            c.drawRightString(w - ext, y_pie, folio)
-        else:
-            c.drawString(ext, y_pie, folio)
-        texto = (titulos.get(actual, "Dominar Claude") if recto else "Dominar Claude").upper()
-        if len(texto) > 58:
-            texto = texto[:56].rstrip() + "…"
-        c.setFont("Negra", 5.6)
-        c.setFillColor(TINTA)
-        ancho = pdfmetrics.stringWidth(texto, "Negra", 5.6) + len(texto) * 0.75
-        x = (w - ext - ancho) if recto else (ext + 9)
-        if not recto:
-            c.setFillColor(AZUL)
-            c.rect(ext, y_cab - 0.3, 6, 2.6, stroke=0, fill=1)
-            c.setFillColor(TINTA)
-        else:
-            c.setFillColor(AZUL)
-            c.rect(x - 9, y_cab - 0.3, 6, 2.6, stroke=0, fill=1)
-            c.setFillColor(TINTA)
-        t = c.beginText(x, y_cab)
-        t.setFont("Negra", 5.6)
-        t.setCharSpace(0.75)
-        t.textLine(texto)
-        c.drawText(t)
-        c.setStrokeColor(HexColor("#D8D5CB"))
-        c.setLineWidth(0.5)
-        c.line(ext if not recto else inn, y_cab - 3.5 * MM, (w - inn) if not recto else (w - ext), y_cab - 3.5 * MM)
-        c.save()
-        buf.seek(0)
-        pg.merge_page(PdfReader(buf).pages[0])
-    escritor.add_page(pg)
+    plan.append((i, None if omitir else capas, fisica))
+    if omitir:
+        continue
+    capas += 1
+    w, hgt = w0, h0
+    recto = fisica % 2 == 1
+    ext, inn = 15 * MM, 19 * MM
+    y_pie, y_cab = 10 * MM, hgt - 11 * MM
+    c.setFont("Serif", 11)
+    c.setFillColor(AZUL)
+    if recto:
+        c.drawRightString(w - ext, y_pie, str(fisica))
+    else:
+        c.drawString(ext, y_pie, str(fisica))
+    texto = (titulos.get(actual, "Dominar Claude") if recto else "Dominar Claude").upper()
+    if len(texto) > 58:
+        texto = texto[:56].rstrip() + "…"
+    ancho = pdfmetrics.stringWidth(texto, "Negra", 5.6) + len(texto) * 0.75
+    x = (w - ext - ancho) if recto else (ext + 9)
+    c.setFillColor(AZUL)
+    c.rect((x - 9) if recto else ext, y_cab - 0.3, 6, 2.6, stroke=0, fill=1)
+    c.setFillColor(TINTA)
+    t = c.beginText(x, y_cab)
+    t.setFont("Negra", 5.6)
+    t.setCharSpace(0.75)
+    t.textLine(texto)
+    c.drawText(t)
+    c.setStrokeColor(HexColor("#D8D5CB"))
+    c.setLineWidth(0.5)
+    c.line(inn if recto else ext, y_cab - 3.5 * MM, (w - ext) if recto else (w - inn), y_cab - 3.5 * MM)
+    c.showPage()
+c.save()
+buf.seek(0)
+capa_pdf = PdfReader(buf)
+
+escritor = PdfWriter()
+anterior = 0
+for i, capa, fis in plan:
+    pg = lector.pages[i]
+    while anterior < fis - 1:  # páginas en blanco para empezar en impar
+        escritor.add_blank_page(w0, h0)
+        anterior += 1
+    if capa is not None:
+        pg.merge_page(capa_pdf.pages[capa])
+    escritor.add_page(pg).compress_content_streams()
+    anterior = fis
+fisica = anterior
 
 escritor.add_metadata({"/Title": "Dominar Claude", "/Author": "Chris Arroyo",
                        "/Subject": "Guía práctica para trabajar con IA en 2027"})
@@ -155,6 +164,7 @@ escritor.add_metadata({"/Title": "Dominar Claude", "/Author": "Chris Arroyo",
 for clave in sorted(donde, key=lambda k: donde[k]):
     if clave in titulos:
         escritor.add_outline_item(titulos[clave], donde[clave] - 1)
+escritor.compress_identical_objects(remove_identicals=True, remove_orphans=True)
 escritor.write(pdf_out)
 tmp_html.unlink()
 tmp_pdf.unlink()
