@@ -34,10 +34,10 @@ Una **tarea programada de Claude Code** se lanza cada mañana a las 7:40, en una
 |---|---|---|
 | **Guion** | Claude, con la estructura y las reglas de `CANAL.md`. Datos verificados y con fecha. | 0 € |
 | **Voz** | Tu voz clonada. Opción gratis: un clonador local en tu ordenador (por ejemplo Voice Studio, el de @carlosai_). Pegas el guion, exportas el WAV y lo subes. Opción automática: Higgsfield con tu voz clonada, unos 6 créditos por minuto de audio (requiere plan de pago). | 0 € o unos 30 créditos por vídeo |
-| **Animación** | HTML animado en código con el estilo editorial del canal y renderizado a MP4 (1080p). Escenas: titulares, chats simulados de Claude, listas, antes/después. | 0 € |
+| **Animación** | HTML animado en código con el estilo pixel del canal y renderizado a MP4 (1080p). Escenas: titulares, chats simulados de Claude, listas, antes/después. | 0 € |
 | **Subtítulos** | Se generan desde el guion y se sincronizan con la voz. | 0 € |
 | **Música** | Pista de fondo libre de derechos, muy baja (−28 dB). | 0 € |
-| **Miniatura** | Plantilla `marca/miniatura.html` (1280×720): titular de 3–4 palabras y un objeto. | 0 € |
+| **Miniatura** | Plantilla pixel `marca/marca-pixel.html` (1280×720): titular de 2–3 palabras, Azu y un sello. | 0 € |
 | **Shorts** | 3 cortes verticales del vídeo largo con el mismo sistema. | 0 € |
 | **Metadatos** | Título (menos de 60 caracteres), descripción con el capítulo gratis arriba, capítulos con marcas de tiempo, 10 etiquetas y comentario fijado. | 0 € |
 

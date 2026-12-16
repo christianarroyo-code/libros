@@ -1,5 +1,6 @@
 // Renderiza un vídeo del canal a MP4, fotograma a fotograma.
-// Uso: node canal-youtube/motor/render.js videos/NNN-slug [--audio voz.wav] [--fps 25] [--desde 0 --hasta 20] [--salida video.mp4]
+// Estilos: --motor pixel (por defecto, escenas.js) | editorial (escenas-editorial.js)
+// Uso: node canal-youtube/motor/render.js videos/NNN-slug [--motor pixel] [--audio voz.wav] [--fps 25] [--desde 0 --hasta 20] [--salida video.mp4]
 //      node canal-youtube/motor/render.js videos/NNN-slug --fotos 3,40,95   (capturas PNG para revisar)
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
@@ -14,15 +15,17 @@ const fps = +opt('fps', 25);
 const desde = +opt('desde', 0), hasta = +opt('hasta', linea.duracion);
 const audio = opt('audio');
 const salida = path.resolve(carpeta, opt('salida', 'video.mp4'));
+const motor = opt('motor', 'pixel');
+const escenas = motor === 'pixel' ? 'escenas.js' : 'escenas-editorial.js';
 
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   p.on('console', m => m.type() === 'warning' && console.warn('[página]', m.text()));
   p.on('pageerror', e => { console.error('[página]', e.message); process.exitCode = 1; });
-  await p.goto('file://' + path.join(__dirname, 'video.html'));
+  await p.goto('file://' + path.join(__dirname, motor + '.html'));
   await p.evaluate(l => { window.LINEA = l; }, linea);
-  await p.addScriptTag({ path: path.join(carpeta, 'escenas.js') });
+  await p.addScriptTag({ path: path.join(carpeta, escenas) });
   await p.evaluate(() => document.fonts.ready);
   await p.evaluate(() => window.seek(0));
   await p.waitForTimeout(300);

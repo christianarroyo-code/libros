@@ -30,21 +30,22 @@
 | **Vídeo largo** (horizontal 1920×1080) | 5–9 min | 2 a la semana (martes y viernes) | Búsquedas, autoridad, horas de visualización para monetizar |
 | **Short** (vertical 1080×1920) | 30–55 s | 1 al día | Alcance y suscriptores. Cada vídeo largo da 3 Shorts |
 
-### Estilo visual: «editorial animado»
+### Estilo visual: «pixel con método»
 
-El mismo universo que tus portadas de TikTok, para que la marca se reconozca en todas partes:
+Estética de videojuego retro (pixel art, cuadros de diálogo de RPG, misiones y objetos que se consiguen) con **los colores de tu marca**. Inspirado en el formato de los canales pixel, pero con elementos propios: no se copia ningún personaje, escenario ni frase de otra cuenta.
 
 | Elemento | Valor |
 |---|---|
-| Fondo | Papel `#F2EEE6` con grano suave |
-| Tinta | `#1D1A17` |
-| Acento | Terracota `#D9532B`: **una sola** palabra clave en cursiva por titular |
-| Resalte | Amarillo `#FFC24B` para cajas y subrayados |
-| Titulares | Serifa clásica (Instrument Serif / Libre Caslon) |
-| Etiquetas y datos | Monoespaciada (JetBrains Mono) |
-| Movimiento | Animado en código (HTML → vídeo): tarjetas que entran, texto que se escribe, ventanas de chat simuladas, flechas y subrayados que se dibujan. Nunca stock genérico de «robots y cerebros azules» |
-| Subtítulos | Siempre. 3–5 palabras por línea, palabra que suena resaltada en terracota |
-| Mascota (opcional, fase 2) | Un azulejo pequeño con ojos (guiño a la cerámica de Castellón). Propio, no se parece a ninguna otra marca |
+| Paleta | Tinta `#1D1A17` (fondos), papel `#F2EEE6` (cajas), terracota `#D9532B` (acento), amarillo `#FFC24B` (resaltes y casillas), azul del libro `#1230E6` (noche y libro) |
+| Tipografías | Pixelify Sans (texto) y Silkscreen (etiquetas). Las dos tienen licencia libre (OFL) |
+| Mascota | **Azu**, un azulejo de Castellón con ojos. Aparece en escenas, avatar y miniaturas |
+| Narrador | Cuadro de diálogo «CHRIS» con el monograma «Ca». Si me pasas una foto tuya, hago tu retrato en pixel |
+| Escenarios | El despacho de noche (ventana con ciudad y estantería con libros de colores de marca) y la azotea al atardecer |
+| Recursos de juego | Casillas del método que se rellenan (C L A R O), «registro de misión» con el prompt, cofre con recompensa (el capítulo gratis) y «próxima misión» (el siguiente vídeo) |
+| Movimiento | A saltos de 8 px, «pop» de objetos y cortinilla de bloques entre escenas. Nada de animaciones suaves ni sombras difuminadas |
+| Texto | El cuadro de diálogo escribe cada frase palabra a palabra al ritmo de la voz (hace de subtítulos) |
+
+Alternativa guardada: el estilo «editorial» (fondo papel y serifa), en `motor/editorial.html` y `marca/editorial/`.
 
 ### Voz
 
@@ -75,10 +76,10 @@ El mismo universo que tus portadas de TikTok, para que la marca se reconozca en 
 |---|---|
 | **Nombre** | Chris Arroyo · IA con método |
 | **Identificador** | `@chrisarroyo` (alternativas si está cogido: `@chrisarroyo.ia`, `@iaconmetodo`) |
-| **Avatar** | `marca/avatar.png` (800×800) |
+| **Avatar** | `marca/avatar.png` (800×800, Azu en pixel) |
 | **Banner** | `marca/banner.png` (2560×1440, con la zona segura de 1546×423 centrada) |
 | **Marca de agua** | `marca/marca-agua.png` (150×150), en «Personalización → Marca» |
-| **Miniaturas** | Plantilla `marca/miniatura.html` (1280×720) |
+| **Miniaturas** | Plantilla `marca/marca-pixel.html?pieza=miniatura` (1280×720) |
 
 **Descripción del canal** (pegar en «Personalización → Información básica»):
 

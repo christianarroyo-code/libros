@@ -1,7 +1,9 @@
 // Genera avatar, banner, marca de agua y miniaturas del canal.
-// Uso: node canal-youtube/marca/render-marca.js   (requiere Playwright)
+// Uso: node canal-youtube/marca/render-marca.js [pixel|editorial]   (requiere Playwright)
 const { chromium } = require('playwright');
 const path = require('path');
+const estilo = process.argv[2] || 'pixel';   // pixel (por defecto) | editorial
+const plantilla = estilo === 'pixel' ? 'marca-pixel.html' : 'marca.html';
 const piezas = [
   { archivo: 'avatar', w: 800, h: 800, pieza: 'avatar' },
   { archivo: 'banner', w: 2560, h: 1440, pieza: 'banner' },
@@ -13,7 +15,7 @@ const piezas = [
   const b = await chromium.launch();
   for (const { archivo, w, h, transparente, ...params } of piezas) {
     const p = await b.newPage({ viewport: { width: w, height: h } });
-    await p.goto('file://' + path.join(__dirname, 'marca.html') + '?' + new URLSearchParams(params));
+    await p.goto('file://' + path.join(__dirname, plantilla) + '?' + new URLSearchParams(params));
     await p.evaluate(() => document.fonts.ready);
     await p.waitForTimeout(200);
     await p.screenshot({ path: path.join(__dirname, archivo + '.png'), omitBackground: !!transparente });
