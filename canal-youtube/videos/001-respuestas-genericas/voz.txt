@@ -1,0 +1,25 @@
+Si le pides a la IA un correo para tus clientes y te devuelve algo que podría haber escrito cualquiera… el problema no es la IA. Es cómo se lo pides.
+Y la buena noticia es que se arregla en cinco pasos. Los mismos que uso yo cada día.
+Al terminar este vídeo vas a tener un método de cinco letras, CLARO, para que Claude, o cualquier IA, escriba como si llevara años trabajando en tu negocio.
+Y lo vamos a probar con un caso real: una clínica de fisioterapia que tiene que subir precios sin perder pacientes.
+Antes del método, una prueba que te va a cambiar la forma de pedir las cosas. La llamo la prueba del becario brillante.
+Imagina que le das tu mensaje a una persona muy lista, pero que llega hoy a tu empresa. No sabe quién eres, ni quiénes son tus clientes, ni cómo habláis.
+¿Podría hacer un trabajo excelente con solo esa frase? Con «escríbeme un email para mis clientes»… imposible. Pues la IA tampoco. No es tonta: le falta contexto.
+Primera letra: la C, de contexto. Quién eres, para quién es esto y cuál es la situación.
+En nuestro caso: «Tengo una clínica de fisioterapia en Castellón, con unos trescientos pacientes habituales. Llevamos tres años sin subir precios. Con los pacientes hablo de tú, cercano.»
+La L es el logro. No lo que quieres que escriba, sino lo que quieres conseguir.
+«Quiero comunicar que la sesión pasa de cuarenta a cuarenta y cinco euros en marzo, y que el menor número posible de pacientes se vaya.» ¿Ves la diferencia? Ahora la IA sabe que el objetivo es que nadie se vaya, no solo informar.
+La A son las aportaciones: los datos que solo tienes tú. Y este es el paso que más se salta la gente.
+«Este año hemos comprado una máquina de ondas de choque, hemos ampliado el horario a los sábados, y los bonos de diez sesiones que se compren antes de marzo mantienen el precio antiguo.»
+Esto es lo que la IA no puede inventarse. Y es justo lo que convierte un texto genérico en uno que parece tuyo.
+La R son las reglas. El tono, la extensión, y sobre todo lo que no quieres.
+«Máximo ciento cincuenta palabras. Nada de "nos vemos obligados". Sin pedir perdón cinco veces. Una sola llamada a la acción: comprar el bono antes de marzo.»
+Y la O es el output: el formato exacto que quieres recibir.
+«Dame tres asuntos para elegir, el email completo, y una versión corta de dos líneas para mandarla por WhatsApp.»
+Ahora compara. A la izquierda, lo que pedía casi todo el mundo. A la derecha, el mismo encargo con el método CLARO.
+El primero te da un texto que tienes que reescribir entero. El segundo te da algo que puedes enviar hoy, con tus datos, tu tono y tu oferta. Y has tardado dos minutos más en pedirlo.
+Un último truco para cuando no sabes ni por dónde empezar. Escribe esto: «Quiero tal cosa. No tengo claro cómo enfocarlo. Hazme una entrevista: pregúntame una cosa cada vez, máximo ocho preguntas, y luego proponme un plan.»
+La IA te hace las preguntas, y el método CLARO se rellena solo.
+Resumen: contexto, logro, aportaciones, reglas y output. CLARO. Pruébalo hoy con el próximo correo que tengas que escribir y cuéntame en los comentarios qué diferencia notas.
+Esto es el capítulo cuatro de mi libro, Dominar Claude. El capítulo uno lo tienes gratis en la descripción.
+Y en el próximo vídeo te enseño a configurar Claude con los datos de tu negocio, para que no tengas que explicarle todo esto cada vez. Nos vemos ahí.
