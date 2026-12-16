@@ -1,1 +1,7 @@
 dist/
+
+# Canal de YouTube: vídeos, audios y capturas pesan mucho; se entregan aparte
+canal-youtube/**/*.mp4
+canal-youtube/**/*.wav
+canal-youtube/**/*.mp3
+canal-youtube/**/captura-*.png
