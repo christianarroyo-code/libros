@@ -1,0 +1,16 @@
+{
+ "_pendiente": "Comprobar que no existe un estudio real con el nombre de la cita.",
+ "titulo": ["La IA se lo inventa", "y parece verdad"],
+ "claves": ["real", "existe", "inventado", "falsa", "fuente", "inciertas"],
+ "listas": {},
+ "escenas": {
+  "1": {
+   "tipo": "documento",
+   "titulo": "Informe de mercado · página 3",
+   "texto": "«El 73 % de las pymes españolas ya usa IA a diario», según el Estudio Nacional de Digitalización 2026.",
+   "sello": { "texto": "NO EXISTE", "color": "rojo", "palabra": "existe" },
+   "nota": { "texto": "¿Qué partes de tu respuesta son más inciertas?", "palabra": "pregúntale" }
+  },
+  "2": { "tipo": "cierre", "accion": { "tipo": "compartir", "texto": "Envíaselo", "palabra": "envíaselo" } }
+ }
+}

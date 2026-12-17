@@ -5,7 +5,6 @@
  ],
  "claves": [
   "cualquiera",
-  "culpa",
   "pides",
   "cinco",
   "letras",
@@ -19,7 +18,8 @@
   "hoy",
   "guárdalo",
   "tú",
-  "sígueme"
+  "sígueme",
+  "problema"
  ],
  "listas": {
   "claro": [
@@ -67,7 +67,7 @@
     "texto": "GENÉRICO",
     "palabra": "cualquiera"
    },
-   "cambio": "no",
+   "cambio": "problema",
    "chat": {
     "titulo": "Chat con tu IA",
     "mensaje": "Escríbeme un correo para subir precios",
@@ -148,7 +148,8 @@
   },
   "9": {
    "tipo": "cierre",
-   "guardar": {
+   "accion": {
+    "tipo": "guardar",
     "texto": "Guárdalo",
     "palabra": "guárdalo"
    },
@@ -160,7 +161,8 @@
    "seguir": {
     "texto": "Sígueme",
     "sub": "Qué IA usar y para qué",
-    "palabra": "sígueme"
+    "palabra": "chrisarroyo",
+    "retraso": 1.2
    }
   }
  }

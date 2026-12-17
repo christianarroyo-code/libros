@@ -25,11 +25,14 @@ export type EscenaAntesDespues = {
   despues: { titulo: string; palabra: string; lineas: { texto: string; marca?: boolean }[]; chip: string };
   final: { texto: string; palabra: string };
 };
+// Momento de la voz: la animación arranca `retraso` segundos después de que suene `palabra`
+export type Momento = { palabra: string; retraso?: number };
 export type EscenaCierre = {
   tipo: "cierre";
-  guardar: { texto: string; palabra: string }; // el botón se pulsa poco después de esta palabra
-  web?: { texto: string; sub: string; palabra: string };
-  seguir?: { texto: string; sub: string; palabra: string };
+  // botón principal, que se pulsa poco después de su palabra: guardar, seguir, comentar o compartir
+  accion: { tipo: "guardar" | "seguir" | "comentar" | "compartir"; texto: string } & Momento;
+  web?: { texto: string; sub: string } & Momento;
+  seguir?: { texto: string; sub: string } & Momento;
 };
 // Novedad · titular con fecha, qué hace y si funciona en España
 export type EscenaNovedad = {
@@ -56,10 +59,16 @@ export type EscenaDocumento = {
   titulo: string;
   texto?: string;
   tabla?: { columnas: string[]; filas: string[][]; marcar?: number[]; palabra: string; palabraMarcar?: string };
-  sello: { texto: string; color: string; palabra: string };
+  sello?: { texto: string; color: string; palabra: string };
   nota?: { texto: string; palabra: string };
 };
-export type Escena = EscenaNovedad | EscenaDuelo | EscenaDocumento | EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierre;
+// Chat · mensajes que aparecen uno a uno (tuyos a la derecha, de la IA a la izquierda)
+export type EscenaChat = {
+  tipo: "chat";
+  titulo: string;
+  mensajes: ({ de: "tu" | "ia"; texto: string; resaltar?: string } & Momento)[];
+};
+export type Escena = EscenaChat | EscenaNovedad | EscenaDuelo | EscenaDocumento | EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierre;
 
 export type DatosVideo = {
   titulo: [string, string]; // la segunda línea va resaltada

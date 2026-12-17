@@ -7,7 +7,7 @@
 
 VOZ: ¿Tu IA te escribe correos que podría haber escrito cualquiera?
 
-VOZ: No es culpa de la IA. Es culpa de cómo se lo pides.
+VOZ: El problema es cómo se lo pides.
 
 `[ESCENA 2] Estallido de luz: caen las cinco casillas C L A R O.`
 
@@ -37,6 +37,6 @@ VOZ: Y O, output: el formato exacto que quieres recibir.
 
 VOZ: Mismo encargo, dos minutos más… y un correo que puedes enviar hoy.
 
-`[ESCENA 9] Pantalla oscura. Botón «Guárdalo» que se pulsa y se rellena. Tarjeta con la web. Botón seguir.`
+`[ESCENA 9] Pantalla oscura. Botón «Guárdalo» que se pulsa y se rellena. Tarjeta con la web. Botón seguir (solo en pantalla).`
 
-VOZ: Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com. Y sígueme: aquí te cuento qué IA usar y para qué.
+VOZ: Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com.

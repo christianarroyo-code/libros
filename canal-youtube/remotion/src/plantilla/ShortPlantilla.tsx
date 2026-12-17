@@ -16,6 +16,7 @@ import { Cierre } from "./escenas/Cierre";
 import { Novedad } from "./escenas/Novedad";
 import { Duelo } from "./escenas/Duelo";
 import { Documento } from "./escenas/Documento";
+import { Chat } from "./escenas/Chat";
 
 // Tipos de escena que ocupan la pantalla entera (fondo oscuro); el resto va dentro de la tarjeta, bajo el título
 const PANTALLA_COMPLETA = new Set<Escena["tipo"]>(["insignias", "cierre"]);
@@ -30,6 +31,7 @@ const Contenido: React.FC<{ n: number; e: Escena; datos: DatosVideo }> = ({ n, e
     case "novedad": return <Novedad n={n} d={e} />;
     case "duelo": return <Duelo n={n} d={e} />;
     case "documento": return <Documento n={n} d={e} />;
+    case "chat": return <Chat n={n} d={e} />;
   }
 };
 

@@ -7,6 +7,14 @@ import linea001 from "./001-respuestas-genericas/linea-de-tiempo.json";
 
 export type Video = { id: string; datos: DatosVideo; linea: Linea };
 
+import datos002 from "./002-frase-preguntas/video.json";
+import linea002 from "./002-frase-preguntas/linea-de-tiempo.json";
+import datos003 from "./003-que-es-una-skill/video.json";
+import linea003 from "./003-que-es-una-skill/linea-de-tiempo.json";
+import datos004 from "./004-duelo-correo/video.json";
+import linea004 from "./004-duelo-correo/linea-de-tiempo.json";
+import datos005 from "./005-cita-inventada/video.json";
+import linea005 from "./005-cita-inventada/linea-de-tiempo.json";
 import datosNov from "./pruebas/novedad/video.json";
 import lineaNov from "./pruebas/novedad/linea-de-tiempo.json";
 import datosDue from "./pruebas/duelo/video.json";
@@ -18,6 +26,10 @@ import lineaCas from "./pruebas/caso-real/linea-de-tiempo.json";
 
 export const VIDEOS: Video[] = [
   { id: "Short001", datos: datos001 as unknown as DatosVideo, linea: linea001 as Linea },
+  { id: "Short002", datos: datos002 as unknown as DatosVideo, linea: linea002 as Linea },
+  { id: "Short003", datos: datos003 as unknown as DatosVideo, linea: linea003 as Linea },
+  { id: "Short004", datos: datos004 as unknown as DatosVideo, linea: linea004 as Linea },
+  { id: "Short005", datos: datos005 as unknown as DatosVideo, linea: linea005 as Linea },
 ];
 
 // Muestras para revisar el diseño de las tarjetas (datos de ejemplo; no se publican)

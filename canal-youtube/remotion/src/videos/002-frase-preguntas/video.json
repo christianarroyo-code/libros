@@ -1,0 +1,33 @@
+{
+ "_pendiente": "Las preguntas de la IA y el «después» son provisionales: sustituirlos por lo que salga al probar la frase en ChatGPT, Claude y Gemini.",
+ "titulo": ["Añade esta frase", "a tus prompts"],
+ "claves": ["frase", "importante", "preguntas", "inventarse", "pregunta", "treinta", "chatgpt", "claude", "gemini", "guárdala"],
+ "listas": {},
+ "escenas": {
+  "1": {
+   "tipo": "chat",
+   "titulo": "Chat con tu IA",
+   "mensajes": [
+    { "de": "tu", "texto": "Escríbeme un correo para avisar a mis clientes de que subo precios. Antes de empezar, hazme las preguntas que necesites.", "resaltar": "Antes de empezar, hazme las preguntas que necesites.", "palabra": "añade" },
+    { "de": "ia", "texto": "Antes de escribirlo, necesito saber:\n1. ¿A quién va dirigido?\n2. ¿Qué tono quieres?\n3. ¿Qué datos debo incluir?", "palabra": "pregunta" }
+   ]
+  },
+  "2": {
+   "tipo": "antes-despues",
+   "antes": { "titulo": "Sin la frase", "texto": "Estimado cliente: le informamos de que hemos actualizado nuestras tarifas…", "chip": "✗ Genérico" },
+   "despues": {
+    "titulo": "Con la frase",
+    "palabra": "respondes",
+    "lineas": [
+     { "texto": "Hola, Marta:" },
+     { "texto": "Desde marzo la sesión pasa de 40 € a 45 €.", "marca": true },
+     { "texto": "Tu bono mantiene su precio.", "marca": true },
+     { "texto": "¿Te reservo el sábado de siempre?" }
+    ],
+    "chip": "+30 segundos"
+   },
+   "final": { "texto": "✓ ChatGPT · Claude · Gemini", "palabra": "funciona" }
+  },
+  "3": { "tipo": "cierre", "accion": { "tipo": "guardar", "texto": "Guárdala", "palabra": "guárdala" } }
+ }
+}

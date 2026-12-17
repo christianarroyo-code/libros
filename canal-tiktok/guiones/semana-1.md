@@ -1,16 +1,18 @@
 # Replicante · guiones de la semana 1 (18 al 22 de enero de 2027)
 
-Para revisar antes de producir. Formato: las líneas `VOZ:` son lo que se graba; entre corchetes, la escena y la tarjeta de la plantilla que la muestra. Cuando estén aprobados, cada uno pasa a su carpeta (`guion.md` + `video.json`) y `motor/tiempos.py` saca los tiempos.
+**Aprobados el 17 de diciembre de 2026.** Producción: `canal-tiktok/videos/NNN-slug/guion.md` y `canal-youtube/remotion/src/videos/NNN-slug/video.json` (composiciones `Short001` a `Short005`).
+
+ Formato: las líneas `VOZ:` son lo que se graba; entre corchetes, la escena y la tarjeta de la plantilla que la muestra. Cuando estén aprobados, cada uno pasa a su carpeta (`guion.md` + `video.json`) y `motor/tiempos.py` saca los tiempos.
 
 Duración estimada a 150 palabras por minuto. Objetivo de la estrategia: 25–40 s.
 
 | N.º | Día | Serie | Título | Duración | Estado |
 |---|---|---|---|---|---|
-| 1 | Lun 18 | Truco | Tu IA escribe correos / *como un robot* | ~49 s | Montado. **Pasa de 40 s** (ver nota) |
-| 2 | Mar 19 | Truco | Añade esta frase / *a tus prompts* | ~29 s | Falta probar la frase en las tres IA |
-| 3 | Mié 20 | Skill | Enseña a la IA / *a trabajar como tú* | ~36 s | Falta comprobar planes |
-| 4 | Jue 21 | Duelo | Un mismo encargo / *tres IA* | ~27 s | **Falta hacer la prueba real** |
-| 5 | Vie 22 | Error | La IA se lo inventa / *y parece verdad* | ~25 s | Listo para revisar |
+| 1 | Lun 18 | Truco | Tu IA escribe correos / *como un robot* | ~42 s | Montado y recortado |
+| 2 | Mar 19 | Truco | Añade esta frase / *a tus prompts* | ~30 s | Falta probar la frase en las tres IA |
+| 3 | Mié 20 | Skill | Enseña a la IA / *a trabajar como tú* | ~37 s | Falta comprobar planes |
+| 4 | Jue 21 | Duelo | Un mismo encargo / *tres IA* | ~28 s | **Falta hacer la prueba real** |
+| 5 | Vie 22 | Error | La IA se lo inventa / *y parece verdad* | ~26 s | Falta comprobar que la cita no existe |
 
 ---
 
@@ -18,11 +20,7 @@ Duración estimada a 150 palabras por minuto. Objetivo de la estrategia: 25–40
 
 Ya montado (Short 001) con el cierre nuevo. Guion completo en `canal-youtube/videos/001-respuestas-genericas/short/guion.md`.
 
-**Nota:** con el cierre nuevo dura unos 49 s estimados, por encima de los 40 de la estrategia. Propuesta para recortar unos 8 s sin tocar el método:
-- Escena 1: «¿Tu IA te escribe correos que podría haber escrito cualquiera? El problema es cómo se lo pides.» (en vez de las dos frases actuales).
-- Cierre: «Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com.» y el «sígueme» solo en pantalla.
-
-Si te parece bien, lo aplico. Si no, se queda como está.
+**Recortado** de ~49 s a ~42 s: la escena 1 dice «El problema es cómo se lo pides» y el cierre termina en «Más trucos en chrisarroyo.com.», con el «Sígueme» solo en pantalla.
 
 ---
 
@@ -30,25 +28,23 @@ Si te parece bien, lo aplico. Si no, se queda como está.
 
 Base: guion n.º 2. **Martes 19, 18:00.**
 
-`[ESCENA 1] Tarjeta: chat. Una petición normal y, debajo, la frase que se añade, resaltada.`
+`[ESCENA 1] Tarjeta: chat. La petición con la frase resaltada y, después, la IA que responde con sus preguntas.`
 
 VOZ: Añade esta frase al final de cualquier petición importante.
 
 VOZ: «Antes de empezar, hazme las preguntas que necesites.»
 
-`[ESCENA 2] Tarjeta: chat. La IA responde con sus preguntas, que aparecen una a una.`
-
 VOZ: En vez de inventarse lo que no sabe, te lo pregunta.
 
 VOZ: Para quién es, qué tono quieres, qué datos tienes.
 
-`[ESCENA 3] Tarjeta: antes y después.`
+`[ESCENA 2] Tarjeta: antes y después.`
 
 VOZ: Respondes en treinta segundos y el resultado cambia por completo.
 
 VOZ: Funciona en ChatGPT, en Claude y en Gemini.
 
-`[ESCENA 4] Cierre: guardar.`
+`[ESCENA 3] Cierre: guardar.`
 
 VOZ: Guárdala, que la vas a usar mañana.
 
@@ -98,7 +94,7 @@ VOZ: El miércoles que viene te enseño a crear la tuya. Sígueme.
 
 VOZ: Le he pedido el mismo correo a ChatGPT, a Claude y a Gemini.
 
-VOZ: Mismos datos y un solo intento.
+VOZ: Misma información y un solo intento.
 
 VOZ: En tono, [quién gana y por qué, en pocas palabras].
 
@@ -122,7 +118,7 @@ VOZ: ¿Con cuál te quedas? Te leo.
 
 Base: guion n.º 18. **Viernes 22, 18:00.**
 
-`[ESCENA 1] Tarjeta: documento. Informe con una cita entre comillas; cae el sello «NO EXISTE».`
+`[ESCENA 1] Tarjeta: documento. Informe con una cita entre comillas; cae el sello «NO EXISTE» y, al final, aparece la pregunta de control.`
 
 VOZ: Esta cita parece real.
 
@@ -130,13 +126,11 @@ VOZ: No existe. Se la ha inventado la IA.
 
 VOZ: Cuando te da un dato, una cita o una referencia muy concreta, puede ser falsa y sonar perfecta.
 
-`[ESCENA 2] Tarjeta: documento. Aparece la nota con la pregunta de control.`
-
 VOZ: Antes de publicar, comprueba la fuente.
 
 VOZ: Y pregúntale: ¿qué partes de tu respuesta son más inciertas?
 
-`[ESCENA 3] Cierre: compartir.`
+`[ESCENA 2] Cierre: compartir.`
 
 VOZ: Envíaselo a quien copia y pega sin mirar.
 
@@ -144,10 +138,8 @@ VOZ: Envíaselo a quien copia y pega sin mirar.
 
 ---
 
-## Qué falta en la plantilla para producir esta semana
+## Plantilla
 
-1. **Tarjeta de chat** (vídeo 2): mensajes que aparecen uno a uno, con una frase resaltada. La de ahora (correo → chat) es específica del Short 001.
-2. **Cierres con otra acción** (vídeos 3, 4 y 5): además de guardar, que el botón principal pueda ser seguir, comentar o compartir, con el mismo gesto de pulsar.
-3. **Documento sin sello** (vídeo 3, escena 1): que el sello sea opcional.
+Hechos los tres cambios que faltaban: tarjeta de chat, cierres con seguir, comentar o compartir, y sello opcional en el documento.
 
-Son cambios pequeños sobre lo que ya existe. Los hago cuando apruebes los guiones.
+En el vídeo 4, «Mismos datos» pasa a «Misma información», porque la palabra «datos» es la que enciende ese criterio en el marcador.

@@ -1,0 +1,7 @@
+Puedes enseñarle a Claude a hacer tu trabajo como lo haces tú.
+Se llama Skill: una carpeta con tus instrucciones.
+Primero, el nombre: para qué sirve, en una línea.
+Después, cuándo usarla: Claude la carga solo cuando hace falta.
+Y las instrucciones: cómo lo haces tú, paso a paso, con un ejemplo.
+Sin Skill, se lo explicas cada vez. Con Skill, sale a tu manera a la primera.
+El miércoles que viene te enseño a crear la tuya. Sígueme.
