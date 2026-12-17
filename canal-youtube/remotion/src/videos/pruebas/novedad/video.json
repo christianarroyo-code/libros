@@ -1,0 +1,20 @@
+{
+ "titulo": ["El nuevo Gemini", "no está en España"],
+ "claves": ["gemini", "tareas", "españa", "todavía"],
+ "listas": {},
+ "escenas": {
+  "1": {
+   "tipo": "novedad",
+   "ia": "Gemini",
+   "fecha": "14 dic 2026",
+   "titular": "Gemini ya hace tareas por ti",
+   "puntos": [
+    { "texto": "Varias tareas a la vez", "palabra": "varias" },
+    { "texto": "Un resumen cada mañana", "palabra": "resumen" },
+    { "texto": "Pide permiso antes de actuar", "palabra": "permiso" }
+   ],
+   "paises": { "lista": ["EE. UU.", "Canadá", "Australia", "Corea del Sur"], "palabra": "estados" },
+   "espana": { "estado": "no", "texto": "En España: todavía no", "palabra": "españa" }
+  }
+ }
+}

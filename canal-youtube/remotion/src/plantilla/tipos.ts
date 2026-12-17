@@ -31,7 +31,35 @@ export type EscenaCierre = {
   web?: { texto: string; sub: string; palabra: string };
   seguir?: { texto: string; sub: string; palabra: string };
 };
-export type Escena = EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierre;
+// Novedad · titular con fecha, qué hace y si funciona en España
+export type EscenaNovedad = {
+  tipo: "novedad";
+  ia: string; // ChatGPT, Claude o Gemini (sin logotipos)
+  fecha: string; // fecha del anuncio oficial, p. ej. «14 dic 2026»
+  titular: string;
+  puntos: { texto: string; palabra: string }[]; // hasta 3
+  paises?: { lista: string[]; palabra: string };
+  espana: { estado: "si" | "no"; texto: string; palabra: string };
+};
+// Duelo · la misma prueba en las tres IA, con marcador
+export type EscenaDuelo = {
+  tipo: "duelo";
+  encargo: string;
+  columnas: { nombre: string; color: string; respuesta: string }[]; // 3 columnas
+  criterios: { nombre: string; puntos: number[]; palabra: string }[]; // puntos de 0 a 3, uno por columna
+  marcador: { palabra: string };
+  ficha: string; // modelo, plan y fecha de cada prueba (obligatorio: los duelos son reales)
+};
+// Error o caso real · documento con texto o tabla, sello y nota final
+export type EscenaDocumento = {
+  tipo: "documento";
+  titulo: string;
+  texto?: string;
+  tabla?: { columnas: string[]; filas: string[][]; marcar?: number[]; palabra: string; palabraMarcar?: string };
+  sello: { texto: string; color: string; palabra: string };
+  nota?: { texto: string; palabra: string };
+};
+export type Escena = EscenaNovedad | EscenaDuelo | EscenaDocumento | EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierre;
 
 export type DatosVideo = {
   titulo: [string, string]; // la segunda línea va resaltada

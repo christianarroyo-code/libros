@@ -1,0 +1,23 @@
+{
+ "titulo": ["Un mismo encargo", "tres IA"],
+ "claves": ["chatgpt", "claude", "gemini", "tono", "datos", "longitud", "marcador"],
+ "listas": {},
+ "escenas": {
+  "1": {
+   "tipo": "duelo",
+   "encargo": "Escribe un correo a mis pacientes: la sesión pasa de 40 € a 45 € en marzo.",
+   "columnas": [
+    { "nombre": "ChatGPT", "color": "verde", "respuesta": "Texto de ejemplo. Aquí va la respuesta real de ChatGPT, recortada a sus primeras líneas." },
+    { "nombre": "Claude", "color": "terracota", "respuesta": "Texto de ejemplo. Aquí va la respuesta real de Claude, recortada a sus primeras líneas." },
+    { "nombre": "Gemini", "color": "azulLuz", "respuesta": "Texto de ejemplo. Aquí va la respuesta real de Gemini, recortada a sus primeras líneas." }
+   ],
+   "criterios": [
+    { "nombre": "Tono", "puntos": [2, 3, 2], "palabra": "tono" },
+    { "nombre": "Datos", "puntos": [3, 3, 2], "palabra": "datos" },
+    { "nombre": "Longitud", "puntos": [2, 3, 3], "palabra": "longitud" }
+   ],
+   "marcador": { "palabra": "marcador" },
+   "ficha": "EJEMPLO DE DISEÑO · puntos inventados · aquí van modelo, plan y fecha de cada prueba"
+  }
+ }
+}

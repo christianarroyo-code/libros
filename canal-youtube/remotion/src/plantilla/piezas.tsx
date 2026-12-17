@@ -1,6 +1,6 @@
 // Piezas visuales comunes a todos los Shorts.
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img, interpolate, staticFile } from "remotion";
 import { K, SANS, SERIF } from "./estilo";
 import { useT } from "./tiempo";
 
@@ -77,3 +77,13 @@ export const Insignia: React.FC<{ l: string; color: string; size: number; hecha?
 export const PantallaOscura: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <AbsoluteFill style={{ background: `radial-gradient(70% 45% at 50% 40%, #12324A 0%, #0A1626 55%, #05080F 100%)` }}>{children}</AbsoluteFill>
 );
+
+// Sello de goma que cae sobre un documento: `p` es el muelle de entrada (de 0 a 1)
+export const Sello: React.FC<{ texto: string; color: string; p: number; opacidad: number; fondo?: string; size?: number; style?: React.CSSProperties }> = ({ texto, color, p, opacidad, fondo, size = 84, style }) => (
+  <div style={{ position: "absolute", rotate: "-10deg", scale: `${interpolate(p, [0, 1], [2.4, 1])}`, opacity: opacidad, ...style }}>
+    <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: size, color, border: `${Math.round(size * 0.095)}px solid ${color}`, borderRadius: 18, padding: "4px 26px", letterSpacing: 4, background: fondo ?? `${color}14`, whiteSpace: "nowrap" }}>{texto}</span>
+  </div>
+);
+
+// Una cifra y su unidad nunca se separan en dos líneas («40 €», «30 %», «2 h»)
+export const sinCorte = (s: string) => s.replace(/(\d)\s(?=(%|€|h\b|min\b|s\b|x\b))/g, "$1\u00A0");

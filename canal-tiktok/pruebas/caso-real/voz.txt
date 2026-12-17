@@ -1,0 +1,3 @@
+Una carpeta llena de facturas y la gestoría las quiere en una tabla.
+Claude saca la fecha, el proveedor, la base, el IVA y el total.
+Y te avisa de las que no cuadran.

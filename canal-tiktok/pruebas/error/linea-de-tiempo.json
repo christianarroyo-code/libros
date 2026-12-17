@@ -1,0 +1,127 @@
+{
+ "duracion": 10.65,
+ "audio": false,
+ "escenas": [
+  {
+   "escena": 1,
+   "inicio": 0,
+   "fin": 10.65
+  }
+ ],
+ "frases": [
+  {
+   "escena": 1,
+   "texto": "Esta cita parece real.",
+   "inicio": 0.6,
+   "fin": 2.2,
+   "palabras": [
+    {
+     "p": "Esta",
+     "i": 0.6,
+     "f": 0.973
+    },
+    {
+     "p": "cita",
+     "i": 0.973,
+     "f": 1.347
+    },
+    {
+     "p": "parece",
+     "i": 1.347,
+     "f": 1.827
+    },
+    {
+     "p": "real.",
+     "i": 1.827,
+     "f": 2.2
+    }
+   ]
+  },
+  {
+   "escena": 1,
+   "texto": "No existe.",
+   "inicio": 2.65,
+   "fin": 3.45,
+   "palabras": [
+    {
+     "p": "No",
+     "i": 2.65,
+     "f": 2.936
+    },
+    {
+     "p": "existe.",
+     "i": 2.936,
+     "f": 3.45
+    }
+   ]
+  },
+  {
+   "escena": 1,
+   "texto": "Antes de publicar, pregúntale: ¿qué partes de tu respuesta son más inciertas?",
+   "inicio": 3.9,
+   "fin": 8.7,
+   "palabras": [
+    {
+     "p": "Antes",
+     "i": 3.9,
+     "f": 4.292
+    },
+    {
+     "p": "de",
+     "i": 4.292,
+     "f": 4.537
+    },
+    {
+     "p": "publicar,",
+     "i": 4.537,
+     "f": 5.076
+    },
+    {
+     "p": "pregúntale:",
+     "i": 5.076,
+     "f": 5.712
+    },
+    {
+     "p": "¿qué",
+     "i": 5.712,
+     "f": 6.006
+    },
+    {
+     "p": "partes",
+     "i": 6.006,
+     "f": 6.447
+    },
+    {
+     "p": "de",
+     "i": 6.447,
+     "f": 6.692
+    },
+    {
+     "p": "tu",
+     "i": 6.692,
+     "f": 6.937
+    },
+    {
+     "p": "respuesta",
+     "i": 6.937,
+     "f": 7.524
+    },
+    {
+     "p": "son",
+     "i": 7.524,
+     "f": 7.818
+    },
+    {
+     "p": "más",
+     "i": 7.818,
+     "f": 8.112
+    },
+    {
+     "p": "inciertas?",
+     "i": 8.112,
+     "f": 8.7
+    }
+   ]
+  }
+ ]
+}

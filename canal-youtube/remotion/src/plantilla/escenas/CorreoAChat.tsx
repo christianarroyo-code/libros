@@ -1,8 +1,7 @@
 // Truco · un correo genérico con sello y, después, el encargo pobre que lo provocó.
 import React from "react";
-import { interpolate } from "remotion";
 import { K, SANS } from "../estilo";
-import { Chip, Escribe, LineaTexto, Ventana } from "../piezas";
+import { Chip, Escribe, LineaTexto, Sello, Ventana } from "../piezas";
 import { entra, useMuelle, usePalabra, useT } from "../tiempo";
 import { EscenaCorreoAChat } from "../tipos";
 
@@ -28,9 +27,7 @@ export const CorreoAChat: React.FC<{ n: number; d: EscenaCorreoAChat }> = ({ n, 
             </div>
           </Ventana>
         </div>
-        <div style={{ position: "absolute", left: 330, top: 430, rotate: "-10deg", scale: `${interpolate(m(sello, 12), [0, 1], [2.4, 1])}`, opacity: m(sello, 30) }}>
-          <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 84, color: K.rojo, border: `8px solid ${K.rojo}`, borderRadius: 18, padding: "4px 26px", letterSpacing: 4, background: "rgba(229,72,77,0.08)" }}>{d.sello.texto}</span>
-        </div>
+        <Sello texto={d.sello.texto} color={K.rojo} fondo="rgba(229,72,77,0.08)" p={m(sello, 12)} opacidad={m(sello, 30)} style={{ left: 330, top: 430 }} />
       </div>
       {/* el problema: el encargo */}
       <div style={{ position: "absolute", inset: 0, padding: 50, opacity: b, scale: `${0.94 + 0.06 * b}` }}>

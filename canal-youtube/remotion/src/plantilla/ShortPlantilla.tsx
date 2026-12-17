@@ -13,6 +13,9 @@ import { Insignias } from "./escenas/Insignias";
 import { PasoLista } from "./escenas/PasoLista";
 import { AntesDespues } from "./escenas/AntesDespues";
 import { Cierre } from "./escenas/Cierre";
+import { Novedad } from "./escenas/Novedad";
+import { Duelo } from "./escenas/Duelo";
+import { Documento } from "./escenas/Documento";
 
 // Tipos de escena que ocupan la pantalla entera (fondo oscuro); el resto va dentro de la tarjeta, bajo el título
 const PANTALLA_COMPLETA = new Set<Escena["tipo"]>(["insignias", "cierre"]);
@@ -24,6 +27,9 @@ const Contenido: React.FC<{ n: number; e: Escena; datos: DatosVideo }> = ({ n, e
     case "paso": return <PasoLista n={n} d={e} lista={datos.listas[e.lista]} />;
     case "antes-despues": return <AntesDespues n={n} d={e} />;
     case "cierre": return <Cierre n={n} d={e} />;
+    case "novedad": return <Novedad n={n} d={e} />;
+    case "duelo": return <Duelo n={n} d={e} />;
+    case "documento": return <Documento n={n} d={e} />;
   }
 };
 

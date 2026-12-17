@@ -7,6 +7,23 @@ import linea001 from "./001-respuestas-genericas/linea-de-tiempo.json";
 
 export type Video = { id: string; datos: DatosVideo; linea: Linea };
 
+import datosNov from "./pruebas/novedad/video.json";
+import lineaNov from "./pruebas/novedad/linea-de-tiempo.json";
+import datosDue from "./pruebas/duelo/video.json";
+import lineaDue from "./pruebas/duelo/linea-de-tiempo.json";
+import datosErr from "./pruebas/error/video.json";
+import lineaErr from "./pruebas/error/linea-de-tiempo.json";
+import datosCas from "./pruebas/caso-real/video.json";
+import lineaCas from "./pruebas/caso-real/linea-de-tiempo.json";
+
 export const VIDEOS: Video[] = [
   { id: "Short001", datos: datos001 as unknown as DatosVideo, linea: linea001 as Linea },
+];
+
+// Muestras para revisar el diseño de las tarjetas (datos de ejemplo; no se publican)
+export const PRUEBAS: Video[] = [
+  { id: "PruebaNovedad", datos: datosNov as unknown as DatosVideo, linea: lineaNov as Linea },
+  { id: "PruebaDuelo", datos: datosDue as unknown as DatosVideo, linea: lineaDue as Linea },
+  { id: "PruebaError", datos: datosErr as unknown as DatosVideo, linea: lineaErr as Linea },
+  { id: "PruebaCasoReal", datos: datosCas as unknown as DatosVideo, linea: lineaCas as Linea },
 ];

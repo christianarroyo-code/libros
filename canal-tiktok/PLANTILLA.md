@@ -20,8 +20,13 @@ Los momentos de cada animación se marcan con una **palabra de la voz** (`"palab
 | `paso` | Tarjeta | Skill/método: lista de pasos que se completa |
 | `antes-despues` | Tarjeta | Truco: antes y después |
 | `insignias` | Pantalla completa | Presentar un método (una letra por paso) |
+| `novedad` | Tarjeta | Novedad: titular con IA y fecha, hasta 3 puntos, países y etiqueta «En España: sí / no» |
+| `duelo` | Tarjeta | Duelo: encargo, tres columnas con la respuesta real, puntos por criterio (0–3) y marcador. La `ficha` con modelo, plan y fecha es obligatoria |
+| `documento` | Tarjeta | Error o caso real: documento con texto o tabla, sello que cae y nota final. Las filas de `marcar` se ponen en rojo |
 | `cierre` | Pantalla completa | Botón «Guárdalo» que se pulsa y se rellena, tarjeta con la web y botón de seguir (web y seguir son opcionales) |
 
-Por crear (tarea 3): Novedad, Duelo y Error/caso real.
+Las cifras con unidad (40 €, 30 %, 2 h) nunca se parten en dos líneas: la plantilla lo hace sola.
+
+Muestras de cada tarjeta, con datos de ejemplo: composiciones `PruebaNovedad`, `PruebaDuelo`, `PruebaError` y `PruebaCasoReal` (carpeta «Pruebas» de Remotion Studio). Sus guiones están en `canal-tiktok/pruebas/`.
 
 El ejemplo completo es `src/videos/001-respuestas-genericas/video.json`.

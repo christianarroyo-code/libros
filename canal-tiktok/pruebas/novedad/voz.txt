@@ -1,0 +1,4 @@
+Google ha presentado un Gemini que hace tareas por ti.
+Gestiona varias tareas a la vez, te prepara un resumen cada mañana y pide permiso antes de actuar.
+De momento solo está en Estados Unidos, Canadá, Australia y Corea del Sur.
+Y en España todavía no lo puedes usar.
