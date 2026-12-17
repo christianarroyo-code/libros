@@ -1,11 +1,11 @@
 // Short 001 · «Tu IA escribe correos genéricos» — vertical 9:16, estilo pixel con los colores de la marca.
-// Todo se sincroniza con la voz a través de src/datos/short001.json (lo genera motor/tiempos.py).
+// Todo se sincroniza con la voz a través de src/videos/001-respuestas-genericas/linea-de-tiempo.json (lo genera motor/tiempos.py).
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig } from "remotion";
 import { loadFont } from "@remotion/fonts";
 import { C, Sprite, SPR, FondoDespacho, FondoAzotea, Rayos } from "./pixel/arte";
 import { Caja, Chip, Dialogo, Escribe, Hud, Linea, aparece, clamp, fuente, palabra, paso, pop, prog, snap, useT } from "./pixel/ui";
-import datos from "./datos/short001.json";
+import datos from "./videos/001-respuestas-genericas/linea-de-tiempo.json";
 
 loadFont({ family: "Pixelify", url: staticFile("fuentes/pixelify-sans-400.woff2"), weight: "400" });
 loadFont({ family: "Pixelify", url: staticFile("fuentes/pixelify-sans-700.woff2"), weight: "700" });

@@ -1,19 +1,23 @@
 import { Composition, Folder } from "remotion";
 import { Short001, duracionShort001 } from "./Short001";
-import { Short001Claro, duracionShort001Claro } from "./claro/Short001Claro";
+import { ShortPlantilla, duracionShort } from "./plantilla/ShortPlantilla";
+import { VIDEOS } from "./videos";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
-      <Composition
-        id="Short001"
-        component={Short001Claro}
-        durationInFrames={duracionShort001Claro(30)}
-        fps={30}
-        width={1080}
-        height={1920}
-        defaultProps={{ voz: "" }}
-      />
+      {VIDEOS.map((v) => (
+        <Composition
+          key={v.id}
+          id={v.id}
+          component={ShortPlantilla}
+          durationInFrames={duracionShort(v.linea, 30)}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ voz: "", datos: v.datos, linea: v.linea }}
+        />
+      ))}
       <Folder name="Pruebas">
         <Composition
           id="Short001Pixel"
