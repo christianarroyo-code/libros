@@ -37,6 +37,6 @@ VOZ: Y O, output: el formato exacto que quieres recibir.
 
 VOZ: Mismo encargo, dos minutos más… y un correo que puedes enviar hoy.
 
-`[ESCENA 9] Cofre: sale el libro. Botón seguir.`
+`[ESCENA 9] Pantalla oscura. Botón «Guárdalo» que se pulsa y se rellena. Tarjeta con la web. Botón seguir.`
 
-VOZ: Guárdalo para tu próximo correo. El método completo está en el capítulo cuatro de mi libro, y el capítulo uno es gratis en mi perfil.
+VOZ: Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com. Y sígueme: aquí te cuento qué IA usar y para qué.

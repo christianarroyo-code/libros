@@ -20,7 +20,7 @@ Los momentos de cada animación se marcan con una **palabra de la voz** (`"palab
 | `paso` | Tarjeta | Skill/método: lista de pasos que se completa |
 | `antes-despues` | Tarjeta | Truco: antes y después |
 | `insignias` | Pantalla completa | Presentar un método (una letra por paso) |
-| `cierre-libro` | Pantalla completa | Cierre actual del Short 001 (se cambia en la tarea 2) |
+| `cierre` | Pantalla completa | Botón «Guárdalo» que se pulsa y se rellena, tarjeta con la web y botón de seguir (web y seguir son opcionales) |
 
 Por crear (tarea 3): Novedad, Duelo y Error/caso real.
 

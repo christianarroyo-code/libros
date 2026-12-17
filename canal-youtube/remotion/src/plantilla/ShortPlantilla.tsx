@@ -12,10 +12,10 @@ import { CorreoAChat } from "./escenas/CorreoAChat";
 import { Insignias } from "./escenas/Insignias";
 import { PasoLista } from "./escenas/PasoLista";
 import { AntesDespues } from "./escenas/AntesDespues";
-import { CierreLibro } from "./escenas/CierreLibro";
+import { Cierre } from "./escenas/Cierre";
 
 // Tipos de escena que ocupan la pantalla entera (fondo oscuro); el resto va dentro de la tarjeta, bajo el título
-const PANTALLA_COMPLETA = new Set<Escena["tipo"]>(["insignias", "cierre-libro"]);
+const PANTALLA_COMPLETA = new Set<Escena["tipo"]>(["insignias", "cierre"]);
 
 const Contenido: React.FC<{ n: number; e: Escena; datos: DatosVideo }> = ({ n, e, datos }) => {
   switch (e.tipo) {
@@ -23,7 +23,7 @@ const Contenido: React.FC<{ n: number; e: Escena; datos: DatosVideo }> = ({ n, e
     case "insignias": return <Insignias n={n} d={e} lista={datos.listas[e.lista]} />;
     case "paso": return <PasoLista n={n} d={e} lista={datos.listas[e.lista]} />;
     case "antes-despues": return <AntesDespues n={n} d={e} />;
-    case "cierre-libro": return <CierreLibro n={n} d={e} />;
+    case "cierre": return <Cierre n={n} d={e} />;
   }
 };
 

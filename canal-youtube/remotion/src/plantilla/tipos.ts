@@ -25,14 +25,13 @@ export type EscenaAntesDespues = {
   despues: { titulo: string; palabra: string; lineas: { texto: string; marca?: boolean }[]; chip: string };
   final: { texto: string; palabra: string };
 };
-export type EscenaCierreLibro = {
-  tipo: "cierre-libro";
-  guardalo: string;
-  libro: { palabra: string; titulo: string[]; subtitulo: string };
-  chip: { texto: string; palabra: string };
-  enlace: { titulo: string; subtitulo: string; palabra: string };
+export type EscenaCierre = {
+  tipo: "cierre";
+  guardar: { texto: string; palabra: string }; // el botón se pulsa poco después de esta palabra
+  web?: { texto: string; sub: string; palabra: string };
+  seguir?: { texto: string; sub: string; palabra: string };
 };
-export type Escena = EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierreLibro;
+export type Escena = EscenaCorreoAChat | EscenaInsignias | EscenaPaso | EscenaAntesDespues | EscenaCierre;
 
 export type DatosVideo = {
   titulo: [string, string]; // la segunda línea va resaltada
