@@ -1,9 +1,29 @@
 ---
 name: "clonar-voz"
-description: "Clonar la voz de Christian GRATIS en local (Chatterbox Multilingual, MIT, sin servicios de pago) y usarla en sus vídeos: generar locuciones o voz en off desde un guion con su voz y montarlas sobre un vídeo. Usar cuando pida clonar su voz, una locución o voz en off con su voz, poner su voz a un vídeo o doblar un clip."
+description: "Clonar la voz de Christian y usarla en sus vídeos. Por defecto con Higgsfield seed_audio (la que él prefiere de oído: timbre y acento de España); alternativa gratis en local con Chatterbox o F5: generar locuciones o voz en off desde un guion con su voz y montarlas sobre un vídeo. Usar cuando pida clonar su voz, una locución o voz en off con su voz, poner su voz a un vídeo o doblar un clip."
 ---
 
-# Clonar voz (local y gratis)
+# Clonar voz
+
+## Decisión de Christian (20-12-2026): Higgsfield primero
+
+Tras comparar de oído, **la única que se parece a él y con acento de España es Higgsfield `seed_audio`**. Las gratuitas (Chatterbox, F5, Piper + Seed-VC) suenan a otra persona o con acento latino. Flujo por defecto:
+
+1. `select_workspace` y `balance`.
+2. Muestra ya subida: `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51` (61 s, su nota de voz). No volver a subirla.
+3. Por cada guion, `estimate_audio_cost` con:
+   ```json
+   {"model": "seed_audio", "format": "wav", "sample_rate": 48000,
+    "medias": [{"value": "ff92325d-000f-4b59-b7e6-58e936e12c51", "role": "audio_references"}],
+    "prompt": "Habla con la voz de @Audio 1, en español de España, tono natural y cercano, ritmo ágil de vídeo corto, con una pausa breve entre frases: <GUION>"}
+   ```
+   Coste medido: ~0,9 créditos por cada 100 caracteres de guion (un Short de 30 s ≈ 3–4,5 créditos).
+4. Enseñar coste y saldo, esperar el «adelante», y generar con `generate_audio({"params": {"ref": "<quote_ref>"}})`.
+5. `jobs_wait`, descargar `result_url`, revisar con Whisper (`~/voz/transcribir.py`) que dice todas las palabras, recortar silencios largos y alinear subtítulos (`canal-youtube/motor/alinear.py` en el repo de Replicante).
+
+---
+
+# Alternativa gratis (local)
 
 Clona la voz de Christian **en esta máquina**, con un modelo abierto: no hace falta Higgsfield, ElevenLabs ni ningún servicio de pago. Basta una muestra de voz suya de 10 s a 1 min, sin entrenar nada: el modelo copia la voz de la muestra cada vez que genera.
 
