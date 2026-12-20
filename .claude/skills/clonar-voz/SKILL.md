@@ -1,136 +1,95 @@
 ---
 name: "clonar-voz"
-description: "Clonar la voz de Christian con Higgsfield y usarla en sus vídeos: crear el clon a partir de una grabación, generar locuciones desde un guion (texto → voz) y sustituir la voz de un vídeo por la suya (voice change). Usar cuando pida clonar su voz, poner su voz a un vídeo, generar una locución o voz en off con su voz, o doblar un clip."
+description: "Clonar la voz de Christian GRATIS en local (Chatterbox Multilingual, MIT, sin servicios de pago) y usarla en sus vídeos: generar locuciones o voz en off desde un guion con su voz y montarlas sobre un vídeo. Usar cuando pida clonar su voz, una locución o voz en off con su voz, poner su voz a un vídeo o doblar un clip."
 ---
 
-# Clonar voz (Higgsfield)
+# Clonar voz (local y gratis)
 
-Un solo conector (Higgsfield) para tres cosas:
+Clona la voz de Christian **en esta máquina**, con un modelo abierto: no hace falta Higgsfield, ElevenLabs ni ningún servicio de pago. Basta una muestra de voz suya de 10 s a 1 min, sin entrenar nada: el modelo copia la voz de la muestra cada vez que genera.
 
-1. **Crear el clon** de la voz de Christian (una vez).
-2. **Texto → voz**: convertir un guion en una locución con su voz.
-3. **Cambiar la voz de un vídeo**: sustituir la voz de un clip por la suya manteniendo los tiempos.
+- Modelo: **Chatterbox Multilingual** (Resemble AI), licencia **MIT**: se puede usar en vídeos comerciales. Habla español y otros 22 idiomas.
+- Coste: 0 €. Solo tarda más sin GPU: en CPU, unos 1–3 s de cálculo por cada segundo de audio.
 
-Solo se clona **la voz de Christian** (o la de alguien que haya dado su permiso de forma explícita). Si pide clonar la voz de otra persona famosa o de un tercero sin su consentimiento, no hacerlo.
+Solo se clona **la voz de Christian**, o la de alguien que haya dado permiso de forma explícita. Nada de voces de famosos ni de terceros sin consentimiento.
 
-## Conexión
+## ⚠️ Privacidad: el repo `libros` es PÚBLICO
 
-Las herramientas vienen del conector Higgsfield (`mcp__Higgsfield__*`; búscalas con ToolSearch "higgsfield voice"). Si no aparecen, dile a Christian que lo añada en claude.ai: Ajustes → Conectores → Añadir conector personalizado → nombre Higgsfield → URL `https://mcp.higgsfield.ai/mcp` → iniciar sesión.
+La muestra de voz y los audios generados con ella **nunca se suben a git**: con ellos cualquiera podría clonar su voz. `multimedia/voz/` está en `.gitignore`. Antes de cada commit, comprobar con `git status` que no aparece ningún audio de voz.
 
-**Paso obligatorio al empezar:** `select_workspace` una vez por sesión (sin eso las generaciones fallan en silencio), y `get_memory` una vez antes de crear nada.
+## 1. Preparación (una vez por máquina o sesión)
 
-## 0. ¿Ya existe el clon?
-
-Antes de nada, `list_voices` y buscar una voz con `voice_type: "element"` y nombre tipo "Christian". Si existe y su estado es `completed` / `is_audio_eligible: true`, saltar al paso 2 o 3 y reutilizar su `voice_id`. **No volver a clonar** si ya está: cada clon gasta créditos.
-
-Guardar el `voice_id` en la sección «Voz clonada» de abajo cuando se cree, para no buscarlo cada vez.
-
-## 1. Crear el clon (una sola vez)
-
-### Grabación de referencia: lo que pedirle a Christian
-
-- **Duración:** 30 s a 2 min de habla continua (mínimo ~10 s, máximo 3 min). Un minuto suele bastar.
-- **Sitio silencioso**, sin música ni eco; móvil a un palmo de la boca o micro.
-- **Solo su voz**, sin otras personas.
-- **Su tono de los vídeos**: que lea en voz alta un fragmento del libro o hable como cuando graba, con naturalidad y algo de energía. El clon copia el tono de la muestra.
-- Formato: mp3, wav o m4a. Si viene de un vídeo, extraer el audio con FFmpeg (ver abajo).
-
-### Opción A (recomendada): widget
-
-Llamar a `create_voice` con `name: "Christian"`:
-- `initial_tab: "record"` para grabar en el momento,
-- `initial_tab: "upload"` si ya tiene el archivo (aunque lo haya adjuntado en el chat, el widget no puede leer adjuntos: tiene que volver a elegirlo en la pestaña Subir).
-
-El widget graba o sube el audio, lo confirma y crea la voz él solo. **No** llamar después a `create_voice_from_confirmed_audio`.
-
-### Opción B: archivo que ya está en el repo o en el contenedor
-
-1. Preparar el audio (si hace falta) con FFmpeg:
+1. **Instalar** (unos 6 GB; tarda unos minutos):
    ```bash
-   # Extraer la voz de un vídeo, mono, 44,1 kHz, recortada a 90 s
-   ffmpeg -i entrada.mp4 -vn -ac 1 -ar 44100 -t 90 -af "highpass=f=80,loudnorm" muestra-voz.wav
+   bash .claude/skills/clonar-voz/instalar.sh            # crea ~/voz-local/.venv
    ```
-2. `media_upload` → URL PUT prefirmada + `media_id`.
-3. `curl -X PUT --upload-file muestra-voz.wav "<url>"` (con las cabeceras que indique `media_upload`).
-4. `media_confirm({ media_id, type: "audio" })`.
-5. `create_voice_from_confirmed_audio({ audio_media_id, name: "Christian", description: "Voz de Christian para vídeos" })`.
+   Necesita acceso a `pypi.org` y a `huggingface.co`, porque la primera ejecución descarga los pesos del modelo (unos 3 GB). En Claude Code en la nube, si `huggingface.co` está bloqueado, pedir que se permita con `update_environment` (`add_allowed_hosts: ["huggingface.co"]` y, si la descarga lo pide, los hosts del CDN que salgan en el error del proxy).
 
-### Después de crearlo
+2. **Muestra de voz** en `multimedia/voz/muestra-voz.wav` (fuera de git). Si no está, pedírsela a Christian:
+   - 20 s a 1 min hablando seguido; la calidad importa más que la duración.
+   - En un sitio silencioso, sin música, eco ni otras voces.
+   - Con su tono de los vídeos, porque el clon copia el tono de la muestra.
 
-El clonado es asíncrono: suele devolver `status: "processing"`. Esperar y volver a mirar con `list_voices` hasta que salga `completed` e `is_audio_eligible: true`. Si sale `voice_clone_failed`/`failed`, la muestra seguramente tenía ruido o era demasiado corta: pedir otra grabación.
-
-Si la respuesta trae `recovery_tool` (p. ej. falta de créditos), llamarlo directamente.
-
-## 2. Texto → voz (locución con su voz)
-
-1. Tener el guion final. Escribirlo **como se habla**: frases cortas, puntuación para las pausas, números escritos con letra si importan cómo se dicen ("2026" → "dos mil veintiséis").
-2. Estimar el coste con `estimate_audio_cost` y enseñar a Christian: modelo, coste en créditos y saldo (`balance`). Esperar su "adelante".
-3. Generar:
-   ```json
-   generate_audio({
-     "params": {
-       "model": "seed_audio",
-       "prompt": "<guion>",
-       "voice_type": "element",
-       "voice_id": "<voice_id del clon>"
-     },
-     "context": "Locución con la voz clonada para un vídeo"
-   })
+   Prepararla así:
+   ```bash
+   ffmpeg -y -i ENTRADA -vn -ac 1 -ar 24000 -t 60 \
+     -af "highpass=f=70,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5" multimedia/voz/muestra-voz.wav
    ```
-   - Ajustes opcionales de `seed_audio`: `speech_rate` (velocidad), `pitch_rate`, `loudness_rate`, `format`, `sample_rate`. Consultar `models_explore({ action: "get", model: "seed_audio" })` antes de usarlos.
-   - Si suena poco natural, probar `model: "text2speech_v2"` con `variant: "elevenlabs"` (o `minimax`), mismo `voice_type` + `voice_id`.
-   - Varios bloques de guion independientes (p. ej. una locución por Short): `generate_audio_batch` y luego `jobs_wait`.
-4. Esperar con `jobs_wait` (timeout ≤ 15 s, repetir), descargar el resultado (`rawUrl`) a `multimedia/` y entregarlo con SendUserFile.
+   Si la muestra viene de un vídeo, sirve el mismo comando con el `.mp4`.
 
-Guiones largos (> ~1 min): partirlos por párrafos, generar por trozos y unirlos con FFmpeg:
+## 2. Generar una locución con su voz
+
+Escribir el guion **como se habla**: frases cortas, con puntuación para marcar las pausas y los números escritos con letra cuando importe cómo se dicen ("2026" → "dos mil veintiséis"). Una línea en blanco hace una pausa más larga.
+
 ```bash
-printf "file '%s'\n" parte-*.mp3 > lista.txt
-ffmpeg -f concat -safe 0 -i lista.txt -c copy locucion.mp3
+PY=~/voz-local/.venv/bin/python
+S=.claude/skills/clonar-voz/clonar_voz.py
+
+# Frase suelta
+$PY $S --muestra multimedia/voz/muestra-voz.wav --texto "Hola, soy Christian." --salida multimedia/voz/hola.mp3
+
+# Guion completo (lo trocea por frases y lo une)
+$PY $S --muestra multimedia/voz/muestra-voz.wav --guion guion.txt --salida multimedia/voz/locucion.mp3
 ```
 
-## 3. Poner su voz a un vídeo (voice change)
+Ajustes:
+| Opción | Efecto |
+|---|---|
+| `--expresividad 0.3` | más neutro y tranquilo (audiolibro) |
+| `--expresividad 0.7` | más energía y emoción (Shorts y Reels) |
+| `--ritmo 0.3` | más pausado; ayuda si habla demasiado rápido o si la muestra es muy expresiva |
+| `--semilla 42` | resultado repetible |
+| `--idioma en` | otro idioma con su misma voz |
 
-Para un vídeo donde ya habla alguien (él mismo con mal audio, un avatar de IA, una generación de Higgsfield…) y se quiere su voz con los mismos tiempos:
+Por defecto se usan expresividad 0.5 y ritmo 0.5. Si suena raro, probar primero `--ritmo 0.3`, luego otra semilla y, si sigue igual, una muestra más limpia.
 
-1. Subir el vídeo (`media_upload` → PUT → `media_confirm`) o usar el `job_id` de un vídeo generado.
-2. Estimar coste y pedir confirmación.
-3. ```json
-   voice_change({
-     "params": {
-       "video_id": "<media_id o job_id>",
-       "voice_id": "<voice_id del clon>",
-       "voice_type": "element"
-     }
-   })
-   ```
-4. `jobs_wait`, descargar a `multimedia/videos/` y entregar.
+Al terminar, escuchar el resultado y entregarlo con SendUserFile. Si no le gusta alguna frase, regenerar solo esa (`--texto`) y sustituirla.
 
-## 4. Montar la locución sobre un vídeo
+## 3. Montarla sobre un vídeo
 
-Si la locución (paso 2) va encima de un vídeo sin voz, usar la skill `ffmpeg`:
+Usar la skill `ffmpeg`:
 ```bash
 # Sustituir el audio del vídeo por la locución
 ffmpeg -i video.mp4 -i locucion.mp3 -map 0:v -map 1:a -c:v copy -shortest final.mp4
 
-# Mantener la música de fondo baja y poner la voz encima
+# Mantener la música baja de fondo y la voz encima
 ffmpeg -i video.mp4 -i locucion.mp3 -filter_complex \
   "[0:a]volume=0.15[bg];[bg][1:a]amix=inputs=2:duration=longest[a]" \
   -map 0:v -map "[a]" -c:v copy final.mp4
 ```
 Para vídeos completos con guion, escenas y subtítulos, combinar con las skills `openmontage`, `hyperframes` o `shorts`.
 
+**Cambiar la voz de un vídeo ya grabado** (manteniendo lo que dice): transcribir el audio, pasar el texto por el paso 2 y montarlo encima. La sincronía exacta con los labios no se conserva: para eso hace falta Higgsfield `voice_change` (de pago, ver abajo).
+
 ## Reglas
 
-- **Coste antes de generar, siempre.** Enseñar modelo, créditos estimados y saldo; esperar un "adelante" explícito.
-- No reenviar una generación si hay un timeout: reutilizar el `job_id` y mirar su estado.
-- Si un modelo falla con un "Something went wrong" genérico, sospechar del plan de Higgsfield antes que del texto.
-- Guardar los audios finales en `multimedia/audiolibro/` (si son del libro) o `multimedia/videos/` (si son para vídeos), con nombres descriptivos.
+- Gratis y local por defecto. Higgsfield solo si Christian lo pide expresamente.
+- Ningún audio con su voz en git (el repo es público).
 - Avisar de que, según la plataforma (YouTube, TikTok, Instagram), puede ser obligatorio marcar el contenido como generado o alterado con IA.
 
-## Voz clonada
+## Alternativa de pago: Higgsfield (solo si lo pide)
 
-- Nombre: _(pendiente)_
-- voice_id: _(pendiente: rellenar al crear el clon)_
-- Fecha de creación: _(pendiente)_
-- Muestra ya subida a Higgsfield (20-12-2026, 61 s, limpia): `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51`. Para crear el clon basta con `create_voice_from_confirmed_audio({ audio_media_id, name: "Christian" })`; no hace falta volver a subirla.
-- Primer intento (20-12-2026): rechazado por falta de créditos (plan gratuito, 5,5 créditos).
+Conector `mcp__Higgsfield__*`. Hay que llamar a `select_workspace` al empezar y enseñar el coste antes de generar.
+- `generate_audio` con `model: "seed_audio"` y `medias: [{ value: <media_id de la muestra>, role: "audio_references" }]`, poniendo en el prompt «Habla con la voz de @Audio 1…». Cuesta unos 1,1 créditos por frase corta y no requiere crear un clon.
+- Clon permanente: `create_voice_from_confirmed_audio`. Necesita créditos que el plan gratuito no tiene.
+- `voice_change`: cambia la voz de un vídeo manteniendo la sincronía con los labios.
+- Muestra ya subida (20-12-2026): `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51`.
