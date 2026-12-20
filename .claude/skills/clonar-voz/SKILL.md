@@ -106,7 +106,9 @@ Parecido con su voz real (modelo de voz de Chatterbox; 1 = idéntica, 0,97 = él
 - Chatterbox con muestra sin filtrar y expresividad 0.3: **0,93**.
 - Con Seed-VC v1 encima (conversión de voz, GPL-3, PyPI `seed-vc`): 0,931, sin mejora.
 - Higgsfield `seed_audio` (de pago): 0,954, y **Christian la prefiere de oído**.
-Pendiente de probar: Seed-VC v2 con `--convert-style true`, que copia también acento y forma de hablar.
+- Seed-VC v2 (timbre): 0,894. Con `convert_style` (acento y estilo): 0,905, y además estropea palabras. **Descartado.** (El paquete de PyPI 0.4.3 tiene rutas rotas para v2; hace falta un lanzador que registre `modules` como alias de `seed_vc.modules`.)
+
+Conclusión: en CPU, lo mejor gratis es Chatterbox con muestra sin filtrar (0,93). La palanca que queda es **una grabación mejor**: 1–3 min, micro cerca, habitación sin eco, tono de los vídeos.
 
 ## Reglas
 
