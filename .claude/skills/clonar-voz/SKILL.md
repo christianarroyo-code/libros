@@ -10,11 +10,11 @@ description: "Clonar la voz de Christian y usarla en sus vídeos. Por defecto co
 Tras comparar de oído, **la única que se parece a él y con acento de España es Higgsfield `seed_audio`**. Las gratuitas (Chatterbox, F5, Piper + Seed-VC) suenan a otra persona o con acento latino. Flujo por defecto:
 
 1. `select_workspace` y `balance`.
-2. Muestra ya subida: `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51` (61 s, su nota de voz). No volver a subirla.
+2. Muestra ya subida: `audio_media_id = 3f6f898c-2ae3-4e6b-baf9-b0fc6e98624e` (61 s, su nota de voz, cuenta Higgsfield replicanteia). No volver a subirla; si el conector está en otra cuenta, súbela de nuevo allí.
 3. Por cada guion, `estimate_audio_cost` con:
    ```json
    {"model": "seed_audio", "format": "wav", "sample_rate": 48000, "speech_rate": -12,
-    "medias": [{"value": "ff92325d-000f-4b59-b7e6-58e936e12c51", "role": "audio_references"}],
+    "medias": [{"value": "3f6f898c-2ae3-4e6b-baf9-b0fc6e98624e", "role": "audio_references"}],
     "prompt": "Habla con la voz de @Audio 1, en español de España, tono natural y cercano, ritmo tranquilo y claro, con una pausa natural entre frases: <GUION>"}
    ```
    **Ritmo (elegido por Christian de oído, 20-12-2026): un 12 % más lento que el de serie de Higgsfield** (equivale a `atempo=0.88`). Comprobar al descargar: caracteres del guion / segundos de voz ≈ 15,6. Si sale más rápido (más de 16,5), corregir con `atempo` hasta ese valor; si sale mucho más lento (menos de 14), avisar.
@@ -148,4 +148,4 @@ Conector `mcp__Higgsfield__*`. Hay que llamar a `select_workspace` al empezar y 
 - `generate_audio` con `model: "seed_audio"` y `medias: [{ value: <media_id de la muestra>, role: "audio_references" }]`, poniendo en el prompt «Habla con la voz de @Audio 1…». Cuesta unos 1,1 créditos por frase corta y no requiere crear un clon.
 - Clon permanente: `create_voice_from_confirmed_audio`. Necesita créditos que el plan gratuito no tiene.
 - `voice_change`: cambia la voz de un vídeo manteniendo la sincronía con los labios.
-- Muestra ya subida (20-12-2026): `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51`.
+- Muestra ya subida (20-12-2026): `audio_media_id = 3f6f898c-2ae3-4e6b-baf9-b0fc6e98624e`.
