@@ -29,11 +29,13 @@ La muestra de voz y los audios generados con ella **nunca se suben a git**: con 
    - En un sitio silencioso, sin música, eco ni otras voces.
    - Con su tono de los vídeos, porque el clon copia el tono de la muestra.
 
-   Prepararla así:
+   Prepararla **sin filtros de ruido** (`afftdn` y similares cambian el timbre: medido, el parecido baja de 0,93 a 0,86). Solo convertir a mono 24 kHz y quedarse con los ~12 s de habla más continua:
    ```bash
-   ffmpeg -y -i ENTRADA -vn -ac 1 -ar 24000 -t 60 \
-     -af "highpass=f=70,afftdn=nf=-25,loudnorm=I=-16:TP=-1.5" multimedia/voz/muestra-voz.wav
+   ffmpeg -y -i ENTRADA -vn -ac 1 -ar 24000 ~/voz/ref-cruda.wav
+   # elegir el tramo de 12 s con menos silencios (silencedetect) y recortarlo:
+   ffmpeg -y -ss INICIO -t 12 -i ~/voz/ref-cruda.wav ~/voz/muestra-voz.wav
    ```
+   Chatterbox solo usa los primeros 10 s para el timbre: dar más no mejora (medido: 20 s da 0,919 frente a 0,925).
    Si la muestra viene de un vídeo, sirve el mismo comando con el `.mp4`.
 
 ## 2. Generar una locución con su voz
@@ -61,7 +63,7 @@ Ajustes:
 | `--idioma en` | otro idioma con su misma voz |
 | `--verificar 4` | **recomendado.** Control de calidad: Whisper transcribe cada frase y, si falta o cambia alguna palabra, la repite (hasta 4 veces) y se queda con la mejor. Requiere `faster-whisper` (lo instala `instalar.sh`) |
 
-Por defecto se usan expresividad 0.5 y ritmo 0.5. Si suena raro, probar primero `--ritmo 0.3`, luego otra semilla y, si sigue igual, una muestra más limpia.
+Para clonar su voz, usar `--expresividad 0.3` (medido: se parece más). Ritmo 0.5. Si suena raro, probar primero `--ritmo 0.3`, luego otra semilla y, si sigue igual, una muestra más limpia.
 
 ### Pronunciación: escribir como se dice
 
@@ -97,6 +99,14 @@ ffmpeg -i video.mp4 -i locucion.mp3 -filter_complex \
 Para vídeos completos con guion, escenas y subtítulos, combinar con las skills `openmontage`, `hyperframes` o `shorts`.
 
 **Cambiar la voz de un vídeo ya grabado** (manteniendo lo que dice): transcribir el audio, pasar el texto por el paso 2 y montarlo encima. La sincronía exacta con los labios no se conserva: para eso hace falta Higgsfield `voice_change` (de pago, ver abajo).
+
+## Calidad medida (diciembre de 2026)
+
+Parecido con su voz real (modelo de voz de Chatterbox; 1 = idéntica, 0,97 = él mismo en otro tramo, 0,74 = otra persona):
+- Chatterbox con muestra sin filtrar y expresividad 0.3: **0,93**.
+- Con Seed-VC v1 encima (conversión de voz, GPL-3, PyPI `seed-vc`): 0,931, sin mejora.
+- Higgsfield `seed_audio` (de pago): 0,954, y **Christian la prefiere de oído**.
+Pendiente de probar: Seed-VC v2 con `--convert-style true`, que copia también acento y forma de hablar.
 
 ## Reglas
 
