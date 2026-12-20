@@ -41,7 +41,7 @@ export const Documento: React.FC<{ n: number; d: EscenaDocumento }> = ({ n, d })
           </div>
         ) : null}
       </div>
-      {d.sello ? <Sello texto={d.sello.texto} color={color(d.sello.color)} p={m(sello, 12)} opacidad={m(sello, 30)} style={{ left: 0, right: 0, top: d.tabla ? 615 : 330, display: "flex", justifyContent: "center" }} /> : null}
+      {d.sello ? <Sello texto={d.sello.texto} color={color(d.sello.color)} p={m(sello, 12)} opacidad={m(sello, 30)} style={{ left: 0, right: 0, top: d.tabla ? 615 : 395, display: "flex", justifyContent: "center" }} /> : null}
       {d.nota ? (
         <div style={{ position: "absolute", left: 70, right: 70, bottom: 64, display: "flex", justifyContent: "center", ...entra(m(w(d.nota.palabra), 14), 40) }}>
           <div style={{ background: K.azul, color: "white", fontFamily: SANS, fontWeight: 700, fontSize: 36, lineHeight: 1.3, padding: "22px 32px", borderRadius: "28px 28px 8px 28px", boxShadow: `0 20px 50px rgba(0,0,0,0.45), 0 0 40px ${K.azulLuz}66`, textAlign: "center" }}>

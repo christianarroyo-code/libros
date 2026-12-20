@@ -63,7 +63,7 @@ export const Cierre: React.FC<{ n: number; d: EscenaCierre }> = ({ n, d }) => {
             ))}
             <Icono tipo={d.accion.tipo} lleno={relleno > 0.5} size={100} />
           </div>
-          <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: 92, color: K.tinta, whiteSpace: "nowrap" }}>{d.accion.texto}</span>
+          <span style={{ fontFamily: SANS, fontWeight: 800, fontSize: Math.min(92, Math.round(1150 / Math.max(1, d.accion.texto.length))), color: K.tinta, whiteSpace: "nowrap" }}>{d.accion.texto}</span>
           {/* dedo (marca de toque) */}
           <div style={{ position: "absolute", left: 86, top: 52, width: 104, height: 104, borderRadius: 999, background: "rgba(255,255,255,0.55)", border: "6px solid white",
             boxShadow: `0 0 0 4px ${K.azulLuz}, 0 14px 40px rgba(0,0,0,0.45)`, opacity: dedoLlega * (1 - dedoSale),

@@ -46,7 +46,7 @@
       },
       "despues": {
         "titulo": "Con la frase",
-        "palabra": "observa",
+        "palabra": "respondes",
         "lineas": [
           {
             "texto": "Hola, Marta:"
@@ -74,7 +74,7 @@
       "tipo": "cierre",
       "accion": {
         "tipo": "comentar",
-        "texto": "Pega su pregunta",
+        "texto": "Tu pregunta",
         "palabra": "pruébala"
       }
     }
