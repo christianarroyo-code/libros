@@ -13,16 +13,17 @@ Tras comparar de oído, **la única que se parece a él y con acento de España 
 2. Muestra ya subida: `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51` (61 s, su nota de voz). No volver a subirla.
 3. Por cada guion, `estimate_audio_cost` con:
    ```json
-   {"model": "seed_audio", "format": "wav", "sample_rate": 48000,
+   {"model": "seed_audio", "format": "wav", "sample_rate": 48000, "speech_rate": -12,
     "medias": [{"value": "ff92325d-000f-4b59-b7e6-58e936e12c51", "role": "audio_references"}],
-    "prompt": "Habla con la voz de @Audio 1, en español de España, tono natural y cercano, ritmo ágil de vídeo corto, con una pausa breve entre frases: <GUION>"}
+    "prompt": "Habla con la voz de @Audio 1, en español de España, tono natural y cercano, ritmo tranquilo y claro, con una pausa natural entre frases: <GUION>"}
    ```
+   **Ritmo (elegido por Christian de oído, 20-12-2026): un 12 % más lento que el de serie de Higgsfield** (equivale a `atempo=0.88`). Comprobar al descargar: caracteres del guion / segundos de voz ≈ 15,6. Si sale más rápido (más de 16,5), corregir con `atempo` hasta ese valor; si sale mucho más lento (menos de 14), avisar.
    Coste medido: ~0,9 créditos por cada 100 caracteres de guion (un Short de 30 s ≈ 3–4,5 créditos).
 4. Enseñar coste y saldo, esperar el «adelante», y generar con `generate_audio({"params": {"ref": "<quote_ref>"}})`.
 5. `jobs_wait`, descargar `result_url`, revisar con Whisper (`~/voz/transcribir.py`) que dice todas las palabras, recortar silencios largos y alinear subtítulos (`canal-youtube/motor/alinear.py` en el repo de Replicante).
 6. **Higgsfield entrega estéreo: pasar a mono lo primero.** Con estéreo, `adelay=200` solo retrasa el canal izquierdo y en el vídeo se oyen dos voces con eco (pasó en el Short 001). Cadena que funciona:
    ```bash
-   ffmpeg -i voz-hf.wav -af "pan=mono|c0=0.5*c0+0.5*c1,silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.35:stop_threshold=-45dB:stop_silence=0.35,adelay=200:all=1,apad=pad_dur=0.6,loudnorm=I=-16:TP=-1.5" -ar 48000 voz.wav
+   ffmpeg -i voz-hf.wav -af "pan=mono|c0=0.5*c0+0.5*c1,silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.5:stop_threshold=-45dB:stop_silence=0.5,adelay=200:all=1,apad=pad_dur=0.6,loudnorm=I=-16:TP=-1.5" -ar 48000 voz.wav
    ```
    Si el cierre llega antes de que se vea el resultado, meter 0,5–0,7 s de silencio en el hueco real tras la frase anterior (buscarlo midiendo la energía, nunca a ojo).
 
