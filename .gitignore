@@ -5,3 +5,8 @@ canal-youtube/**/*.mp4
 canal-youtube/**/*.wav
 canal-youtube/**/*.mp3
 canal-youtube/**/captura-*.png
+
+# Audios con la voz de Christian: nunca al repo (es público)
+canal-tiktok/**/*.wav
+canal-tiktok/**/*.mp3
+canal-tiktok/**/*.m4a
