@@ -8,7 +8,7 @@ description: "Clonar la voz de Christian GRATIS en local (Chatterbox Multilingua
 Clona la voz de Christian **en esta máquina**, con un modelo abierto: no hace falta Higgsfield, ElevenLabs ni ningún servicio de pago. Basta una muestra de voz suya de 10 s a 1 min, sin entrenar nada: el modelo copia la voz de la muestra cada vez que genera.
 
 - Modelo: **Chatterbox Multilingual** (Resemble AI), licencia **MIT**: se puede usar en vídeos comerciales. Habla español y otros 22 idiomas.
-- Coste: 0 €. Solo tarda más sin GPU: en CPU, unos 1–3 s de cálculo por cada segundo de audio.
+- Coste: 0 €. Sin GPU tarda más: medido en CPU (4 núcleos), unos 75 s para 10 s de audio contando la carga del modelo. Un guion de 1 min tarda unos 5–6 min.
 
 Solo se clona **la voz de Christian**, o la de alguien que haya dado permiso de forma explícita. Nada de voces de famosos ni de terceros sin consentimiento.
 
@@ -22,7 +22,7 @@ La muestra de voz y los audios generados con ella **nunca se suben a git**: con 
    ```bash
    bash .claude/skills/clonar-voz/instalar.sh            # crea ~/voz-local/.venv
    ```
-   Necesita acceso a `pypi.org` y a `huggingface.co`, porque la primera ejecución descarga los pesos del modelo (unos 3 GB). En Claude Code en la nube, si `huggingface.co` está bloqueado, pedir que se permita con `update_environment` (`add_allowed_hosts: ["huggingface.co"]` y, si la descarga lo pide, los hosts del CDN que salgan en el error del proxy).
+   Necesita acceso a `pypi.org` y a Hugging Face, porque la primera ejecución descarga los pesos del modelo (unos 3 GB). En Claude Code en la nube, el entorno **`libros`** ya tiene permitidos `huggingface.co`, `us.aws.cdn.hf.co`, `cas-server.xethub.hf.co`, `cas-bridge.xethub.hf.co` y `cdn-lfs.hf.co`. Si sale `429 Too Many Requests` (límite de Hugging Face por IP compartida), esperar un minuto y repetir: lo ya descargado se conserva.
 
 2. **Muestra de voz** en `multimedia/voz/muestra-voz.wav` (fuera de git). Si no está, pedírsela a Christian:
    - 20 s a 1 min hablando seguido; la calidad importa más que la duración.
