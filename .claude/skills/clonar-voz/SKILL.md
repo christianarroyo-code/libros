@@ -132,3 +132,5 @@ Para vídeos completos con guion, escenas y subtítulos, combinar con las skills
 - Nombre: _(pendiente)_
 - voice_id: _(pendiente: rellenar al crear el clon)_
 - Fecha de creación: _(pendiente)_
+- Muestra ya subida a Higgsfield (20-12-2026, 61 s, limpia): `audio_media_id = ff92325d-000f-4b59-b7e6-58e936e12c51`. Para crear el clon basta con `create_voice_from_confirmed_audio({ audio_media_id, name: "Christian" })`; no hace falta volver a subirla.
+- Primer intento (20-12-2026): rechazado por falta de créditos (plan gratuito, 5,5 créditos).
