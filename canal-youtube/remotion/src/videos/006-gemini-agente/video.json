@@ -1,0 +1,64 @@
+{
+  "titulo": [
+    "El nuevo Gemini",
+    "todavía no está en España"
+  ],
+  "claves": [
+    "gemini",
+    "problema",
+    "compras",
+    "llamar",
+    "pendiente",
+    "estados",
+    "españa",
+    "europa",
+    "fecha",
+    "comentarios"
+  ],
+  "listas": {},
+  "escenas": {
+    "1": {
+      "tipo": "novedad",
+      "ia": "Gemini",
+      "fecha": "14 dic 2026",
+      "titular": "Gemini hace gestiones por ti",
+      "puntos": [
+        {
+          "texto": "Hace compras por ti",
+          "palabra": "compras"
+        },
+        {
+          "texto": "Llama a negocios",
+          "palabra": "llamar"
+        },
+        {
+          "texto": "Te recuerda lo pendiente",
+          "palabra": "recordarte"
+        }
+      ],
+      "paises": {
+        "lista": [
+          "EE. UU.",
+          "Canadá",
+          "Australia",
+          "Corea del Sur"
+        ],
+        "palabra": "estados"
+      },
+      "espana": {
+        "estado": "no",
+        "texto": "En España: todavía no",
+        "palabra": "españa"
+      }
+    },
+    "2": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "¿Se lo darías?",
+        "palabra": "darías"
+      }
+    }
+  },
+  "_pendiente": "Volver a comprobar el viernes 22 de enero en el blog oficial de Google si ya ha llegado a España."
+}

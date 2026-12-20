@@ -97,7 +97,7 @@ En el título, la barra separa la primera línea de la segunda, que va resaltada
 
 ### 1. Tu IA escribe correos / como un robot
 
-- **Fecha:** lunes 18 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Short 001 montado; faltan voz y cierre
+- **Fecha:** lunes 18 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz (46,9 s)
 - **Gancho:** ¿Tu IA te escribe correos que podría haber escrito cualquiera?
 - **En la tarjeta:** Short 001: método CLARO y antes/después del correo.
 - **Cierre:** Guárdalo para tu próximo correo. Y sígueme: aquí te cuento qué IA usar y para qué.
@@ -115,7 +115,7 @@ El problema no es la IA, es el encargo. Cinco letras para pedir bien: contexto, 
 
 ### 2. Añade esta frase / a tus prompts
 
-- **Fecha:** martes 19 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Guion base
+- **Fecha:** martes 19 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz (31,9 s); falta probar la frase en ChatGPT, Claude y Gemini
 - **Gancho:** Añade esta frase al final de cualquier petición importante.
 - **En la tarjeta:** Chat: la frase «Antes de empezar, hazme las preguntas que necesites», las preguntas que devuelve y el antes/después.
 - **Cierre:** Guárdala, que la vas a usar mañana.
@@ -133,7 +133,7 @@ Pruébala y cuéntame qué te ha preguntado.
 
 ### 3. Enseña a la IA / a trabajar como tú
 
-- **Fecha:** miércoles 20 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Guion base
+- **Fecha:** miércoles 20 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Montado con voz (37,5 s); planes comprobados: las Skills están en Free, Pro, Max, Team y Enterprise (support.claude.com, artículo 12512180)
 - **Gancho:** Puedes enseñarle a Claude a hacer tu trabajo como lo haces tú.
 - **En la tarjeta:** Carpeta con un archivo SKILL.md, sus tres partes y el resultado con y sin Skill.
 - **Cierre:** El miércoles que viene te enseño a crear la tuya. Sígueme.
@@ -151,7 +151,7 @@ Una Skill es una carpeta con tus instrucciones. Claude la carga cuando la necesi
 
 ### 4. Un mismo encargo / tres IA
 
-- **Fecha:** jueves 21 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Idea
+- **Fecha:** jueves 21 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Estructura montada; falta la prueba real y la voz
 - **Gancho:** Le he pedido el mismo correo a ChatGPT, a Claude y a Gemini.
 - **En la tarjeta:** Tres columnas con la respuesta real de cada una y puntos en tono, datos y longitud.
 - **Cierre:** ¿Con cuál te quedas? Te leo.
@@ -169,7 +169,7 @@ Mismo encargo, mismos datos, una sola oportunidad.
 
 ### 5. La IA se lo inventa / y parece verdad
 
-- **Fecha:** viernes 22 de enero, 18:00 · **Serie:** Error · **IA:** Todas · **Estado:** Guion base
+- **Fecha:** viernes 22 de enero, 18:00 · **Serie:** Error · **IA:** Todas · **Estado:** Montado con voz (23,9 s); el «Estudio Nacional de Digitalización 2026» no aparece en ninguna búsqueda: se trata como inventado, que es lo que cuenta el vídeo
 - **Gancho:** Esta cita parece real. No existe.
 - **En la tarjeta:** Una cita inventada con sello «NO EXISTE» y la pregunta de control: «¿Qué partes de tu respuesta son más inciertas?».
 - **Cierre:** Envíaselo a quien copia y pega sin mirar.
@@ -187,7 +187,7 @@ Una referencia muy concreta puede ser falsa y sonar perfecta. Antes de publicar,
 
 ### 6. El nuevo Gemini / no está en España
 
-- **Fecha:** lunes 25 de enero, 18:00 · **Serie:** Novedad · **IA:** Gemini · **Estado:** Idea, en reserva
+- **Fecha:** lunes 25 de enero, 18:00 · **Serie:** Novedad · **IA:** Gemini · **Estado:** Montado con voz; volver a comprobar el 22 de enero si ya llega a España
 - **Gancho:** Google ha presentado un Gemini que hace tareas por ti. Y en España todavía no lo puedes usar.
 - **En la tarjeta:** Titular con fecha (14 de diciembre), tres cosas que hace y lista de países: EE. UU., Canadá, Australia y Corea del Sur.
 - **Cierre:** Sígueme y te aviso cuando llegue aquí.
@@ -205,7 +205,7 @@ Gestiona varias tareas a la vez, te prepara un resumen cada mañana y pide permi
 
 ### 7. Una configuración / que mejora todo
 
-- **Fecha:** martes 26 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Guion base
+- **Fecha:** martes 26 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz; comprobar los nombres del menú en cada app
 - **Gancho:** Hay una pantalla en ChatGPT, Claude y Gemini que casi nadie rellena.
 - **En la tarjeta:** Las tres pantallas de preferencias y una plantilla de tres líneas: quién soy, a qué me dedico y cómo quiero las respuestas.
 - **Cierre:** Comenta PERFIL y te paso la plantilla.
@@ -223,7 +223,7 @@ Comenta PERFIL y te la paso.
 
 ### 8. Tu primera Skill / sin programar
 
-- **Fecha:** miércoles 27 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Guion base
+- **Fecha:** miércoles 27 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Montado con voz; repetir los pasos en una cuenta real
 - **Gancho:** No necesitas programar para crear una Skill.
 - **En la tarjeta:** Tres pasos: haz la tarea una vez, pide «conviértelo en una Skill» y pruébala en un chat nuevo.
 - **Cierre:** Guárdalo y hazlo esta tarde.
@@ -241,7 +241,7 @@ Primero haces la tarea con Claude hasta que quede bien. Después le pides que la
 
 ### 9. Un PDF largo / ¿quién se inventa menos?
 
-- **Fecha:** jueves 28 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Idea
+- **Fecha:** jueves 28 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Estructura montada; falta la prueba real con un PDF público y la voz
 - **Gancho:** Les he dado el mismo PDF y cinco preguntas. Una de ellas tiene trampa.
 - **En la tarjeta:** Marcador de aciertos por IA. La quinta pregunta no tiene respuesta en el documento.
 - **Cierre:** ¿Qué documento pruebo en el próximo?
@@ -257,7 +257,7 @@ La trampa: preguntar algo que el PDF no dice. La buena respuesta es «no aparece
 
 ### 10. De facturas en PDF / a una hoja de cálculo
 
-- **Fecha:** viernes 29 de enero, 18:00 · **Serie:** Caso real · **IA:** Claude · **Estado:** Guion base
+- **Fecha:** viernes 29 de enero, 18:00 · **Serie:** Caso real · **IA:** Claude · **Estado:** Montado con voz
 - **Gancho:** Una carpeta llena de facturas y la gestoría las quiere en una tabla.
 - **En la tarjeta:** Carpeta de PDF, tabla con fecha, proveedor, base, IVA y total, y aviso de las que no cuadran.
 - **Cierre:** Guárdalo para el próximo trimestre.

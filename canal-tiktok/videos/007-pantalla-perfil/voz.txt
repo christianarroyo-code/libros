@@ -1,0 +1,7 @@
+Hay una pantalla en tu IA que casi nadie rellena.
+Está en los ajustes de ChatGPT, de Claude y de Gemini, y cambia todas tus respuestas. Solo necesita tres datos, y el tercero es el que más se nota.
+Primero: quién eres, en una sola frase.
+Segundo: a qué te dedicas y para quién trabajas.
+Tercero: cómo quieres que te responda. Por ejemplo, en español de España, de forma directa y sin rodeos.
+Lo rellenas una vez y no tienes que repetirlo en cada conversación.
+Comenta «perfil» y te paso mi plantilla.

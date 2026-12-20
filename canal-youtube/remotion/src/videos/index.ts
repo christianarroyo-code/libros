@@ -15,6 +15,16 @@ import datos004 from "./004-duelo-correo/video.json";
 import linea004 from "./004-duelo-correo/linea-de-tiempo.json";
 import datos005 from "./005-cita-inventada/video.json";
 import linea005 from "./005-cita-inventada/linea-de-tiempo.json";
+import datos006 from "./006-gemini-agente/video.json";
+import linea006 from "./006-gemini-agente/linea-de-tiempo.json";
+import datos007 from "./007-pantalla-perfil/video.json";
+import linea007 from "./007-pantalla-perfil/linea-de-tiempo.json";
+import datos008 from "./008-primera-skill/video.json";
+import linea008 from "./008-primera-skill/linea-de-tiempo.json";
+import datos009 from "./009-duelo-pdf/video.json";
+import linea009 from "./009-duelo-pdf/linea-de-tiempo.json";
+import datos010 from "./010-facturas-tabla/video.json";
+import linea010 from "./010-facturas-tabla/linea-de-tiempo.json";
 import datosNov from "./pruebas/novedad/video.json";
 import lineaNov from "./pruebas/novedad/linea-de-tiempo.json";
 import datosDue from "./pruebas/duelo/video.json";
@@ -30,6 +40,11 @@ export const VIDEOS: Video[] = [
   { id: "Short003", datos: datos003 as unknown as DatosVideo, linea: linea003 as Linea },
   { id: "Short004", datos: datos004 as unknown as DatosVideo, linea: linea004 as Linea },
   { id: "Short005", datos: datos005 as unknown as DatosVideo, linea: linea005 as Linea },
+  { id: "Short006", datos: datos006 as unknown as DatosVideo, linea: linea006 as Linea },
+  { id: "Short007", datos: datos007 as unknown as DatosVideo, linea: linea007 as Linea },
+  { id: "Short008", datos: datos008 as unknown as DatosVideo, linea: linea008 as Linea },
+  { id: "Short009", datos: datos009 as unknown as DatosVideo, linea: linea009 as Linea },
+  { id: "Short010", datos: datos010 as unknown as DatosVideo, linea: linea010 as Linea },
 ];
 
 // Muestras para revisar el diseño de las tarjetas (datos de ejemplo; no se publican)

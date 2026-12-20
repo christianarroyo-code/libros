@@ -1,0 +1,108 @@
+{
+  "titulo": [
+    "Una pantalla de tu IA",
+    "que casi nadie rellena"
+  ],
+  "claves": [
+    "pantalla",
+    "rellena",
+    "ajustes",
+    "tercero",
+    "quién",
+    "dedicas",
+    "responda",
+    "directa",
+    "repetirlo",
+    "perfil"
+  ],
+  "listas": {
+    "perfil": [
+      {
+        "l": "1",
+        "nombre": "Quién eres",
+        "color": "azulLuz",
+        "ej": "Soy fisioterapeuta y tengo una consulta en Castellón."
+      },
+      {
+        "l": "2",
+        "nombre": "A qué te dedicas",
+        "color": "#A77BFF",
+        "ej": "Atiendo a pacientes y escribo correos y avisos a mis clientes."
+      },
+      {
+        "l": "3",
+        "nombre": "Cómo responder",
+        "color": "amarillo",
+        "ej": "Español de España, directo, sin rodeos y con ejemplos de mi sector."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "Ajustes · Personalización",
+      "texto": "¿Qué te gustaría que la IA supiera de ti para darte mejores respuestas?",
+      "nota": {
+        "texto": "Casi nadie la rellena",
+        "palabra": "ajustes"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "antes-despues",
+      "antes": {
+        "titulo": "Sin perfil",
+        "texto": "«Soy fisio, escribo a pacientes, hazlo en español de España y directo…» (en cada chat)",
+        "chip": "✗ Cada vez"
+      },
+      "despues": {
+        "titulo": "Con perfil",
+        "palabra": "rellenas",
+        "lineas": [
+          {
+            "texto": "«Escríbeme el aviso de vacaciones.»"
+          },
+          {
+            "texto": "Hola, Marta: la consulta cierra del 1 al 15 de agosto.",
+            "marca": true
+          },
+          {
+            "texto": "Tu cita del día 20 se mantiene.",
+            "marca": true
+          }
+        ],
+        "chip": "Una vez"
+      },
+      "final": {
+        "texto": "✓ En todas tus conversaciones",
+        "palabra": "conversación"
+      }
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta PERFIL",
+        "palabra": "comenta"
+      }
+    }
+  },
+  "_pendiente": "Comprobar el nombre actual del menú en ChatGPT, Claude y Gemini y tener lista la plantilla para enviarla por mensaje privado."
+}

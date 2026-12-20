@@ -11,3 +11,4 @@ canal-tiktok/**/*.wav
 canal-tiktok/**/*.mp3
 canal-tiktok/**/*.m4a
 canal-youtube/remotion/public/voz/
+__pycache__/

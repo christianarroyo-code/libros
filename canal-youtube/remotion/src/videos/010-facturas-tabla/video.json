@@ -1,0 +1,97 @@
+{
+  "titulo": [
+    "De facturas en PDF",
+    "a una hoja de cálculo"
+  ],
+  "claves": [
+    "facturas",
+    "tabla",
+    "iva",
+    "claude",
+    "pdf",
+    "avisa",
+    "cuadran",
+    "revisar",
+    "comentarios"
+  ],
+  "listas": {},
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "facturas-4T.xlsx · datos de ejemplo",
+      "tabla": {
+        "columnas": [
+          "Fecha",
+          "Proveedor",
+          "Base",
+          "IVA",
+          "Total"
+        ],
+        "filas": [
+          [
+            "03/10",
+            "Papelería Sol",
+            "120,00 €",
+            "25,20 €",
+            "145,20 €"
+          ],
+          [
+            "11/10",
+            "Hosting Uno",
+            "49,00 €",
+            "10,29 €",
+            "59,29 €"
+          ],
+          [
+            "24/10",
+            "Imprenta Mar",
+            "300,00 €",
+            "63,00 €",
+            "353,00 €"
+          ],
+          [
+            "07/11",
+            "Taller Ruiz",
+            "85,00 €",
+            "17,85 €",
+            "102,85 €"
+          ],
+          [
+            "19/11",
+            "Gestoría Luz",
+            "150,00 €",
+            "31,50 €",
+            "181,50 €"
+          ],
+          [
+            "02/12",
+            "Café Norte",
+            "40,00 €",
+            "4,00 €",
+            "46,00 €"
+          ]
+        ],
+        "marcar": [
+          2,
+          5
+        ],
+        "palabra": "una",
+        "palabraMarcar": "avisa"
+      },
+      "sello": {
+        "texto": "2 NO CUADRAN",
+        "color": "rojo",
+        "palabra": "cuadran"
+      }
+    },
+    "2": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Cuéntamelo",
+        "palabra": "cómo"
+      }
+    }
+  },
+  "_pendiente": "Probar el encargo en Claude con facturas de ejemplo y comprobar la fecha límite del 303 en el calendario del contribuyente 2027."
+}

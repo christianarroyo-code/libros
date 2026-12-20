@@ -1,0 +1,85 @@
+{
+  "titulo": [
+    "Tu primera Skill",
+    "sin programar"
+  ],
+  "claves": [
+    "programar",
+    "skill",
+    "pasos",
+    "saltan",
+    "tarea",
+    "reutilizable",
+    "nuevo",
+    "descripción",
+    "comentarios"
+  ],
+  "listas": {
+    "crear": [
+      {
+        "l": "1",
+        "nombre": "Haz la tarea",
+        "color": "azulLuz",
+        "ej": "Pide el acta de una reunión y corrígela hasta que quede perfecta."
+      },
+      {
+        "l": "2",
+        "nombre": "Conviértela",
+        "color": "#A77BFF",
+        "ej": "«Convierte lo que hemos hecho en una Skill reutilizable.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Pruébala",
+        "color": "amarillo",
+        "ej": "Chat nuevo: «Hazme el acta de esta reunión». Si no la usa, mejora la descripción."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "chat",
+      "titulo": "Chat con Claude",
+      "mensajes": [
+        {
+          "de": "tu",
+          "texto": "Convierte lo que hemos hecho en una Skill reutilizable.",
+          "resaltar": "Skill reutilizable",
+          "palabra": "no"
+        },
+        {
+          "de": "ia",
+          "texto": "Hecho. He creado la carpeta acta-reunion con su archivo SKILL.md.",
+          "palabra": "pasos"
+        }
+      ]
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "¿Cuál crearás?",
+        "palabra": "qué"
+      }
+    }
+  },
+  "_pendiente": "Repetir los tres pasos en una cuenta real de Claude y, si gana una tarea en los comentarios del 003, usarla de ejemplo."
+}

@@ -1,0 +1,6 @@
+Una carpeta llena de facturas en PDF, y la gestoría las quiere en una tabla.
+Este mes se presenta el IVA del último trimestre, así que te enseño cómo hacerlo con Claude.
+Le subes los PDF y le pides una tabla con la fecha, el proveedor, la base, el IVA y el total.
+Y lo más útil viene al final: te avisa de las facturas que no cuadran.
+Solo tienes que revisar esas a mano antes de enviarlas.
+¿Cómo lo haces tú ahora? Cuéntamelo en comentarios.
