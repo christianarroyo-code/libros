@@ -4,16 +4,16 @@
 
 | N.º | Día | Gancho (voz = título = primer fotograma) | Bucle abierto | Comentario | Estado |
 |---|---|---|---|---|---|
-| 006 | Lunes 25 | El nuevo Gemini / todavía no está en España | «Pero hay un problema» | ¿Le darías acceso a tu correo y a tu tarjeta? | Montado con voz (31,8 s) |
+| 006 | Lunes 25 | El nuevo Gemini / España se quedó fuera | «Pero hay un problema» | ¿Le darías acceso a tu correo y a tu tarjeta? | Montado con voz (32,4 s) |
 | 007 | Martes 26 | Una pantalla de tu IA / que casi nadie rellena | «El tercero es el que más se nota» | Comenta PERFIL | Montado con voz (35,9 s) |
-| 008 | Miércoles 27 | Tu primera Skill / sin programar | «El último es el que casi todos se saltan» | ¿Qué Skill vas a crear primero? | Montado con voz (29,2 s) |
-| 009 | Jueves 28 | El mismo PDF, tres IA / una pregunta con trampa | La quinta pregunta no tiene respuesta | Apuesta y propón documento | Estructura; falta la prueba real |
+| 008 | Miércoles 27 | Tu primera Skill / sin programar | «El último es el que casi todos se saltan» | ¿Qué Skill vas a crear primero? | Montado con voz (31,4 s) |
+| 009 | Jueves 28 | Que la IA no se invente / nada de tu PDF | «Añade esta frase» | ¿Con qué documentos la usarías? | Montado con voz (34,4 s) |
 | 010 | Viernes 29 | De facturas en PDF / a una hoja de cálculo | «Lo más útil viene al final» | ¿Cómo lo haces tú ahora? | Montado con voz (34,1 s) |
 
-## Antes de publicar
+## Comprobaciones (hechas el 20 de diciembre de 2026)
 
-- **006:** el 22 de enero, comprobar si el agente de Gemini ya está en España o en la UE. Si ha llegado, cambiar la etiqueta y la cuarta frase. Fuente: anuncio de Google del 14 de diciembre de 2026 (thenextweb.com, basic-tutorials.com).
-- **007:** abrir los ajustes de ChatGPT, Claude y Gemini y comprobar que el menú sigue llamándose «Personalización». Tener lista la plantilla PERFIL para mandarla por mensaje privado.
-- **008:** repetir los tres pasos en una cuenta real. Las Skills están en todos los planes, también el gratuito (support.claude.com, artículo 12512180). Si en los comentarios del 003 gana una tarea, usarla como ejemplo.
-- **009:** hacer la prueba con un PDF público, rellenar los corchetes del guion y generar la voz.
-- **010:** el modelo 303 del cuarto trimestre se presenta del 1 al 30 de enero (Agencia Tributaria). No se dice día exacto porque el 30 cae en sábado.
+- **006:** presentado el 14 de diciembre en EE. UU., Canadá, Australia y Corea del Sur; ni Reino Unido ni el EEE. Google solo dijo que llegaría a más países a principios de 2027 (TechRadar, The Next Web). El texto va en pasado para que siga siendo cierto el 25 de enero.
+- **007:** el campo existe en las tres IA (help.openai.com 8096356, support.claude.com 10185728, Instrucciones para Gemini). Plantilla para mandar: `canal-tiktok/plantillas/perfil.md`.
+- **008:** los pasos siguen la guía oficial de Claude (support.claude.com 12599426). El paso 2 dice ahora dónde se sube la Skill; el comentario fijado recuerda activar «skill-creator».
+- **009:** ya no es un duelo. Enseña una instrucción y la respuesta se marca como ejemplo.
+- **010:** el 303 del cuarto trimestre se presenta del 1 al 30 de enero (Agencia Tributaria). No se dice día exacto.

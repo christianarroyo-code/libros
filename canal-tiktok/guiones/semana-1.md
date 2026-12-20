@@ -137,35 +137,38 @@ VOZ: ¿Qué tarea le enseñarías tú? La más votada será la Skill del próxim
 
 ---
 
-## Short 004 · El mismo correo, tres IA / una se lo inventa (jueves 21 de enero, 18:00)
+## Short 004 · Antes de enviar un correo / de la IA, revisa esto (jueves 21 de enero, 18:00)
 
-PENDIENTE: lo que va entre corchetes sale de la prueba real en las tres IA. No se genera la voz hasta tenerla.
+Sustituye al duelo de correos (20-12-2026): un duelo exige una prueba real en las tres IA y no se publica nada que no haya pasado. Este vídeo no depende de ninguna prueba.
 
-- **Gancho (0–2 s):** las tres respuestas ya en pantalla, como «Respuesta 1, 2, 3» y sin nombres; voz: «El mismo correo, pedido a tres IA. Y una de ellas se ha inventado un dato.»
-- **Si en la prueba ninguna se inventa nada**, el gancho cambia por la diferencia real más llamativa (por ejemplo: «Y una se pasa del doble de largo»). Nunca afirmar algo que no haya pasado.
-- **Bucle abierto:** los nombres y el marcador solo se ven en los últimos 5 s (`ocultarNombres`).
-- **Comentario:** apostar un número (1, 2 o 3) antes del marcador. Comentario fijado de Chris: «Yo aposté por la 2 y fallé».
+- **Gancho (0–2 s):** un correo escrito por la IA ya en pantalla con el sello «SIN REVISAR»; voz: «Antes de enviar un correo que te ha escrito la IA, revisa estas tres cosas».
+- **Bucle abierto:** «la primera es la que casi nadie mira» se paga en el paso 1 y se refuerza con el ejemplo del bono, un dato que nadie había dado.
+- **Comentario:** decir cuál de las tres se salta. Comentario fijado de Chris: «Yo, la longitud. Siempre me quedan larguísimos».
+- **El correo es un ejemplo:** no se presenta como respuesta real de ninguna IA.
 
-`[ESCENA 1] Tarjeta: duelo. El encargo arriba, las tres columnas sin nombre debajo.`
+`[ESCENA 1] Tarjeta: documento. Correo de ejemplo con el sello SIN REVISAR.`
 
-VOZ: El mismo correo, pedido a tres IA. Y una de ellas se ha inventado un dato.
+VOZ: Antes de enviar un correo que te ha escrito la IA, revisa estas tres cosas.
 
-VOZ: Antes de ver el marcador, apuesta: ¿uno, dos o tres?
+VOZ: Y la primera es la que casi nadie mira.
 
-VOZ: En tono, [cuál gana y por qué, en pocas palabras, sin decir el nombre: «la uno»].
+`[ESCENA 2] Lista de pasos (1/3).`
 
-VOZ: En datos, [cuál usa bien las cifras y cuál se inventa algo].
+VOZ: Primero: los datos. Comprueba cada cifra, cada fecha y cada nombre, porque la IA puede inventarse alguno.
 
-VOZ: Y en longitud, [cuál se excede].
+`[ESCENA 3] Lista de pasos (2/3).`
 
-VOZ: Este es el marcador final.
+VOZ: Segundo: el tono. Léelo como si fueras la persona que lo recibe.
 
+`[ESCENA 4] Lista de pasos (3/3).`
 
-`[ESCENA 2] Cierre: comentar.`
+VOZ: Tercero: la longitud. Si se puede decir en la mitad, pídele que lo acorte.
 
-VOZ: ¿Has acertado? Escribe tu número en comentarios.
+`[ESCENA 5] Cierre: comentar.`
 
-*Archivo: `canal-tiktok/videos/004-duelo-correo/guion.md`*
+VOZ: ¿Cuál de las tres sueles saltarte? Dímelo en comentarios.
+
+*Archivo: `canal-tiktok/videos/004-revisar-correo/guion.md`*
 
 ---
 
@@ -198,8 +201,7 @@ VOZ: ¿Alguna vez te ha colado un dato falso? Cuéntamelo en comentarios.
 
 ## Notas que siguen valiendo
 
-- 002: probar la frase en las tres IA con la misma petición. Las preguntas y el «después» salen de esa prueba. Si alguna no pregunta, se quita «Funciona en ChatGPT, en Claude y en Gemini».
-- 003: comprobar en la ayuda oficial en qué planes de Claude están las Skills (con fecha). El «con Skill» sale de una Skill real (`recursos/skills/acta-reunion`).
-- 004: **Encargo propuesto:** el mismo correo de la subida de precios del Short 001 (fisio, de 40 € a 45 € en marzo, los bonos mantienen el precio). Así el duelo enlaza con el vídeo del lunes.
-- 004: **Cómo hacer la prueba:** una sola vez en cada IA, chat nuevo, mismo texto. Anotar modelo, plan y fecha (van en la ficha de la tarjeta), guardar captura de cada respuesta y puntuar de 0 a 3 en tono, datos y longitud antes de escribir el guion final.
-- 005: la cita está inventada a propósito y sin nombre de persona real. Comprobar que no existe un «Estudio Nacional de Digitalización 2026».
+- 002: hecho. El chat va marcado como «ejemplo» y no se presenta como respuesta real de ninguna IA. Pedir preguntas antes de empezar es una instrucción que las tres siguen, así que la frase «Funciona en ChatGPT, en Claude y en Gemini» se mantiene.
+- 003: hecho. Las Skills están en Free, Pro, Max, Team y Enterprise (support.claude.com, artículo 12512180, consultado el 20-12-2026). El «con Skill» sale de una Skill real (`recursos/skills/acta-reunion`).
+- 004: el duelo de correos se ha cambiado por un vídeo de tres comprobaciones que no depende de ninguna prueba.
+- 005: hecho. La cita está inventada a propósito y sin nombre de persona real; ninguna búsqueda encuentra un «Estudio Nacional de Digitalización 2026».

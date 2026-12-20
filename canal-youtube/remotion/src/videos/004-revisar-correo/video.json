@@ -1,0 +1,23 @@
+{
+  "titulo": ["Antes de enviar un correo", "de la IA, revisa esto"],
+  "claves": ["revisa", "cosas", "nadie", "datos", "inventarse", "tono", "recibe", "longitud", "mitad", "comentarios"],
+  "listas": {
+    "revisar": [
+      { "l": "1", "nombre": "Los datos", "color": "azulLuz", "ej": "Cifras, fechas y nombres. ¿El bono a 380 €? Nadie lo había dicho." },
+      { "l": "2", "nombre": "El tono", "color": "#A77BFF", "ej": "Léelo como si lo recibieras tú." },
+      { "l": "3", "nombre": "La longitud", "color": "amarillo", "ej": "«Acórtalo a la mitad sin quitar ningún dato.»" }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "Correo escrito por la IA · ejemplo",
+      "texto": "Hola, Marta: desde el 1 de marzo la sesión pasa de 40 € a 45 €. Tu bono de diez sesiones baja a 380 €.",
+      "sello": { "texto": "SIN REVISAR", "color": "rojo", "palabra": "revisa" }
+    },
+    "2": { "tipo": "paso", "etiqueta": "ANTES DE ENVIAR", "lista": "revisar", "paso": 0 },
+    "3": { "tipo": "paso", "etiqueta": "ANTES DE ENVIAR", "lista": "revisar", "paso": 1 },
+    "4": { "tipo": "paso", "etiqueta": "ANTES DE ENVIAR", "lista": "revisar", "paso": 2 },
+    "5": { "tipo": "cierre", "accion": { "tipo": "comentar", "texto": "¿Cuál te saltas?", "palabra": "cuál" } }
+  }
+}

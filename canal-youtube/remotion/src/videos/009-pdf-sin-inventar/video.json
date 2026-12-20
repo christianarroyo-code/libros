@@ -1,0 +1,35 @@
+{
+  "titulo": ["Que la IA no se invente", "nada de tu PDF"],
+  "claves": ["pdf", "inventarse", "frase", "documento", "aparece", "página", "permiso", "hueco", "guárdala", "comentarios"],
+  "listas": {},
+  "escenas": {
+    "1": {
+      "tipo": "chat",
+      "titulo": "Chat con tu IA · ejemplo",
+      "mensajes": [
+        {
+          "de": "tu",
+          "texto": "¿Cuánto dura el contrato y qué penalización tiene? Responde solo con lo que aparece en el documento. Si un dato no está, dime que no aparece.",
+          "resaltar": "Responde solo con lo que aparece en el documento. Si un dato no está, dime que no aparece.",
+          "palabra": "si"
+        },
+        { "de": "ia", "texto": "Duración: 12 meses (página 3).\nPenalización: no aparece en el documento.", "palabra": "página" }
+      ]
+    },
+    "2": {
+      "tipo": "antes-despues",
+      "antes": { "titulo": "Sin la frase", "texto": "Duración: 12 meses. Penalización: un 10 % del importe pendiente.", "chip": "✗ Inventado" },
+      "despues": {
+        "titulo": "Con la frase",
+        "palabra": "permiso",
+        "lineas": [
+          { "texto": "Duración: 12 meses (pág. 3).", "marca": true },
+          { "texto": "Penalización: no aparece en el documento.", "marca": true }
+        ],
+        "chip": "Comprobable"
+      },
+      "final": { "texto": "✓ Guárdala", "palabra": "guárdala" }
+    },
+    "3": { "tipo": "cierre", "accion": { "tipo": "comentar", "texto": "Cuéntamelo", "palabra": "qué" } }
+  }
+}

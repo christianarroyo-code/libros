@@ -3,7 +3,8 @@
 - **Gancho (0–2 s):** la pantalla de ajustes con el campo vacío; voz: «Hay una pantalla en tu IA que casi nadie rellena».
 - **Bucle abierto:** «el tercer dato es el que más cambia las respuestas» se paga en el paso 3.
 - **Comentario:** palabra clave PERFIL; la plantilla se entrega por mensaje privado.
-- **Comprobar antes de publicar:** el nombre actual del menú en cada app (en pantalla solo pone «Ajustes · Personalización», sin rutas exactas).
+- **Comprobado el 20-12-2026:** el campo existe en las tres. ChatGPT: Ajustes › Personalización (help.openai.com, artículo 8096356). Claude: Ajustes › Perfil, preferencias personales (support.claude.com, artículo 10185728). Gemini: Instrucciones para Gemini. En pantalla solo pone «Ajustes · Personalización», sin rutas exactas.
+- **Plantilla:** `canal-tiktok/plantillas/perfil.md`, lista para mandar por mensaje privado.
 
 `[ESCENA 1] Tarjeta: documento. «Ajustes · Personalización» con el campo vacío y la nota «Casi nadie la rellena».`
 

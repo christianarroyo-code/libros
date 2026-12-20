@@ -115,7 +115,7 @@ El problema no es la IA, es el encargo. Cinco letras para pedir bien: contexto, 
 
 ### 2. Añade esta frase / a tus prompts
 
-- **Fecha:** martes 19 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz (31,9 s); falta probar la frase en ChatGPT, Claude y Gemini
+- **Fecha:** martes 19 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz (31,9 s); el chat va marcado como ejemplo
 - **Gancho:** Añade esta frase al final de cualquier petición importante.
 - **En la tarjeta:** Chat: la frase «Antes de empezar, hazme las preguntas que necesites», las preguntas que devuelve y el antes/después.
 - **Cierre:** Guárdala, que la vas a usar mañana.
@@ -149,20 +149,17 @@ Una Skill es una carpeta con tus instrucciones. Claude la carga cuando la necesi
 #claude #skills #ia #automatizacion
 ```
 
-### 4. Un mismo encargo / tres IA
+### 4. Antes de enviar un correo / de la IA, revisa esto
 
-- **Fecha:** jueves 21 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Estructura montada; falta la prueba real y la voz
-- **Gancho:** Le he pedido el mismo correo a ChatGPT, a Claude y a Gemini.
-- **En la tarjeta:** Tres columnas con la respuesta real de cada una y puntos en tono, datos y longitud.
-- **Cierre:** ¿Con cuál te quedas? Te leo.
-- **Comprobar:** Hacer la prueba de verdad y anotar fecha, modelo y plan de cada una.
+- **Fecha:** jueves 21 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz. Sustituye al duelo de correos: un duelo necesita una prueba real en las tres IA y no se publica nada que no haya pasado.
+- **Gancho:** Antes de enviar un correo que te ha escrito la IA, revisa estas tres cosas.
+- **En la tarjeta:** Correo de ejemplo con el sello SIN REVISAR y una lista de tres pasos: datos, tono y longitud.
+- **Cierre:** ¿Cuál de las tres sueles saltarte?
 
 Descripción para TikTok:
 
 ```text
-Mismo encargo, mismos datos, una sola oportunidad.
-
-¿Cuál enviarías tú?
+Tres cosas que revisar antes de pulsar «Enviar». La primera es la que más se olvida.
 
 #chatgpt #claude #gemini #ia
 ```
@@ -187,7 +184,7 @@ Una referencia muy concreta puede ser falsa y sonar perfecta. Antes de publicar,
 
 ### 6. El nuevo Gemini / no está en España
 
-- **Fecha:** lunes 25 de enero, 18:00 · **Serie:** Novedad · **IA:** Gemini · **Estado:** Montado con voz; volver a comprobar el 22 de enero si ya llega a España
+- **Fecha:** lunes 25 de enero, 18:00 · **Serie:** Novedad · **IA:** Gemini · **Estado:** Montado con voz; texto en pasado, válido aunque Google lo amplíe antes del 25
 - **Gancho:** Google ha presentado un Gemini que hace tareas por ti. Y en España todavía no lo puedes usar.
 - **En la tarjeta:** Titular con fecha (14 de diciembre), tres cosas que hace y lista de países: EE. UU., Canadá, Australia y Corea del Sur.
 - **Cierre:** Sígueme y te aviso cuando llegue aquí.
@@ -205,7 +202,7 @@ Gestiona varias tareas a la vez, te prepara un resumen cada mañana y pide permi
 
 ### 7. Una configuración / que mejora todo
 
-- **Fecha:** martes 26 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz; comprobar los nombres del menú en cada app
+- **Fecha:** martes 26 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz; menús comprobados y plantilla PERFIL en `canal-tiktok/plantillas/perfil.md`
 - **Gancho:** Hay una pantalla en ChatGPT, Claude y Gemini que casi nadie rellena.
 - **En la tarjeta:** Las tres pantallas de preferencias y una plantilla de tres líneas: quién soy, a qué me dedico y cómo quiero las respuestas.
 - **Cierre:** Comenta PERFIL y te paso la plantilla.
@@ -223,7 +220,7 @@ Comenta PERFIL y te la paso.
 
 ### 8. Tu primera Skill / sin programar
 
-- **Fecha:** miércoles 27 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Montado con voz; repetir los pasos en una cuenta real
+- **Fecha:** miércoles 27 de enero, 18:00 · **Serie:** Skill · **IA:** Claude · **Estado:** Montado con voz; pasos según la guía oficial (support.claude.com, artículo 12599426)
 - **Gancho:** No necesitas programar para crear una Skill.
 - **En la tarjeta:** Tres pasos: haz la tarea una vez, pide «conviértelo en una Skill» y pruébala en un chat nuevo.
 - **Cierre:** Guárdalo y hazlo esta tarde.
@@ -239,18 +236,17 @@ Primero haces la tarea con Claude hasta que quede bien. Después le pides que la
 #claude #skills #ia #productividad
 ```
 
-### 9. Un PDF largo / ¿quién se inventa menos?
+### 9. Que la IA no se invente / nada de tu PDF
 
-- **Fecha:** jueves 28 de enero, 18:00 · **Serie:** Duelo · **IA:** Las tres · **Estado:** Estructura montada; falta la prueba real con un PDF público y la voz
-- **Gancho:** Les he dado el mismo PDF y cinco preguntas. Una de ellas tiene trampa.
-- **En la tarjeta:** Marcador de aciertos por IA. La quinta pregunta no tiene respuesta en el documento.
-- **Cierre:** ¿Qué documento pruebo en el próximo?
-- **Comprobar:** Usar un documento público, nunca de un cliente.
+- **Fecha:** jueves 28 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz. Sustituye al duelo del PDF por el mismo motivo que el 004.
+- **Gancho:** Si le pasas un PDF a la IA, puede inventarse lo que no encuentra.
+- **En la tarjeta:** Chat con la frase resaltada y un antes y después: «12 meses (pág. 3)» y «no aparece en el documento».
+- **Cierre:** ¿Con qué documentos la usarías?
 
 Descripción para TikTok:
 
 ```text
-La trampa: preguntar algo que el PDF no dice. La buena respuesta es «no aparece».
+Una frase para que la IA te diga «no aparece» en lugar de inventárselo.
 
 #chatgpt #claude #gemini #ia
 ```

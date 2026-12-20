@@ -9,10 +9,10 @@
     "pasos",
     "saltan",
     "tarea",
-    "reutilizable",
     "nuevo",
     "descripción",
-    "comentarios"
+    "comentarios",
+    "ajustes"
   ],
   "listas": {
     "crear": [
@@ -26,7 +26,7 @@
         "l": "2",
         "nombre": "Conviértela",
         "color": "#A77BFF",
-        "ej": "«Convierte lo que hemos hecho en una Skill reutilizable.»"
+        "ej": "«Conviértelo en una Skill.» Luego, súbela en Ajustes › Capacidades."
       },
       {
         "l": "3",
@@ -49,7 +49,7 @@
         },
         {
           "de": "ia",
-          "texto": "Hecho. He creado la carpeta acta-reunion con su archivo SKILL.md.",
+          "texto": "Aquí tienes la Skill «acta-reunion». Súbela en Ajustes › Capacidades.",
           "palabra": "pasos"
         }
       ]
@@ -80,6 +80,5 @@
         "palabra": "qué"
       }
     }
-  },
-  "_pendiente": "Repetir los tres pasos en una cuenta real de Claude y, si gana una tarea en los comentarios del 003, usarla de ejemplo."
+  }
 }

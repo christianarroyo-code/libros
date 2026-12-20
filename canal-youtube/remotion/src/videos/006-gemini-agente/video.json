@@ -1,7 +1,7 @@
 {
   "titulo": [
     "El nuevo Gemini",
-    "todavía no está en España"
+    "España se quedó fuera"
   ],
   "claves": [
     "gemini",
@@ -9,11 +9,11 @@
     "compras",
     "llamar",
     "pendiente",
-    "estados",
     "españa",
     "europa",
     "fecha",
-    "comentarios"
+    "comentarios",
+    "primero"
   ],
   "listas": {},
   "escenas": {
@@ -47,7 +47,7 @@
       },
       "espana": {
         "estado": "no",
-        "texto": "En España: todavía no",
+        "texto": "España: sin fecha",
         "palabra": "españa"
       }
     },
@@ -59,6 +59,5 @@
         "palabra": "darías"
       }
     }
-  },
-  "_pendiente": "Volver a comprobar el viernes 22 de enero en el blog oficial de Google si ya ha llegado a España."
+  }
 }

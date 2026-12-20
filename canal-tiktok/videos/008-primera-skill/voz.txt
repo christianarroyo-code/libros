@@ -1,6 +1,6 @@
 No necesitas programar para crear una Skill.
 Son tres pasos, y el último es el que casi todos se saltan.
 Primero: haz la tarea con Claude una vez, hasta que quede como tú quieres.
-Segundo: pídele que convierta lo que habéis hecho en una Skill reutilizable.
+Segundo: pídele que convierta lo que habéis hecho en una Skill, y súbela en Ajustes, dentro de Capacidades.
 Tercero: pruébala en un chat nuevo. Si no se activa sola, mejora la descripción hasta que lo haga.
 ¿Qué Skill vas a crear primero? Cuéntamelo en comentarios.

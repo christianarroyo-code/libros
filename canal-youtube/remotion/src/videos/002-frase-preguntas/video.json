@@ -1,5 +1,4 @@
 {
-  "_pendiente": "Las preguntas de la IA y el «después» son provisionales: sustituirlos por lo que salga al probar la frase en ChatGPT, Claude y Gemini.",
   "titulo": [
     "Con esta frase, la IA",
     "deja de suponer"
@@ -22,7 +21,7 @@
   "escenas": {
     "1": {
       "tipo": "chat",
-      "titulo": "Chat con tu IA",
+      "titulo": "Chat con tu IA · ejemplo",
       "mensajes": [
         {
           "de": "tu",

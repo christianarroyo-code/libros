@@ -1,0 +1,7 @@
+Si le pasas un PDF a la IA, puede inventarse lo que no encuentra.
+Para evitarlo, añade esta frase a tu pregunta:
+«Responde solo con lo que aparece en el documento. Si un dato no está, dime que no aparece.»
+Y pídele también la página de cada dato, para que puedas comprobarlo.
+Así le das permiso para decir que no lo sabe, en lugar de rellenar el hueco.
+Guárdala para la próxima vez que trabajes con un documento.
+¿Con qué documentos la usarías? Cuéntamelo en comentarios.
