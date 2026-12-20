@@ -30,13 +30,13 @@ export const Duelo: React.FC<{ n: number; d: EscenaDuelo }> = ({ n, d }) => {
       </div>
       <div style={{ display: "flex", gap: 16, marginTop: 24 }}>
         {d.columnas.map((col, i) => {
-          const c = color(col.color);
+          const c = d.ocultarNombres && !verMarcador ? "#8A93BD" : color(col.color);
           const p = m(0.3 + i * 0.25, 16);
           const gana = verMarcador && i === ganador;
           return (
             <div key={col.nombre} style={{ flex: 1, borderRadius: 22, overflow: "hidden", background: "#1A2140", border: `3px solid ${gana ? c : "#2C3666"}`, boxShadow: gana ? `0 0 ${50 * pMarc}px ${c}88` : "none", ...entra(p, 40) }}>
               <div style={{ height: 8, background: c }} />
-              <div style={{ padding: "14px 18px 0", fontFamily: SANS, fontWeight: 800, fontSize: 34, color: "white", whiteSpace: "nowrap" }}>{col.nombre}</div>
+              <div style={{ padding: "14px 18px 0", fontFamily: SANS, fontWeight: 800, fontSize: 34, color: "white", whiteSpace: "nowrap" }}>{d.ocultarNombres && !verMarcador ? `Respuesta ${i + 1}` : col.nombre}</div>
               <div style={{ margin: "10px 14px", padding: "12px 14px", height: 150, boxSizing: "border-box", borderRadius: 14, background: "#232C55", fontFamily: SANS, fontWeight: 500, fontSize: 22, lineHeight: 1.35, color: "#C9CFEA" }}>
                 <div style={{ display: "-webkit-box", WebkitBoxOrient: "vertical", WebkitLineClamp: 4, overflow: "hidden" }}>{sinCorte(col.respuesta)}</div>
               </div>

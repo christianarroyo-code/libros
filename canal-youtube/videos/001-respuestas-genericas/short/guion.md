@@ -1,25 +1,27 @@
-# Short 001 · CLARO en 40 segundos (vertical 9:16)
+# Short 001 · Tu IA escribe correos / como un robot (lunes 18 de enero, 18:00)
 
 - Sale del vídeo largo 001. Para TikTok, Reels y YouTube Shorts.
-- **Voz:** pega solo las líneas `VOZ:` en tu clonador (o léelas tú) y exporta un WAV.
+- **Gancho (0–2 s):** se ve el correo «Estimado cliente…» con el título «Tu IA escribe correos / como un robot» y la voz dice lo mismo. A 1,5 s cae el sello GENÉRICO.
+- **Bucle abierto:** «la última casi nadie la usa» se paga en la O, al final de la lista.
+- **Comentario:** una letra. Comentario fijado de Chris: «Yo me salto la R. Siempre acabo con correos larguísimos 🙋‍♂️».
 
-`[ESCENA 1] Despacho de noche. El monitor escribe un email genérico. Azu, triste. Sello GENÉRICO.`
+`[ESCENA 1] Correo genérico ya en pantalla en el fotograma 0. Sello GENÉRICO en «robot». En «culpa» pasa al chat con el encargo de 6 palabras.`
 
-VOZ: ¿Tu IA te escribe correos que podría haber escrito cualquiera?
+VOZ: Tu IA escribe correos como un robot.
 
-VOZ: El problema es cómo se lo pides.
+VOZ: Y no es culpa suya: es cómo se lo pides.
 
-`[ESCENA 2] Estallido de luz: caen las cinco casillas C L A R O.`
+`[ESCENA 2] Caen las cinco casillas C L A R O.`
 
-VOZ: Se arregla con cinco letras. Claro.
+VOZ: Se arregla con cinco letras: claro. Y la última casi nadie la usa.
 
-`[ESCENA 3] Letra C brillando; Azu salta y la recoge (+1).`
+`[ESCENA 3] Letra C.`
 
 VOZ: C, contexto: quién eres y para quién es.
 
 `[ESCENA 4] Letra L.`
 
-VOZ: L, logro: qué quieres conseguir, no solo qué escribir.
+VOZ: L, logro: qué quieres conseguir.
 
 `[ESCENA 5] Letra A.`
 
@@ -27,16 +29,16 @@ VOZ: A, aportaciones: los datos que solo tienes tú.
 
 `[ESCENA 6] Letra R.`
 
-VOZ: R, reglas: el tono, la extensión y lo que no quieres.
+VOZ: R, reglas: tono, largo y lo que no quieres.
 
 `[ESCENA 7] Letra O.`
 
-VOZ: Y O, output: el formato exacto que quieres recibir.
+VOZ: Y O, output: el formato exacto. La que casi todos se saltan.
 
-`[ESCENA 8] Antes y después en dos monitores.`
+`[ESCENA 8] Antes y después.`
 
-VOZ: Mismo encargo, dos minutos más… y un correo que puedes enviar hoy.
+VOZ: Mismo encargo. Este ya lo puedes enviar hoy.
 
-`[ESCENA 9] Pantalla oscura. Botón «Guárdalo» que se pulsa y se rellena. Tarjeta con la web. Botón seguir (solo en pantalla).`
+`[ESCENA 9] Cierre: comentar.`
 
-VOZ: Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com.
+VOZ: ¿Cuál te saltas tú? Ponla en comentarios.

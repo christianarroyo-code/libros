@@ -1,40 +1,113 @@
 {
- "_pendiente": "Comprobar en la ayuda oficial de Claude en qué planes están las Skills (con fecha).",
- "titulo": ["Enseña a la IA", "a trabajar como tú"],
- "claves": ["claude", "skill", "carpeta", "nombre", "usarla", "instrucciones", "ejemplo", "primera", "sígueme"],
- "listas": {
-  "skill": [
-   { "l": "1", "nombre": "Nombre", "color": "azulLuz", "ej": "acta-reunion" },
-   { "l": "2", "nombre": "Cuándo usarla", "color": "#A77BFF", "ej": "Cuando suba notas o la transcripción de una reunión." },
-   { "l": "3", "nombre": "Instrucciones", "color": "amarillo", "ej": "Decisiones, tareas con responsable y plazo. Si algo no está claro: «por confirmar»." }
-  ]
- },
- "escenas": {
-  "1": {
-   "tipo": "documento",
-   "titulo": "acta-reunion / SKILL.md",
-   "texto": "Convierte notas de reunión en un acta: decisiones, tareas con responsable y plazo, y un email de seguimiento.",
-   "nota": { "texto": "Una Skill = una carpeta con tus instrucciones", "palabra": "carpeta" }
+  "_pendiente": "Comprobar en la ayuda oficial de Claude en qué planes están las Skills (con fecha).",
+  "titulo": [
+    "Enseña a Claude",
+    "a trabajar como tú"
+  ],
+  "claves": [
+    "claude",
+    "carpeta",
+    "skill",
+    "segunda",
+    "nombre",
+    "usarla",
+    "cargarla",
+    "instrucciones",
+    "ejemplo",
+    "primera",
+    "tarea",
+    "votada"
+  ],
+  "listas": {
+    "skill": [
+      {
+        "l": "1",
+        "nombre": "Nombre",
+        "color": "azulLuz",
+        "ej": "acta-reunion"
+      },
+      {
+        "l": "2",
+        "nombre": "Cuándo usarla",
+        "color": "#A77BFF",
+        "ej": "Cuando suba notas o la transcripción de una reunión."
+      },
+      {
+        "l": "3",
+        "nombre": "Instrucciones",
+        "color": "amarillo",
+        "ej": "Decisiones, tareas con responsable y plazo. Si algo no está claro: «por confirmar»."
+      }
+    ]
   },
-  "2": { "tipo": "paso", "etiqueta": "SKILL.md", "lista": "skill", "paso": 0 },
-  "3": { "tipo": "paso", "etiqueta": "SKILL.md", "lista": "skill", "paso": 1 },
-  "4": { "tipo": "paso", "etiqueta": "SKILL.md", "lista": "skill", "paso": 2 },
-  "5": {
-   "tipo": "antes-despues",
-   "antes": { "titulo": "Sin Skill", "texto": "«Hazme el acta. Pon las decisiones, las tareas con responsable y plazo, y no inventes nada…» (cada vez)", "chip": "✗ Cada vez" },
-   "despues": {
-    "titulo": "Con Skill",
-    "palabra": "con",
-    "lineas": [
-     { "texto": "Decisión: lanzar la web el día 15." },
-     { "texto": "Textos — Luis — antes del 15", "marca": true },
-     { "texto": "Fotos — Marta — antes del 10", "marca": true },
-     { "texto": "Abierto: el blog, por decidir." }
-    ],
-    "chip": "A tu manera"
-   },
-   "final": { "texto": "✓ A la primera", "palabra": "primera" }
-  },
-  "6": { "tipo": "cierre", "accion": { "tipo": "seguir", "texto": "Sígueme", "palabra": "miércoles" } }
- }
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "acta-reunion / SKILL.md",
+      "texto": "Convierte notas de reunión en un acta: decisiones, tareas con responsable y plazo, y un email de seguimiento.",
+      "nota": {
+        "texto": "Una Skill = una carpeta con tus instrucciones",
+        "palabra": "carpeta"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "SKILL.md",
+      "lista": "skill",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "SKILL.md",
+      "lista": "skill",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "SKILL.md",
+      "lista": "skill",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "antes-despues",
+      "antes": {
+        "titulo": "Sin Skill",
+        "texto": "«Hazme el acta. Pon las decisiones, las tareas con responsable y plazo, y no inventes nada…» (cada vez)",
+        "chip": "✗ Cada vez"
+      },
+      "despues": {
+        "titulo": "Con Skill",
+        "palabra": "con",
+        "lineas": [
+          {
+            "texto": "Decisión: lanzar la web el día 15."
+          },
+          {
+            "texto": "Textos — Luis — antes del 15",
+            "marca": true
+          },
+          {
+            "texto": "Fotos — Marta — antes del 10",
+            "marca": true
+          },
+          {
+            "texto": "Abierto: el blog, por decidir."
+          }
+        ],
+        "chip": "A tu manera"
+      },
+      "final": {
+        "texto": "✓ A la primera",
+        "palabra": "primera"
+      }
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta tu tarea",
+        "palabra": "tarea"
+      }
+    }
+  }
 }

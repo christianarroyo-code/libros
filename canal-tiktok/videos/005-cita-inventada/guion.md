@@ -1,17 +1,21 @@
-# Short 005 · La IA se lo inventa / y parece verdad (viernes 22 de enero, 18:00)
+# Short 005 · Esta cita parece real / y no existe (viernes 22 de enero, 18:00)
 
-`[ESCENA 1] Tarjeta: documento. Informe con una cita; cae el sello «NO EXISTE» y aparece la pregunta de control.`
+- **Gancho (0–2 s):** la cita entre comillas ya en pantalla; voz: «Esta cita parece real.» y, a 1,5 s, cae el sello NO EXISTE. Contradicción en dos frases.
+- **Bucle abierto:** «pregúntale esto» anuncia la pregunta de control, que aparece escrita en la tarjeta.
+- **Comentario:** experiencia propia. Comentario fijado de Chris con una que le coló.
+
+`[ESCENA 1] Tarjeta: documento. Informe con una cita entre comillas; cae el sello «NO EXISTE» y, al final, aparece la pregunta de control.`
 
 VOZ: Esta cita parece real.
 
 VOZ: No existe. Se la ha inventado la IA.
 
-VOZ: Cuando te da un dato, una cita o una referencia muy concreta, puede ser falsa y sonar perfecta.
+VOZ: Con datos, citas y estudios muy concretos, puede inventar y sonar perfecta.
 
-VOZ: Antes de publicar, comprueba la fuente.
+VOZ: Antes de publicar, busca la fuente. Y pregúntale esto:
 
-VOZ: Y pregúntale: ¿qué partes de tu respuesta son más inciertas?
+VOZ: ¿Qué partes de tu respuesta son más inciertas?
 
-`[ESCENA 2] Cierre: compartir.`
+`[ESCENA 2] Cierre: comentar.`
 
-VOZ: Envíaselo a quien copia y pega sin mirar.
+VOZ: ¿Te ha colado alguna? Cuéntamelo.

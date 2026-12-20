@@ -1,10 +1,10 @@
-¿Tu IA te escribe correos que podría haber escrito cualquiera?
-El problema es cómo se lo pides.
-Se arregla con cinco letras. Claro.
+Tu IA escribe correos como un robot.
+Y no es culpa suya: es cómo se lo pides.
+Se arregla con cinco letras: claro. Y la última casi nadie la usa.
 C, contexto: quién eres y para quién es.
-L, logro: qué quieres conseguir, no solo qué escribir.
+L, logro: qué quieres conseguir.
 A, aportaciones: los datos que solo tienes tú.
-R, reglas: el tono, la extensión y lo que no quieres.
-Y O, output: el formato exacto que quieres recibir.
-Mismo encargo, dos minutos más… y un correo que puedes enviar hoy.
-Guárdalo para tu próximo correo. Más trucos en chrisarroyo.com.
+R, reglas: tono, largo y lo que no quieres.
+Y O, output: el formato exacto. La que casi todos se saltan.
+Mismo encargo. Este ya lo puedes enviar hoy.
+¿Cuál te saltas tú? Ponla en comentarios.

@@ -1,169 +1,160 @@
 {
- "titulo": [
-  "Tu IA escribe correos",
-  "como un robot"
- ],
- "claves": [
-  "cualquiera",
-  "pides",
-  "cinco",
-  "letras",
-  "claro",
-  "contexto",
-  "logro",
-  "aportaciones",
-  "reglas",
-  "output",
-  "formato",
-  "hoy",
-  "guárdalo",
-  "tú",
-  "sígueme",
-  "problema"
- ],
- "listas": {
-  "claro": [
-   {
-    "l": "C",
-    "nombre": "Contexto",
-    "color": "azulLuz",
-    "ej": "Soy fisio en Castellón y escribo a mis 300 pacientes."
-   },
-   {
-    "l": "L",
-    "nombre": "Logro",
-    "color": "#A77BFF",
-    "ej": "Que entiendan la subida y no se vayan a otra clínica."
-   },
-   {
-    "l": "A",
-    "nombre": "Aportaciones",
-    "color": "amarillo",
-    "ej": "La sesión pasa de 40 € a 45 € en marzo. Los bonos ya pagados mantienen el precio."
-   },
-   {
-    "l": "R",
-    "nombre": "Reglas",
-    "color": "terracota",
-    "ej": "Tono cercano, máximo 120 palabras y sin sonar a disculpa."
-   },
-   {
-    "l": "O",
-    "nombre": "Output",
-    "color": "verde",
-    "ej": "Asunto y correo listos para pegar en Gmail."
-   }
-  ]
- },
- "escenas": {
-  "1": {
-   "tipo": "correo-a-chat",
-   "correo": {
-    "para": "todos los pacientes",
-    "asunto": "Actualización de tarifas",
-    "texto": "Estimado cliente:\nLe informamos de que hemos actualizado nuestras tarifas. Quedamos a su disposición para cualquier consulta.\nSaludos cordiales."
-   },
-   "sello": {
-    "texto": "GENÉRICO",
-    "palabra": "cualquiera"
-   },
-   "cambio": "problema",
-   "chat": {
-    "titulo": "Chat con tu IA",
-    "mensaje": "Escríbeme un correo para subir precios",
-    "aviso": "Solo 6 palabras. Sin contexto.",
-    "palabraAviso": "cómo"
-   }
+  "titulo": [
+    "Tu IA escribe correos",
+    "como un robot"
+  ],
+  "claves": [
+    "robot",
+    "culpa",
+    "pides",
+    "cinco",
+    "letras",
+    "claro",
+    "última",
+    "contexto",
+    "logro",
+    "aportaciones",
+    "reglas",
+    "output",
+    "formato",
+    "saltan",
+    "hoy",
+    "comentarios"
+  ],
+  "listas": {
+    "claro": [
+      {
+        "l": "C",
+        "nombre": "Contexto",
+        "color": "azulLuz",
+        "ej": "Soy fisio en Castellón y escribo a mis 300 pacientes."
+      },
+      {
+        "l": "L",
+        "nombre": "Logro",
+        "color": "#A77BFF",
+        "ej": "Que entiendan la subida y no se vayan a otra clínica."
+      },
+      {
+        "l": "A",
+        "nombre": "Aportaciones",
+        "color": "amarillo",
+        "ej": "La sesión pasa de 40 € a 45 € en marzo. Los bonos ya pagados mantienen el precio."
+      },
+      {
+        "l": "R",
+        "nombre": "Reglas",
+        "color": "terracota",
+        "ej": "Tono cercano, máximo 120 palabras y sin sonar a disculpa."
+      },
+      {
+        "l": "O",
+        "nombre": "Output",
+        "color": "verde",
+        "ej": "Asunto y correo listos para pegar en Gmail."
+      }
+    ]
   },
-  "2": {
-   "tipo": "insignias",
-   "etiqueta": "EL MÉTODO",
-   "lista": "claro",
-   "palabra": "cinco",
-   "nombre": "«claro»",
-   "palabraNombre": "claro"
-  },
-  "3": {
-   "tipo": "paso",
-   "etiqueta": "TU PROMPT",
-   "lista": "claro",
-   "paso": 0
-  },
-  "4": {
-   "tipo": "paso",
-   "etiqueta": "TU PROMPT",
-   "lista": "claro",
-   "paso": 1
-  },
-  "5": {
-   "tipo": "paso",
-   "etiqueta": "TU PROMPT",
-   "lista": "claro",
-   "paso": 2
-  },
-  "6": {
-   "tipo": "paso",
-   "etiqueta": "TU PROMPT",
-   "lista": "claro",
-   "paso": 3
-  },
-  "7": {
-   "tipo": "paso",
-   "etiqueta": "TU PROMPT",
-   "lista": "claro",
-   "paso": 4
-  },
-  "8": {
-   "tipo": "antes-despues",
-   "antes": {
-    "titulo": "Antes",
-    "texto": "Estimado cliente: le informamos de que hemos actualizado nuestras tarifas…",
-    "chip": "✗ Genérico"
-   },
-   "despues": {
-    "titulo": "Con CLARO",
-    "palabra": "dos",
-    "lineas": [
-     {
-      "texto": "Hola, Marta:"
-     },
-     {
-      "texto": "Desde marzo la sesión pasa de 40 € a 45 €.",
-      "marca": true
-     },
-     {
-      "texto": "Tu bono de 10 sesiones mantiene su precio.",
-      "marca": true
-     },
-     {
-      "texto": "¿Te reservo el sábado de siempre?"
-     }
-    ],
-    "chip": "+2 minutos"
-   },
-   "final": {
-    "texto": "✓ Listo para enviar hoy",
-    "palabra": "hoy"
-   }
-  },
-  "9": {
-   "tipo": "cierre",
-   "accion": {
-    "tipo": "guardar",
-    "texto": "Guárdalo",
-    "palabra": "guárdalo"
-   },
-   "web": {
-    "texto": "chrisarroyo.com",
-    "sub": "Más trucos en",
-    "palabra": "trucos"
-   },
-   "seguir": {
-    "texto": "Sígueme",
-    "sub": "Qué IA usar y para qué",
-    "palabra": "chrisarroyo",
-    "retraso": 1.2
-   }
+  "escenas": {
+    "1": {
+      "tipo": "correo-a-chat",
+      "correo": {
+        "para": "todos los pacientes",
+        "asunto": "Actualización de tarifas",
+        "texto": "Estimado cliente:\nLe informamos de que hemos actualizado nuestras tarifas. Quedamos a su disposición para cualquier consulta.\nSaludos cordiales.",
+        "empieza": 0,
+        "cps": 110
+      },
+      "sello": {
+        "texto": "GENÉRICO",
+        "palabra": "robot"
+      },
+      "cambio": "culpa",
+      "chat": {
+        "titulo": "Chat con tu IA",
+        "mensaje": "Escríbeme un correo para subir precios",
+        "aviso": "Solo 6 palabras. Sin contexto.",
+        "palabraAviso": "pides"
+      }
+    },
+    "2": {
+      "tipo": "insignias",
+      "etiqueta": "EL MÉTODO",
+      "lista": "claro",
+      "palabra": "cinco",
+      "nombre": "«claro»",
+      "palabraNombre": "claro"
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU PROMPT",
+      "lista": "claro",
+      "paso": 0
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU PROMPT",
+      "lista": "claro",
+      "paso": 1
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "TU PROMPT",
+      "lista": "claro",
+      "paso": 2
+    },
+    "6": {
+      "tipo": "paso",
+      "etiqueta": "TU PROMPT",
+      "lista": "claro",
+      "paso": 3
+    },
+    "7": {
+      "tipo": "paso",
+      "etiqueta": "TU PROMPT",
+      "lista": "claro",
+      "paso": 4
+    },
+    "8": {
+      "tipo": "antes-despues",
+      "antes": {
+        "titulo": "Antes",
+        "texto": "Estimado cliente: le informamos de que hemos actualizado nuestras tarifas…",
+        "chip": "✗ Genérico"
+      },
+      "despues": {
+        "titulo": "Con CLARO",
+        "palabra": "este",
+        "lineas": [
+          {
+            "texto": "Hola, Marta:"
+          },
+          {
+            "texto": "Desde marzo la sesión pasa de 40 € a 45 €.",
+            "marca": true
+          },
+          {
+            "texto": "Tu bono de 10 sesiones mantiene su precio.",
+            "marca": true
+          },
+          {
+            "texto": "¿Te reservo el sábado de siempre?"
+          }
+        ],
+        "chip": "+2 minutos"
+      },
+      "final": {
+        "texto": "✓ Listo para enviar hoy",
+        "palabra": "hoy"
+      }
+    },
+    "9": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "¿Cuál te saltas?",
+        "palabra": "comentarios"
+      }
+    }
   }
- }
 }

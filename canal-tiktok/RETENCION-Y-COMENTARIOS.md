@@ -1,7 +1,7 @@
 # Replicante · que se vean enteros y que comenten
 
 > Complementa a `REPLICANTE-TIKTOK.md` (series, calendario y métricas). Aquí está **cómo se construye cada vídeo** para que la gente no se vaya y escriba.
-> Fecha: 20 de diciembre de 2026. Pendiente del visto bueno de Chris antes de tocar guiones y montajes.
+> Fecha: 20 de diciembre de 2026. Aplicado a los guiones de la semana 1 el 20 de diciembre de 2026.
 
 ## La idea en una frase
 
@@ -27,6 +27,26 @@ La mayoría decide en el primer deslizamiento. En ese tiempo tienen que coincidi
 - **Atajo concreto:** «Añade esta frase al final de cualquier petición.»
 - **Duelo con apuesta:** «Uno de los tres se ha inventado un dato. ¿Cuál?»
 - **Aviso:** «Esto de Gemini todavía no lo puedes usar en España.»
+
+### Cómo se escribe un gancho (comprobación antes de grabar)
+
+1. **Máximo 8 palabras hasta el primer punto** (unos 2 s de voz). Si no cabe, sobra algo.
+2. **Tres capas, una idea:** voz, título y primer fotograma dicen lo mismo. Si la voz habla de un correo, en pantalla ya hay un correo escrito.
+3. **Algo se mueve antes de 1,5 s:** el sello cae, el mensaje entra o el correo termina de escribirse. La palabra que lo dispara va en la primera frase.
+4. **Concreto, no temático:** «Esta cita parece real» y no «Hoy hablamos de alucinaciones». Un objeto, una cifra o una persona que se vea.
+5. **Una pregunta en la cabeza del que mira:** ¿de quién es la culpa?, ¿qué frase?, ¿cuál de las tres? La respuesta llega después del segundo 5, nunca antes.
+6. **Nunca prometer lo que el vídeo no enseña.** Si el duelo no tiene un dato inventado, el gancho cambia; no se fuerza.
+7. **Segunda frase = bucle abierto**, que se paga en el último tercio («la última casi nadie la usa», «casi todos fallan en la segunda»).
+
+| Vídeo | Gancho (voz) | Título en pantalla | Primer fotograma | Bucle abierto |
+|---|---|---|---|---|
+| 001 | Tu IA escribe correos como un robot. Y no es culpa suya. | Tu IA escribe correos / *como un robot* | Correo «Estimado cliente…» escrito en 1,4 s; sello GENÉRICO en «robot» | La última letra casi nadie la usa |
+| 002 | Una frase y tu IA deja de adivinar. | Una frase y tu IA / *deja de adivinar* | El chat con la frase resaltada desde la primera palabra | Mira cómo cambia el correo |
+| 003 | Claude puede trabajar como tú. Solo necesita una carpeta. | Enseña a Claude / *a trabajar como tú* | El SKILL.md abierto | Casi todos fallan en la segunda parte |
+| 004 | Mismo correo, tres IA. Y una se ha inventado un dato. | Mismo correo, tres IA / *una se lo inventa* | Tres columnas «Respuesta 1, 2, 3», sin nombres | Nombres y marcador en los últimos 5 s |
+| 005 | Esta cita parece real. (No existe.) | Esta cita parece real / *y no existe* | La cita entre comillas; sello NO EXISTE a 1,5 s | Pregúntale esto: … |
+
+**Para probar más adelante:** cuando haya datos (a partir de la semana 2), grabar dos ganchos del mismo vídeo y publicar el segundo como repost a la semana siguiente; se queda el que tenga más espectadores a los 3 s.
 
 ## 2. Que no se vayan a mitad
 

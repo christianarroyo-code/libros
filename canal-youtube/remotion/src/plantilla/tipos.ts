@@ -51,6 +51,7 @@ export type EscenaDuelo = {
   columnas: { nombre: string; color: string; respuesta: string }[]; // 3 columnas
   criterios: { nombre: string; puntos: number[]; palabra: string }[]; // puntos de 0 a 3, uno por columna
   marcador: { palabra: string };
+  ocultarNombres?: boolean; // columnas «Respuesta 1, 2, 3» y en gris hasta el marcador: el público apuesta antes de saber cuál es cuál
   ficha: string; // modelo, plan y fecha de cada prueba (obligatorio: los duelos son reales)
 };
 // Error o caso real · documento con texto o tabla, sello y nota final
