@@ -2,3 +2,4 @@ dist/
 
 # Voz clonada: muestra y audios con la voz de Christian (repo público, nunca subir)
 multimedia/voz/
+__pycache__/
