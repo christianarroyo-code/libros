@@ -1,8 +1,7 @@
-Una frase y tu IA deja de adivinar.
-Pégala al final de tus prompts:
+Con esta frase, la IA deja de suponer.
+Añádela al final de cualquier petición importante:
 «Antes de empezar, hazme las preguntas que necesites.»
-En vez de inventarse lo que no sabe, te lo pregunta.
-Para quién es, qué tono quieres, qué datos tienes.
-Respondes en treinta segundos. Y mira cómo cambia el correo.
+Así, en lugar de inventar lo que no sabe, te lo pregunta: a quién va dirigido, qué tono prefieres y qué datos tienes.
+Respondes en treinta segundos y observa cómo cambia el resultado.
 Funciona en ChatGPT, en Claude y en Gemini.
-Pruébala y pega aquí la primera pregunta que te haga.
+Pruébala y escribe en comentarios la primera pregunta que te haga.

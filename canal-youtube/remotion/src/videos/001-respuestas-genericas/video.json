@@ -1,16 +1,15 @@
 {
   "titulo": [
     "Tu IA escribe correos",
-    "como un robot"
+    "demasiado genéricos"
   ],
   "claves": [
-    "robot",
-    "culpa",
+    "genéricos",
+    "herramienta",
     "pides",
     "cinco",
-    "letras",
     "claro",
-    "última",
+    "utiliza",
     "contexto",
     "logro",
     "aportaciones",
@@ -18,7 +17,7 @@
     "output",
     "formato",
     "saltan",
-    "hoy",
+    "listo",
     "comentarios"
   ],
   "listas": {
@@ -67,9 +66,9 @@
       },
       "sello": {
         "texto": "GENÉRICO",
-        "palabra": "robot"
+        "palabra": "genéricos"
       },
-      "cambio": "culpa",
+      "cambio": "problema",
       "chat": {
         "titulo": "Chat con tu IA",
         "mensaje": "Escríbeme un correo para subir precios",
@@ -144,8 +143,8 @@
         "chip": "+2 minutos"
       },
       "final": {
-        "texto": "✓ Listo para enviar hoy",
-        "palabra": "hoy"
+        "texto": "✓ Listo para enviar",
+        "palabra": "enviar"
       }
     },
     "9": {

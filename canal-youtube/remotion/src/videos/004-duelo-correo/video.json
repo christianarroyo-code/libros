@@ -1,7 +1,7 @@
 {
   "_pendiente": "TODO el duelo es provisional: respuestas, puntos y ficha salen de la prueba real (una vez por IA, chat nuevo, mismo texto). El título y el gancho («una se lo inventa») solo valen si pasa en la prueba; si no, cambiarlos por la diferencia real más llamativa.",
   "titulo": [
-    "Mismo correo, tres IA",
+    "El mismo correo, tres IA",
     "una se lo inventa"
   ],
   "claves": [
@@ -76,7 +76,7 @@
       "accion": {
         "tipo": "comentar",
         "texto": "Tu número",
-        "palabra": "acertaste"
+        "palabra": "acertado"
       }
     }
   }

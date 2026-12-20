@@ -1,16 +1,16 @@
 {
- "duracion": 23.2,
+ "duracion": 27.6,
  "audio": false,
  "escenas": [
   {
    "escena": 1,
    "inicio": 0,
-   "fin": 19.0
+   "fin": 21.0
   },
   {
    "escena": 2,
-   "inicio": 19.0,
-   "fin": 23.2
+   "inicio": 21.0,
+   "fin": 27.6
   }
  ],
  "frases": [
@@ -44,251 +44,306 @@
   },
   {
    "escena": 1,
-   "texto": "No existe. Se la ha inventado la IA.",
+   "texto": "Pero no existe: la ha inventado la IA.",
    "inicio": 2.65,
    "fin": 5.85,
    "palabras": [
     {
-     "p": "No",
+     "p": "Pero",
      "i": 2.65,
-     "f": 2.964
+     "f": 3.073
     },
     {
-     "p": "existe.",
-     "i": 2.964,
-     "f": 3.528
+     "p": "no",
+     "i": 3.073,
+     "f": 3.375
     },
     {
-     "p": "Se",
-     "i": 3.528,
-     "f": 3.842
+     "p": "existe:",
+     "i": 3.375,
+     "f": 3.918
     },
     {
      "p": "la",
-     "i": 3.842,
-     "f": 4.156
+     "i": 3.918,
+     "f": 4.22
     },
     {
      "p": "ha",
-     "i": 4.156,
-     "f": 4.47
+     "i": 4.22,
+     "f": 4.522
     },
     {
      "p": "inventado",
-     "i": 4.47,
-     "f": 5.223
+     "i": 4.522,
+     "f": 5.246
     },
     {
      "p": "la",
-     "i": 5.223,
-     "f": 5.536
+     "i": 5.246,
+     "f": 5.548
     },
     {
      "p": "IA.",
-     "i": 5.536,
+     "i": 5.548,
      "f": 5.85
     }
    ]
   },
   {
    "escena": 1,
-   "texto": "Con datos, citas y estudios muy concretos, puede inventar y sonar perfecta.",
+   "texto": "Cuando te da datos, citas o estudios muy concretos, puede inventarlos y sonar totalmente convincente.",
    "inicio": 6.3,
-   "fin": 11.1,
+   "fin": 12.3,
    "palabras": [
     {
-     "p": "Con",
+     "p": "Cuando",
      "i": 6.3,
-     "f": 6.597
+     "f": 6.719
+    },
+    {
+     "p": "te",
+     "i": 6.719,
+     "f": 6.951
+    },
+    {
+     "p": "da",
+     "i": 6.951,
+     "f": 7.184
     },
     {
      "p": "datos,",
-     "i": 6.597,
-     "f": 6.993
+     "i": 7.184,
+     "f": 7.556
     },
     {
      "p": "citas",
-     "i": 6.993,
-     "f": 7.389
+     "i": 7.556,
+     "f": 7.928
     },
     {
-     "p": "y",
-     "i": 7.389,
-     "f": 7.587
+     "p": "o",
+     "i": 7.928,
+     "f": 8.114
     },
     {
      "p": "estudios",
-     "i": 7.587,
-     "f": 8.131
+     "i": 8.114,
+     "f": 8.626
     },
     {
      "p": "muy",
-     "i": 8.131,
-     "f": 8.428
+     "i": 8.626,
+     "f": 8.905
     },
     {
      "p": "concretos,",
-     "i": 8.428,
-     "f": 9.022
+     "i": 8.905,
+     "f": 9.463
     },
     {
      "p": "puede",
-     "i": 9.022,
-     "f": 9.418
+     "i": 9.463,
+     "f": 9.835
     },
     {
-     "p": "inventar",
-     "i": 9.418,
-     "f": 9.962
+     "p": "inventarlos",
+     "i": 9.835,
+     "f": 10.486
     },
     {
      "p": "y",
-     "i": 9.962,
-     "f": 10.16
+     "i": 10.486,
+     "f": 10.672
     },
     {
      "p": "sonar",
-     "i": 10.16,
-     "f": 10.556
+     "i": 10.672,
+     "f": 11.044
     },
     {
-     "p": "perfecta.",
-     "i": 10.556,
-     "f": 11.1
+     "p": "totalmente",
+     "i": 11.044,
+     "f": 11.649
+    },
+    {
+     "p": "convincente.",
+     "i": 11.649,
+     "f": 12.3
     }
    ]
   },
   {
    "escena": 1,
-   "texto": "Antes de publicar, busca la fuente. Y pregúntale esto:",
-   "inicio": 11.55,
-   "fin": 15.15,
+   "texto": "Antes de publicar, comprueba siempre la fuente. Y hazle esta pregunta:",
+   "inicio": 12.75,
+   "fin": 17.15,
    "palabras": [
     {
      "p": "Antes",
-     "i": 11.55,
-     "f": 11.961
+     "i": 12.75,
+     "f": 13.141
     },
     {
      "p": "de",
-     "i": 11.961,
-     "f": 12.219
+     "i": 13.141,
+     "f": 13.386
     },
     {
      "p": "publicar,",
-     "i": 12.219,
-     "f": 12.784
+     "i": 13.386,
+     "f": 13.923
     },
     {
-     "p": "busca",
-     "i": 12.784,
-     "f": 13.196
+     "p": "comprueba",
+     "i": 13.923,
+     "f": 14.51
+    },
+    {
+     "p": "siempre",
+     "i": 14.51,
+     "f": 14.999
     },
     {
      "p": "la",
-     "i": 13.196,
-     "f": 13.453
+     "i": 14.999,
+     "f": 15.243
     },
     {
      "p": "fuente.",
-     "i": 13.453,
-     "f": 13.916
+     "i": 15.243,
+     "f": 15.683
     },
     {
      "p": "Y",
-     "i": 13.916,
-     "f": 14.121
+     "i": 15.683,
+     "f": 15.879
     },
     {
-     "p": "pregúntale",
-     "i": 14.121,
-     "f": 14.79
+     "p": "hazle",
+     "i": 15.879,
+     "f": 16.27
     },
     {
-     "p": "esto:",
-     "i": 14.79,
-     "f": 15.15
+     "p": "esta",
+     "i": 16.27,
+     "f": 16.612
+    },
+    {
+     "p": "pregunta:",
+     "i": 16.612,
+     "f": 17.15
     }
    ]
   },
   {
    "escena": 1,
    "texto": "¿Qué partes de tu respuesta son más inciertas?",
-   "inicio": 15.6,
-   "fin": 18.8,
+   "inicio": 17.6,
+   "fin": 20.8,
    "palabras": [
     {
      "p": "¿Qué",
-     "i": 15.6,
-     "f": 15.915
+     "i": 17.6,
+     "f": 17.915
     },
     {
      "p": "partes",
-     "i": 15.915,
-     "f": 16.387
+     "i": 17.915,
+     "f": 18.387
     },
     {
      "p": "de",
-     "i": 16.387,
-     "f": 16.649
+     "i": 18.387,
+     "f": 18.649
     },
     {
      "p": "tu",
-     "i": 16.649,
-     "f": 16.911
+     "i": 18.649,
+     "f": 18.911
     },
     {
      "p": "respuesta",
-     "i": 16.911,
-     "f": 17.541
+     "i": 18.911,
+     "f": 19.541
     },
     {
      "p": "son",
-     "i": 17.541,
-     "f": 17.856
+     "i": 19.541,
+     "f": 19.856
     },
     {
      "p": "más",
-     "i": 17.856,
-     "f": 18.17
+     "i": 19.856,
+     "f": 20.17
     },
     {
      "p": "inciertas?",
-     "i": 18.17,
-     "f": 18.8
+     "i": 20.17,
+     "f": 20.8
     }
    ]
   },
   {
    "escena": 2,
-   "texto": "¿Te ha colado alguna? Cuéntamelo.",
-   "inicio": 19.25,
-   "fin": 21.25,
+   "texto": "¿Alguna vez te ha colado un dato falso? Cuéntamelo en comentarios.",
+   "inicio": 21.25,
+   "fin": 25.65,
    "palabras": [
     {
-     "p": "¿Te",
-     "i": 19.25,
-     "f": 19.494
+     "p": "¿Alguna",
+     "i": 21.25,
+     "f": 21.71
+    },
+    {
+     "p": "vez",
+     "i": 21.71,
+     "f": 22.017
+    },
+    {
+     "p": "te",
+     "i": 22.017,
+     "f": 22.273
     },
     {
      "p": "ha",
-     "i": 19.494,
-     "f": 19.738
+     "i": 22.273,
+     "f": 22.529
     },
     {
      "p": "colado",
-     "i": 19.738,
-     "f": 20.177
+     "i": 22.529,
+     "f": 22.99
     },
     {
-     "p": "alguna?",
-     "i": 20.177,
-     "f": 20.616
+     "p": "un",
+     "i": 22.99,
+     "f": 23.245
     },
     {
-     "p": "Cuéntamelo.",
-     "i": 20.616,
-     "f": 21.25
+     "p": "dato",
+     "i": 23.245,
+     "f": 23.603
+    },
+    {
+     "p": "falso?",
+     "i": 23.603,
+     "f": 24.013
+    },
+    {
+     "p": "Cuéntamelo",
+     "i": 24.013,
+     "f": 24.678
+    },
+    {
+     "p": "en",
+     "i": 24.678,
+     "f": 24.934
+    },
+    {
+     "p": "comentarios.",
+     "i": 24.934,
+     "f": 25.65
     }
    ]
   }

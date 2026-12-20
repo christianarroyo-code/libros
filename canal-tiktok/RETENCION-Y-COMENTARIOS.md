@@ -28,6 +28,8 @@ La mayoría decide en el primer deslizamiento. En ese tiempo tienen que coincidi
 - **Duelo con apuesta:** «Uno de los tres se ha inventado un dato. ¿Cuál?»
 - **Aviso:** «Esto de Gemini todavía no lo puedes usar en España.»
 
+**Lenguaje (decisión de Chris, 20-12-2026):** tuteo, pero frases completas y correctas, sin coloquialismos («como un robot», «largo») y explicando cada idea; mejor 5 s más que un vídeo que no se entiende.
+
 ### Cómo se escribe un gancho (comprobación antes de grabar)
 
 1. **Máximo 8 palabras hasta el primer punto** (unos 2 s de voz). Si no cabe, sobra algo.
@@ -40,11 +42,11 @@ La mayoría decide en el primer deslizamiento. En ese tiempo tienen que coincidi
 
 | Vídeo | Gancho (voz) | Título en pantalla | Primer fotograma | Bucle abierto |
 |---|---|---|---|---|
-| 001 | Tu IA escribe correos como un robot. Y no es culpa suya. | Tu IA escribe correos / *como un robot* | Correo «Estimado cliente…» escrito en 1,4 s; sello GENÉRICO en «robot» | La última letra casi nadie la usa |
-| 002 | Una frase y tu IA deja de adivinar. | Una frase y tu IA / *deja de adivinar* | El chat con la frase resaltada desde la primera palabra | Mira cómo cambia el correo |
-| 003 | Claude puede trabajar como tú. Solo necesita una carpeta. | Enseña a Claude / *a trabajar como tú* | El SKILL.md abierto | Casi todos fallan en la segunda parte |
-| 004 | Mismo correo, tres IA. Y una se ha inventado un dato. | Mismo correo, tres IA / *una se lo inventa* | Tres columnas «Respuesta 1, 2, 3», sin nombres | Nombres y marcador en los últimos 5 s |
-| 005 | Esta cita parece real. (No existe.) | Esta cita parece real / *y no existe* | La cita entre comillas; sello NO EXISTE a 1,5 s | Pregúntale esto: … |
+| 001 | ¿Los correos que te escribe la IA suenan genéricos? | Tu IA escribe correos / *demasiado genéricos* | Correo «Estimado cliente…» escrito en 1,4 s; sello GENÉRICO en «genéricos» | La última letra casi nadie la usa |
+| 002 | Con esta frase, la IA deja de suponer. | Con esta frase, la IA / *deja de suponer* | El chat con la frase resaltada desde la primera palabra | Observa cómo cambia el resultado |
+| 003 | Puedes enseñar a Claude a trabajar como tú. Solo necesitas una carpeta. | Enseña a Claude / *a trabajar como tú* | El SKILL.md abierto | Casi todos fallan en la segunda parte |
+| 004 | El mismo correo, pedido a tres IA. Y una de ellas se ha inventado un dato. | El mismo correo, tres IA / *una se lo inventa* | Tres columnas «Respuesta 1, 2, 3», sin nombres | Nombres y marcador en los últimos 5 s |
+| 005 | Esta cita parece real. (No existe.) | Esta cita parece real / *y no existe* | La cita entre comillas; sello NO EXISTE a 1,5 s | Hazle esta pregunta: … |
 
 **Para probar más adelante:** cuando haya datos (a partir de la semana 2), grabar dos ganchos del mismo vídeo y publicar el segundo como repost a la semana siguiente; se queda el que tenga más espectadores a los 3 s.
 

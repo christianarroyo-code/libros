@@ -17,7 +17,7 @@ export const Chat: React.FC<{ n: number; d: EscenaChat }> = ({ n, d }) => {
         {["#FF5F57", "#FEBC2E", "#28C840"].map((c) => <span key={c} style={{ width: 16, height: 16, borderRadius: 8, background: c }} />)}
         <span style={{ flex: 1, textAlign: "center", fontFamily: SANS, fontWeight: 600, fontSize: 26, color: "#AEB6D8", marginRight: 70 }}>{d.titulo}</span>
       </div>
-      <div style={{ flex: 1, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 22, padding: "26px 36px 36px" }}>
+      <div style={{ flex: 1, overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-end", gap: 22, padding: "26px 36px 64px" }}>
         {visibles.map((x, k) => {
           const tuyo = x.de === "tu";
           const p = m(x.at - 0.15, 16);

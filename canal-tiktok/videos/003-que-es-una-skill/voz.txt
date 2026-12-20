@@ -1,7 +1,7 @@
-Claude puede trabajar como tú. Solo necesita una carpeta.
-Se llama Skill y tiene tres partes. Casi todos fallan en la segunda.
-Uno, el nombre: para qué sirve, en una línea.
-Dos, cuándo usarla. Si no lo dejas claro, Claude no sabe cuándo cargarla.
-Tres, las instrucciones: cómo lo haces tú, paso a paso, con un ejemplo.
-Sin Skill, se lo explicas cada vez. Con Skill, sale a tu manera a la primera.
-¿Qué tarea le enseñarías tú? La más votada es la Skill del miércoles que viene.
+Puedes enseñar a Claude a trabajar como tú. Solo necesitas una carpeta.
+Se llama Skill y tiene tres partes. La segunda es en la que casi todos fallan.
+Primera, el nombre: para qué sirve, explicado en una línea.
+Segunda, cuándo debe usarla. Si no lo especificas, Claude no sabrá en qué momento cargarla.
+Tercera, las instrucciones: cómo haces tú el trabajo, paso a paso y con un ejemplo.
+Sin Skill, tienes que explicárselo cada vez. Con Skill, lo hace a tu manera desde la primera vez.
+¿Qué tarea le enseñarías tú? La más votada será la Skill del próximo miércoles.

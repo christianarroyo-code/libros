@@ -1,22 +1,22 @@
 {
   "_pendiente": "Las preguntas de la IA y el «después» son provisionales: sustituirlos por lo que salga al probar la frase en ChatGPT, Claude y Gemini.",
   "titulo": [
-    "Una frase y tu IA",
-    "deja de adivinar"
+    "Con esta frase, la IA",
+    "deja de suponer"
   ],
   "claves": [
     "frase",
-    "adivinar",
-    "prompts",
+    "suponer",
+    "importante",
     "preguntas",
-    "inventarse",
+    "inventar",
     "pregunta",
     "treinta",
-    "cambia",
+    "resultado",
     "chatgpt",
     "claude",
     "gemini",
-    "pruébala"
+    "comentarios"
   ],
   "listas": {},
   "escenas": {
@@ -28,12 +28,12 @@
           "de": "tu",
           "texto": "Escríbeme un correo para avisar a mis clientes de que subo precios. Antes de empezar, hazme las preguntas que necesites.",
           "resaltar": "Antes de empezar, hazme las preguntas que necesites.",
-          "palabra": "una"
+          "palabra": "con"
         },
         {
           "de": "ia",
           "texto": "Antes de escribirlo, necesito saber:\n1. ¿A quién va dirigido?\n2. ¿Qué tono quieres?\n3. ¿Qué datos debo incluir?",
-          "palabra": "vez"
+          "palabra": "lugar"
         }
       ]
     },
@@ -46,7 +46,7 @@
       },
       "despues": {
         "titulo": "Con la frase",
-        "palabra": "cambia",
+        "palabra": "observa",
         "lineas": [
           {
             "texto": "Hola, Marta:"

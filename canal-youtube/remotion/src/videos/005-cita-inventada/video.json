@@ -8,10 +8,11 @@
     "real",
     "existe",
     "inventado",
-    "perfecta",
+    "convincente",
     "fuente",
     "inciertas",
-    "colado"
+    "colado",
+    "comentarios"
   ],
   "listas": {},
   "escenas": {
@@ -26,7 +27,7 @@
       },
       "nota": {
         "texto": "¿Qué partes de tu respuesta son más inciertas?",
-        "palabra": "pregúntale"
+        "palabra": "hazle"
       }
     },
     "2": {

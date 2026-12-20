@@ -1,7 +1,7 @@
-Mismo correo, tres IA. Y una se ha inventado un dato.
-Apuesta antes del marcador: ¿uno, dos o tres?
-En tono, [quién gana y por qué, en pocas palabras, sin decir el nombre: «la uno»].
+El mismo correo, pedido a tres IA. Y una de ellas se ha inventado un dato.
+Antes de ver el marcador, apuesta: ¿uno, dos o tres?
+En tono, [cuál gana y por qué, en pocas palabras, sin decir el nombre: «la uno»].
 En datos, [cuál usa bien las cifras y cuál se inventa algo].
-Y en longitud, [cuál se pasa].
-Así queda el marcador.
-¿Acertaste? Dime tu número.
+Y en longitud, [cuál se excede].
+Este es el marcador final.
+¿Has acertado? Escribe tu número en comentarios.
