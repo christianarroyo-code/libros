@@ -48,6 +48,67 @@ def trocear(texto: str) -> list[str]:
     return trozos
 
 
+def recortar_silencio(wav, sr, umbral_db=-40.0, margen=0.06):
+    """Quita el silencio que el modelo deja al principio y al final de cada trozo."""
+    import torch
+    x = wav.abs().max(dim=0).values
+    pico = float(x.max())
+    if pico <= 0:
+        return wav
+    voz = torch.nonzero(x > pico * 10 ** (umbral_db / 20)).flatten()
+    m = int(sr * margen)
+    ini = max(int(voz[0]) - m, 0)
+    fin = min(int(voz[-1]) + m, wav.shape[1])
+    return wav[:, ini:fin]
+
+
+def _norm_txt(texto: str) -> str:
+    import unicodedata
+    texto = unicodedata.normalize("NFD", texto.lower().replace("ñ", "\x00"))
+    texto = "".join(c for c in texto if unicodedata.category(c) != "Mn").replace("\x00", "ñ")
+    texto = re.sub(r"(\w)[-.](\w)", r"\1\2", texto)  # í-a -> ia, chrisarroyo.com -> chrisarroyocom
+    return " ".join(re.sub(r"[^a-z0-9ñ ]", " ", texto).split())
+
+
+class Juez:
+    """Transcribe con faster-whisper y puntúa el parecido con el texto esperado (0 a 1)."""
+
+    def __init__(self, idioma: str):
+        from faster_whisper import WhisperModel
+        self.idioma = idioma
+        self.m = WhisperModel("small", device="cpu", compute_type="int8")
+
+    # formas escritas para pronunciar bien -> palabra que Whisper suele devolver
+    EQUIV = {"claud": "claude", "cloud": "claude", "clod": "claude", "squil": "skill", "yemini": "gemini",
+             "autput": "output", "ia": "ia", "chatgpt": "chatgpt", "gpt": "chatgpt"}
+    # letras sueltas y su nombre: Whisper casi nunca las reconoce; no cuentan
+    LETRAS = {"ele", "erre", "efe", "eme", "ene", "uve"}
+
+    @classmethod
+    def palabras(cls, texto: str) -> list:
+        t = _norm_txt(texto)
+        t = t.replace("chat yi pi ti", "chatgpt").replace("chat gpt", "chatgpt").replace("punto com", "com").replace("chris arroyo com", "chrisarroyocom")
+        out = []
+        for w in t.split():
+            w = cls.EQUIV.get(w, w)
+            if len(w) > 1 and w not in cls.LETRAS:
+                out.append(w)
+        return out
+
+    def nota(self, wav, sr, esperado: str):
+        """Fracción de palabras del texto que se oyen, en orden (1.0 = todas)."""
+        import difflib
+        import torchaudio.functional as F
+        a = F.resample(wav.mean(dim=0), sr, 16000).numpy()
+        segs, _ = self.m.transcribe(a, language=self.idioma)
+        oido = " ".join(s.text.strip() for s in segs)
+        x, y = self.palabras(esperado), self.palabras(oido)
+        if not x:
+            return 1.0, oido
+        bien = sum(b.size for b in difflib.SequenceMatcher(None, x, y, autojunk=False).get_matching_blocks())
+        return bien / len(x), oido
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--muestra", required=True, help="Audio de referencia con la voz (10 s a 1 min, limpio)")
@@ -62,6 +123,9 @@ def main() -> int:
                     help="cfg_weight: 0.3 más pausado/fiel al guion · 0.5 por defecto")
     ap.add_argument("--temperatura", type=float, default=0.8)
     ap.add_argument("--semilla", type=int, default=0, help="Fija la semilla para resultados repetibles (0 = aleatoria)")
+    ap.add_argument("--verificar", type=int, default=0, metavar="N",
+                    help="Control de calidad: transcribe cada frase con Whisper y, si no coincide con el texto, "
+                         "la repite hasta N veces y se queda con la mejor (necesita faster-whisper)")
     args = ap.parse_args()
 
     import torch
@@ -83,6 +147,7 @@ def main() -> int:
     model.prepare_conditionals(args.muestra, exaggeration=args.expresividad)
 
     sr = model.sr
+    juez = Juez(args.idioma) if args.verificar else None
     pausa_frase = torch.zeros(1, int(sr * 0.25))
     pausa_parrafo = torch.zeros(1, int(sr * 0.7))
     partes = []
@@ -94,14 +159,27 @@ def main() -> int:
             continue
         n += 1
         print(f"[{n}/{len(hablados)}] {t[:70]}…", file=sys.stderr)
-        wav = model.generate(
-            t,
-            language_id=args.idioma,
-            exaggeration=args.expresividad,
-            cfg_weight=args.ritmo,
-            temperature=args.temperatura,
-        )
-        partes.append(wav.cpu())
+        mejor, nota_mejor = None, -1.0
+        for intento in range(max(1, args.verificar)):
+            if intento:
+                torch.manual_seed((args.semilla or 1) * 1000 + n * 10 + intento)
+            wav = recortar_silencio(model.generate(
+                t,
+                language_id=args.idioma,
+                exaggeration=args.expresividad,
+                cfg_weight=args.ritmo,
+                temperature=args.temperatura,
+            ).cpu(), sr)
+            if not juez:
+                mejor = wav
+                break
+            nota, oido = juez.nota(wav, sr, t)
+            print(f"    intento {intento + 1}: {nota:.2f} · «{oido}»", file=sys.stderr)
+            if nota > nota_mejor:
+                mejor, nota_mejor = wav, nota
+            if nota >= 1.0:
+                break
+        partes.append(mejor)
         partes.append(pausa_frase)
 
     audio = torch.cat(partes, dim=1)

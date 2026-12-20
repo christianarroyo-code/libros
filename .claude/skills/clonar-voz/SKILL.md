@@ -59,8 +59,26 @@ Ajustes:
 | `--ritmo 0.3` | más pausado; ayuda si habla demasiado rápido o si la muestra es muy expresiva |
 | `--semilla 42` | resultado repetible |
 | `--idioma en` | otro idioma con su misma voz |
+| `--verificar 4` | **recomendado.** Control de calidad: Whisper transcribe cada frase y, si falta o cambia alguna palabra, la repite (hasta 4 veces) y se queda con la mejor. Requiere `faster-whisper` (lo instala `instalar.sh`) |
 
 Por defecto se usan expresividad 0.5 y ritmo 0.5. Si suena raro, probar primero `--ritmo 0.3`, luego otra semilla y, si sigue igual, una muestra más limpia.
+
+### Pronunciación: escribir como se dice
+
+El modelo lee las marcas y las siglas a la inglesa o se las come. Usar un texto **solo para la voz** (los subtítulos siguen con la grafía normal). Estas formas están comprobadas con Whisper:
+
+| En el guion | Para la voz |
+|---|---|
+| ChatGPT | Chat yi pi ti |
+| Claude | Claud |
+| Gemini | Yémini |
+| Skill | Squil |
+| IA | í-a |
+| chrisarroyo.com | Chris Arroyo punto com |
+| output | áutput |
+| L, R (letras sueltas al empezar la frase) | Ele, Erre |
+
+Con `--guion`, poner **una línea en blanco entre frases**: cada frase se genera por separado (mejor calidad y control) y el silencio que deja el modelo al final de cada trozo se recorta solo.
 
 Al terminar, escuchar el resultado y entregarlo con SendUserFile. Si no le gusta alguna frase, regenerar solo esa (`--texto`) y sustituirla.
 
