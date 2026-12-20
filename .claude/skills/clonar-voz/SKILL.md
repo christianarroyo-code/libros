@@ -20,6 +20,11 @@ Tras comparar de oído, **la única que se parece a él y con acento de España 
    Coste medido: ~0,9 créditos por cada 100 caracteres de guion (un Short de 30 s ≈ 3–4,5 créditos).
 4. Enseñar coste y saldo, esperar el «adelante», y generar con `generate_audio({"params": {"ref": "<quote_ref>"}})`.
 5. `jobs_wait`, descargar `result_url`, revisar con Whisper (`~/voz/transcribir.py`) que dice todas las palabras, recortar silencios largos y alinear subtítulos (`canal-youtube/motor/alinear.py` en el repo de Replicante).
+6. **Higgsfield entrega estéreo: pasar a mono lo primero.** Con estéreo, `adelay=200` solo retrasa el canal izquierdo y en el vídeo se oyen dos voces con eco (pasó en el Short 001). Cadena que funciona:
+   ```bash
+   ffmpeg -i voz-hf.wav -af "pan=mono|c0=0.5*c0+0.5*c1,silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.35:stop_threshold=-45dB:stop_silence=0.35,adelay=200:all=1,apad=pad_dur=0.6,loudnorm=I=-16:TP=-1.5" -ar 48000 voz.wav
+   ```
+   Si el cierre llega antes de que se vea el resultado, meter 0,5–0,7 s de silencio en el hueco real tras la frase anterior (buscarlo midiendo la energía, nunca a ojo).
 
 ---
 
