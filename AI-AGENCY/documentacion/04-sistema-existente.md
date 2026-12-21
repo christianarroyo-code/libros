@@ -67,4 +67,5 @@ Archivos de trabajo: `claude/blog-pipeline/` (README, `render.py`, `covers.py`, 
 
 Modelo: el panel y el análisis pasan a **Sonnet** (21/12/2026); contenidos, alerta y ebooks siguen en Opus. Pendiente: cuando estén probados, los scripts diarios de Webmaster (07:00), Analytics (07:30) y el resumen del Director (09:00).
 
-- **Secretos:** la contraseña de aplicación pasa a secreto de red del entorno (Claude) y a secreto de GitHub (scripts). Ningún prompt la contendrá.
+- **Secretos (21/12/2026):** la contraseña de aplicación nueva del usuario `claude` está guardada como secreto de red del entorno «libros» y funciona (`/status` responde 200 como `claude`). **Pero las tareas programadas no corren en ese entorno** (corren en el entorno de Cowork), así que ese secreto no les llega: siguen dependiendo de la contraseña escrita en su prompt hasta que la descarga de datos pase a scripts con secreto de GitHub.
+- **Objetivo:** la contraseña de aplicación pasa a secreto de red del entorno (Claude) y a secreto de GitHub (scripts). Ningún prompt la contendrá.
