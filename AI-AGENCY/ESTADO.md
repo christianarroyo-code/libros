@@ -21,7 +21,7 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 | Webmaster, Analytics, Supervisor (scripts) | D | Siguiente paso (fase 3) |
 | Notificaciones (Telegram/Gmail) | D | Falta el token del bot |
 | Panel de control | D | Fase 6 |
-| Tareas del blog en el entorno «libros» | Panel y análisis **P**; alerta y contenidos **C** | Las 4 recreadas sin contraseña; las antiguas desactivadas, no borradas. El análisis se probó el 21/12. La alerta y los contenidos no se han lanzado de prueba porque publican: primera ejecución real el jueves 24/12. Faltan los conectores Semrush y Figma en esas dos. |
+| Tareas del blog en el entorno «libros» | Panel y análisis **P**; alerta y contenidos **C** | Las 4 recreadas sin contraseña; las antiguas desactivadas, no borradas. El análisis se probó el 21/12. La alerta y los contenidos no se han lanzado de prueba porque publican: primera ejecución real el jueves 24/12. Conectores Semrush y Figma comprobados en las cuatro. |
 | Tareas nuevas de agentes de AI-AGENCY | — | Ninguna creada todavía. |
 
 ## Siguiente paso
