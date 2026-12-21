@@ -24,7 +24,7 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 | Tareas programadas nuevas de AI-AGENCY | — | **Ninguna creada ni borrada.** Las existentes siguen igual hasta que su agente sustituto esté probado. |
 
 ## Siguiente paso
-En cuanto respondas a las decisiones 1, 2, 4 y 10 de `documentacion/03-decisiones-pendientes.md`:
+En cuanto respondas a las decisiones 1, 2 y 4 de `documentacion/03-decisiones-pendientes.md`:
 1. Mover el proyecto a un repositorio privado.
 2. `scripts/checks_web.py` + workflow de GitHub Actions + alerta en Telegram (Webmaster).
 3. `scripts/descargar_metricas.py` (Analytics).

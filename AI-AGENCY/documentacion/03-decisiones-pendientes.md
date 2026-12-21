@@ -18,7 +18,7 @@ Actualizado el 21/12/2026 tras incorporar el contexto de la web personal y de Ti
 9. **El 403 de Jetpack:** es el cortafuegos de Webempresa. ¿Lo dejamos así (la API propia funciona) o pides que permitan WordPress.com?
 
 ## C. Contenido y proyectos
-10. ⛔ **¿Qué cuenta de TikTok pasa a ser Replicante?** Hay recordatorios para convertir la cuenta actual (@zarpitas.colorea) en Replicante y otros para «Peques a colorear» en la misma cuenta y fechas. Son incompatibles.
+10. ✅ **Decidido 21/12/2026:** @zarpitas.colorea pasa a ser Replicante. Recordatorios de «Peques a colorear» desactivados.
 11. **¿Siguen automáticas las publicaciones del blog?** Las tareas «Contenidos mensuales» y «Alerta semanal» programan entradas sin aprobación, por decisión tuya anterior. Tu prompt de la agencia pide borrador + aprobación. Opciones: a) seguir automático y recibir el resumen; b) programar como borrador y aprobar desde Telegram.
 12. **Metricool:** ¿sigue activa la suscripción? La estrategia de Replicante dice que la cancelaste, pero el conector aún responde. Si no, Replicante se programa en TikTok Studio.
 13. **Tono de Replicante:** confirmo que manda la estrategia de IA práctica y no el tono satírico del prompt original.
