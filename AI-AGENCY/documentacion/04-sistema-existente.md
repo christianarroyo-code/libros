@@ -52,18 +52,19 @@ Archivos de trabajo: `claude/blog-pipeline/` (README, `render.py`, `covers.py`, 
 
 - **No se crea un calendario nuevo.** El plan del blog vive en `seo/mapa` + `posts` del artefacto «SEO y blog». La SQLite de AI-AGENCY guarda ejecuciones, incidencias, aprobaciones, costes y métricas históricas, y **lee** el plan del artefacto; no lo sustituye.
 - **El panel existente es la base del panel de la fase 6**: se le añaden pestañas de Agentes, Aprobaciones, Incidencias y Costes en vez de hacer otro.
-- **Las tareas existentes se convierten en los agentes**, no se duplican. Propuesta de calendario semanal (pendiente de tu visto bueno):
+- **Las tareas existentes se convierten en los agentes**, no se duplican.
 
-| Día | Hora | Tarea | Modelo |
+**Reparto aplicado el 21/12/2026** (solo cambia el día; horas, modelo y prompts siguen igual):
+
+| Día | Hora | Tarea | Antes |
 |---|---|---|---|
-| Diario | 07:00 | Webmaster (script GitHub Actions) | — |
-| Diario | 07:30 | Analytics: descarga `/ga`, `/stats`, Semrush (script) | — |
-| Diario | 09:00 | Director: resumen diario (Telegram) | Sonnet |
-| Lunes | 10:13 | Alerta semanal de novedades | Opus |
-| Martes | 10:41 | Análisis semanal SEO y Analytics | Sonnet |
-| Miércoles | 08:53 | Revisar correos de la web | Sonnet |
-| Miércoles | 10:07 | Actualizar panel SEO (solo la parte que no hace el script) | Sonnet |
-| Jueves | 12:13 | Contenidos mensuales (días 1-14) | Opus |
-| Tercer viernes | 11:23 | Ebooks y kits | Opus |
+| Lunes | 10:07 | Actualizar panel SEO (renombrada «cada lunes») | Miércoles |
+| Martes | 10:41 | Análisis semanal SEO y Analytics (usa los datos frescos del lunes) | Miércoles |
+| Miércoles | 08:53 | Revisar correos de la web | Sin cambio |
+| Miércoles | 11:23 | Ebooks y kits (su prompt cuenta el «tercer miércoles») | Sin cambio |
+| Jueves | 09:33 | Alerta semanal de novedades | Miércoles |
+| Viernes | 12:13 | Contenidos mensuales (trabaja los días 1-14) | Miércoles |
+
+Pendiente: pasar a Sonnet el panel y el análisis (no redactan artículos) y, cuando estén probados, los scripts diarios de Webmaster (07:00), Analytics (07:30) y el resumen del Director (09:00).
 
 - **Secretos:** la contraseña de aplicación pasa a secreto de red del entorno (Claude) y a secreto de GitHub (scripts). Ningún prompt la contendrá.
