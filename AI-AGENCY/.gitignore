@@ -1,0 +1,23 @@
+# Secretos
+.env
+*.key
+*service-account*.json
+credenciales/
+
+# Memoria e informes con datos privados (van a repo privado / Drive, nunca aquí)
+memoria/*.db
+memoria/*.db-*
+memoria/backups/
+informes/**/*.md
+!informes/plantillas/**
+proyectos/clientes/*/
+leads*.csv
+
+# Multimedia pesada
+recursos/media/
+*.mp4
+*.wav
+
+__pycache__/
+.venv/
+node_modules/

@@ -1,0 +1,69 @@
+# Lo que ya funciona hoy (inventario a 21/12/2026)
+
+Antes de construir nada nuevo: **ya tienes media agencia montada** con tareas programadas de Claude, un panel en un artefacto de Claude y un plugin propio en la web. Esta arquitectura **se apoya en eso y no lo duplica**.
+
+> Este archivo está en un repositorio público: no incluye cifras privadas, contraseñas ni enlaces a artefactos privados. Los nombres de las piezas sirven para localizarlas en tu cuenta.
+
+## 1. Piezas existentes
+
+### En la web (chrisarroyo.com, Webempresa)
+| Pieza | Qué hace | Estado |
+|---|---|---|
+| Plugin «Chris Arroyo · Conexión de contenidos» | API REST propia `/wp-json/chris/v1`: `GET /status` (entradas y palabra clave de Rank Math), `GET /stats?days=N` (Search Console vía Rank Math), `GET /ga?days=N` (GA4 vía la conexión de Google de Rank Math), `POST /post` (crea o actualiza por slug, con imágenes, SEO y 409 si la palabra clave ya existe) | **Operativo** (lo usan tus tareas; no probado desde esta sesión por el bloqueo de red) |
+| Rank Math + conexión de Google | Fuente de GSC y GA4 sin pasar por Supermetrics | Operativo |
+| Code Snippets (snippet #9) | Mapa de redirecciones de URLs 404 con enlaces buenos | Operativo |
+| Cortafuegos de Webempresa | Devuelve 508 con peticiones simultáneas y una página HTML («One moment, please…») cuando sospecha | Hay que respetarlo: llamadas de una en una, 2-3 s entre ellas, reintentos con espera |
+
+**Consecuencia para la arquitectura:** el agente Analytics **no necesita una cuenta de servicio de Google** para chrisarroyo.com: el endpoint `/ga` y `/stats` ya da GA4 y GSC. La cuenta de servicio solo hará falta para clientes.
+
+### Artefactos de Claude (panel y memoria actual del blog)
+| Artefacto | Papel | Base de datos |
+|---|---|---|
+| «SEO y blog · chrisarroyo.com» (calendario + panel, fijado) | **Fuente de verdad del plan del blog**: pestañas Resumen, Posicionamiento, Semrush, Analítica, Estrategia, Blog, Ebooks, Documentos. Botón «Actualizar datos» que lanza la tarea del panel | `posts` (un documento por fecha, hasta 31/12/2027), `seo/mapa`, `seo/gsc`, `seo/semrush`, `seo/ga_7/28/90`, `seo/estado`, `informes/<fecha>` |
+| Panel SEO (Dashboard) | Copia en CSV del mapa y de GSC | `datasets/mapa`, `datasets/gsc_paginas`, `datasets/gsc_busquedas` |
+| Planes y estudios | «Plan de mejora de chrisarroyo.com», «Plan de mejoras a partir del blog», «Mejoras landing /diseno-web-castellon/», «Estudio: webs de negocios de Castellón (2026)», «Plan de contenidos LinkedIn», «Ebooks de pago» | — |
+| «Estrategia TikTok: Replicante» (Doc) y «Calendario TikTok: Replicante» (Sheet) | Biblia y calendario de Replicante | Ver `proyectos/replicante/README.md` |
+
+### Proyecto de Claude «WEB PERSONAL»
+Archivos de trabajo: `claude/blog-pipeline/` (README, `render.py`, `covers.py`, `publish.py`, `fix.py`: generador de portadas A/B/C e imágenes de marca, publicador), `claude/seo/disavow-chrisarroyo.txt`, `claude/seo/medicion-ia-mensual.md`, guías.
+
+### Tareas programadas de Claude (Europe/Madrid)
+| Tarea | Cuándo | Equivale al agente | Última ejecución |
+|---|---|---|---|
+| Contenidos mensuales del blog | Miércoles 12:13 (trabaja solo días 1-14) | **Editorial + Visual + Publisher** (escribe, genera imágenes con `covers.py`, programa con `POST /post`) | ✅ 16/12 |
+| Alerta semanal de novedades para el blog | Miércoles 09:33 | **SEO (tendencias) + Editorial** (huecos «actualidad IA» y «actualidad Claude») | ❌ 16/12 · límite de uso |
+| Actualizar panel SEO cada miércoles | Miércoles 10:07 + botón | **Analytics** (GSC, GA4, Semrush, backlinks buenos, competidores) | ✅ 20/12 |
+| Análisis semanal SEO y Analytics | Miércoles 10:41 | **Analytics (informe) + SEO (mejoras)** → `informes/<fecha>` | ❌ límite de uso |
+| Revisar correos de la web | Miércoles 08:53 | **Comercial** (entrada de leads) | ❌ límite de uso |
+| Ebooks y kits de pago | Miércoles 11:23 (tercer miércoles) | Producto digital (fuera de los 12 agentes) | ❌ límite de uso |
+| Medición mensual de visibilidad en IAs | Mensual | **SEO (GEO)** | Desactivada (necesita tu ordenador) |
+| Recordatorios Replicante | 15/01/2027 | Replicante | Pendiente |
+| Otras tareas personales y de otros proyectos | — | Fuera de alcance | — |
+
+## 2. Problemas detectados
+
+1. 🔴 **Contraseñas en texto plano dentro de los prompts.** Varias tareas programadas llevan escrita la contraseña de aplicación del usuario `claude` de WordPress (y otra tarea, una clave de Supabase). Cualquiera que vea el prompt, el historial o un registro la tiene. **Acción:** revocar esa contraseña de aplicación en WordPress, crear una nueva y guardarla como **secreto de red** del entorno de Claude (el proxy la inyecta en las peticiones a chrisarroyo.com) en lugar de escribirla en el prompt. Nunca se copia a este repositorio.
+2. 🔴 **Cuota agotada los miércoles.** Siete tareas se disparan el miércoles entre las 08:08 y las 12:13, todas con Opus. El 16/12 cuatro fallaron por `USAGE_LIMIT_REACHED`. **Acción:** repartirlas en la semana (ver §3), pasar a Sonnet/Haiku lo que no redacta y sacar a scripts lo determinista (descarga de GSC/GA4/Semrush no necesita un modelo).
+3. 🟠 **Todo automático sin aprobación.** «Contenidos mensuales» y «Alerta semanal» escriben y **programan** entradas sin revisión («TODO AUTOMÁTICO»). Choca con tu regla de que el Publisher trabaje en borrador con aprobación humana. Tú lo decidiste así antes; hay que confirmar cuál manda ahora (decisión 11).
+4. 🟠 **Sin supervisor.** Nadie avisa de que una tarea falló por cuota: te enteras mirando. El agente Supervisor (script + healthchecks) cubre esto.
+5. 🟡 **Doble fuente del mapa** (`seo/mapa` y CSV del panel): las tareas la sincronizan a mano. Funciona, pero es frágil.
+
+## 3. Cómo encaja con la arquitectura de 12 agentes
+
+- **No se crea un calendario nuevo.** El plan del blog vive en `seo/mapa` + `posts` del artefacto «SEO y blog». La SQLite de AI-AGENCY guarda ejecuciones, incidencias, aprobaciones, costes y métricas históricas, y **lee** el plan del artefacto; no lo sustituye.
+- **El panel existente es la base del panel de la fase 6**: se le añaden pestañas de Agentes, Aprobaciones, Incidencias y Costes en vez de hacer otro.
+- **Las tareas existentes se convierten en los agentes**, no se duplican. Propuesta de calendario semanal (pendiente de tu visto bueno):
+
+| Día | Hora | Tarea | Modelo |
+|---|---|---|---|
+| Diario | 07:00 | Webmaster (script GitHub Actions) | — |
+| Diario | 07:30 | Analytics: descarga `/ga`, `/stats`, Semrush (script) | — |
+| Diario | 09:00 | Director: resumen diario (Telegram) | Sonnet |
+| Lunes | 10:13 | Alerta semanal de novedades | Opus |
+| Martes | 10:41 | Análisis semanal SEO y Analytics | Sonnet |
+| Miércoles | 08:53 | Revisar correos de la web | Sonnet |
+| Miércoles | 10:07 | Actualizar panel SEO (solo la parte que no hace el script) | Sonnet |
+| Jueves | 12:13 | Contenidos mensuales (días 1-14) | Opus |
+| Tercer viernes | 11:23 | Ebooks y kits | Opus |
+
+- **Secretos:** la contraseña de aplicación pasa a secreto de red del entorno (Claude) y a secreto de GitHub (scripts). Ningún prompt la contendrá.

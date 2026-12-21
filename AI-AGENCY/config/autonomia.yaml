@@ -1,0 +1,38 @@
+# Niveles de autonomía. Editable por Christian; cualquier cambio queda en la tabla `decisiones`.
+# 1 = autónomo · 2 = autónomo con configuración previa (dentro de presupuesto/calendario aprobado) · 3 = requiere aprobación expresa
+# Regla por defecto: una acción no listada es NIVEL 3.
+
+nivel_1:
+  - investigar
+  - leer_datos_autorizados        # GA4, GSC, Jetpack, Metricool (lectura), Semrush dentro del presupuesto de unidades
+  - analizar
+  - generar_informe
+  - detectar_errores
+  - elaborar_propuesta
+  - preparar_contenido            # redactar en archivos internos, no publicar
+  - escribir_archivos_internos
+  - escribir_memoria              # solo en las tablas que permite config/agentes.yaml
+
+nivel_2:
+  - crear_borrador_wordpress      # status=draft, nunca publish
+  - subir_imagen_wordpress        # a la biblioteca, sin borrar ni sustituir
+  - generar_imagen_api            # solo si presupuesto 'imagenes' > gasto del mes
+  - ejecutar_automatizacion_con_coste  # con tope en `presupuestos`
+  - programar_contenido_aprobado  # requiere una fila `aprobaciones.estado='aprobada'` para ese contenido
+  - crear_borrador_gmail          # borrador, nunca enviar
+
+nivel_3:
+  - publicar_contenido_no_aprobado
+  - modificar_produccion_web      # ajustes, plugins, temas, páginas existentes
+  - eliminar_contenido_o_archivos
+  - instalar_actualizar_plugins
+  - cambiar_configuracion_sensible
+  - enviar_email_comercial
+  - responder_publicamente_redes
+  - contratar_servicio
+  - gasto_fuera_presupuesto
+  - cambiar_estrategia_aprobada
+
+aprobacion:
+  caducidad_horas: 72             # una aprobación pendiente caduca y no se ejecuta
+  canales: [telegram, panel]
