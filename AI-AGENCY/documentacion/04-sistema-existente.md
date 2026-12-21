@@ -65,6 +65,6 @@ Archivos de trabajo: `claude/blog-pipeline/` (README, `render.py`, `covers.py`, 
 | Jueves | 09:33 | Alerta semanal de novedades | Miércoles |
 | Viernes | 12:13 | Contenidos mensuales (trabaja los días 1-14) | Miércoles |
 
-Pendiente: pasar a Sonnet el panel y el análisis (no redactan artículos) y, cuando estén probados, los scripts diarios de Webmaster (07:00), Analytics (07:30) y el resumen del Director (09:00).
+Modelo: el panel y el análisis pasan a **Sonnet** (21/12/2026); contenidos, alerta y ebooks siguen en Opus. Pendiente: cuando estén probados, los scripts diarios de Webmaster (07:00), Analytics (07:30) y el resumen del Director (09:00).
 
 - **Secretos:** la contraseña de aplicación pasa a secreto de red del entorno (Claude) y a secreto de GitHub (scripts). Ningún prompt la contendrá.
