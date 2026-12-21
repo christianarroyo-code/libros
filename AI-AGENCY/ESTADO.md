@@ -13,7 +13,7 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 | Definiciones de los 12 agentes | D | `.claude/agents/` |
 | Registro de agentes y autonomía | D | `config/` |
 | Conector WordPress/Jetpack | C (lectura) | Las llamadas en vivo al sitio devuelven un 403 |
-| Plugin «Conexión de contenidos» | Existe en la web | Sin probar desde aquí: no hay contraseña y la red está bloqueada |
+| Plugin «Conexión de contenidos» | **C + P** | Secreto de red en el entorno «libros» (usuario `claude`); `/status` responde 200. Sin contraseña en ningún archivo ni prompt. |
 | Metricool MCP | C (¿suscripción?) | Responde, pero la estrategia de Replicante dice que se canceló |
 | Replicante | D | Biblia en `proyectos/replicante/README.md`; arranque el 18/01/2027 |
 | Semrush MCP | C | Unidades API limitadas |
@@ -21,7 +21,8 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 | Webmaster, Analytics, Supervisor (scripts) | D | Siguiente paso (fase 3) |
 | Notificaciones (Telegram/Gmail) | D | Falta el token del bot |
 | Panel de control | D | Fase 6 |
-| Tareas programadas nuevas de AI-AGENCY | — | **Ninguna creada ni borrada.** Las existentes siguen igual hasta que su agente sustituto esté probado. |
+| Tareas del blog en el entorno «libros» | Panel y análisis **P**; alerta y contenidos **C** | Las 4 recreadas sin contraseña; las antiguas desactivadas, no borradas. El análisis se probó el 21/12. La alerta y los contenidos no se han lanzado de prueba porque publican: primera ejecución real el jueves 24/12. Faltan los conectores Semrush y Figma en esas dos. |
+| Tareas nuevas de agentes de AI-AGENCY | — | Ninguna creada todavía. |
 
 ## Siguiente paso
 En cuanto respondas a las decisiones 1, 2 y 4 de `documentacion/03-decisiones-pendientes.md`:
