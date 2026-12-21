@@ -1,0 +1,110 @@
+{
+  "titulo": [
+    "La Skill que escribe",
+    "tus correos con tu tono"
+  ],
+  "claves": [
+    "tono",
+    "arregla",
+    "correos",
+    "cuatro",
+    "reúne",
+    "analice",
+    "estilo",
+    "convierta",
+    "úsala",
+    "tono"
+  ],
+  "listas": {
+    "tono": [
+      {
+        "l": "1",
+        "nombre": "Reúne 5 correos",
+        "color": "azulLuz",
+        "ej": "Cinco correos tuyos: a clientes, a proveedores y alguno informal."
+      },
+      {
+        "l": "2",
+        "nombre": "Analiza tu estilo",
+        "color": "#A77BFF",
+        "ej": "«Analiza mi estilo en estos correos: saludo, longitud, palabras y tono.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Conviértelo en Skill",
+        "color": "amarillo",
+        "ej": "«Convierte este análisis en una Skill para escribir mis correos.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Súbela y úsala",
+        "color": "terracota",
+        "ej": "Ajustes › Capacidades › Skills. Luego: «Escríbele a Marta para cambiar la cita.»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "antes-despues",
+      "antes": {
+        "titulo": "Sin la Skill",
+        "texto": "Estimado cliente: le escribimos para informarle de que…",
+        "chip": "✗ Suena a robot"
+      },
+      "despues": {
+        "titulo": "Con la Skill",
+        "palabra": "arregla",
+        "lineas": [
+          {
+            "texto": "Hola, Marta:"
+          },
+          {
+            "texto": "Te confirmo el jueves a las 10.",
+            "marca": true
+          },
+          {
+            "texto": "Si te viene mal, me dices y lo cambiamos.",
+            "marca": true
+          }
+        ],
+        "chip": "Tu tono"
+      },
+      "final": {
+        "texto": "✓ Como lo escribirías tú",
+        "palabra": "aprende"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "TU TONO",
+      "lista": "tono",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU TONO",
+      "lista": "tono",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU TONO",
+      "lista": "tono",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "TU TONO",
+      "lista": "tono",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta TONO",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

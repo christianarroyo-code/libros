@@ -9,9 +9,9 @@ export const Logo: React.FC<{ blanco?: boolean; alto?: number; style?: React.CSS
 );
 
 // Título fijo arriba: primera línea en sans y segunda en serif sobre azul
-export const Titulo: React.FC<{ linea1: string; linea2: string }> = ({ linea1, linea2 }) => (
+export const Titulo: React.FC<{ linea1: string; linea2: string; claro?: boolean }> = ({ linea1, linea2, claro }) => (
   <div style={{ position: "absolute", top: 120, left: 0, right: 0, display: "flex", flexDirection: "column", alignItems: "center" }}>
-    <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 66, color: K.tinta, letterSpacing: -1.5, lineHeight: 1.05 }}>{linea1}</div>
+    <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 66, color: claro ? "white" : K.tinta, letterSpacing: -1.5, lineHeight: 1.05 }}>{linea1}</div>
     <div style={{ marginTop: 10, background: K.azul, padding: "2px 26px 10px", borderRadius: 6 }}>
       <span style={{ fontFamily: SERIF, fontWeight: 800, fontStyle: "italic", fontSize: 80, color: "white", lineHeight: 1.1 }}>{linea2}</span>
     </div>

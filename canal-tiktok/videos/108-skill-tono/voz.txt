@@ -1,0 +1,7 @@
+Si los correos de la IA no suenan a ti, esta Skill lo arregla.
+Aprende tu tono a partir de tus propios correos, y se hace en cuatro pasos.
+Uno: reúne cinco correos que hayas escrito tú y que te gusten. Mejor de situaciones distintas: clientes, proveedores y alguno informal.
+Dos: pídele que analice tu estilo. Cómo saludas, cuánto escribes y qué palabras usas. Y también qué palabras no usarías nunca.
+Tres: pídele que convierta ese análisis en una Skill. Así no tendrás que explicarle tu estilo cada vez.
+Cuatro: súbela y úsala. A partir de ahí le pides el correo y sale con tu tono.
+Guárdalo, y comenta TONO y te mando las instrucciones exactas para crearla.

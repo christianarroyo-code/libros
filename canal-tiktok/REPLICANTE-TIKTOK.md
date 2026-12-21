@@ -95,6 +95,9 @@ Empezar por la tarea 1, enseñar el resultado y esperar el visto bueno antes de 
 
 En el título, la barra separa la primera línea de la segunda, que va resaltada. Los «guion n.º» se refieren a `marca-y-redes/guiones-30-videos.md`.
 
+
+> **Cambio del 20-12-2026:** enero se publica con los Shorts 101–110 (vídeos útiles para guardar, 50–67 s). Ver `canal-tiktok/guiones/temas-enero-v2.md`. Las fichas de abajo (001–010) quedan en reserva para febrero.
+
 ### 1. Tu IA escribe correos / como un robot
 
 - **Fecha:** lunes 18 de enero, 18:00 · **Serie:** Truco · **IA:** Todas · **Estado:** Montado con voz (46,9 s)

@@ -1,0 +1,8 @@
+Si tu IA no escribe como tú, es porque no sabe quién eres.
+Hay un campo en los ajustes de ChatGPT, de Claude y de Gemini que casi nadie rellena. Te dejo la plantilla, en cuatro partes.
+Uno: quién eres. Tu profesión y dónde trabajas, en una sola frase. Con eso ya sabe desde qué punto de vista escribir.
+Dos: para quién trabajas. Así adapta el tono a tus clientes. No es lo mismo escribir a pacientes mayores que a empresas.
+Tres: cómo quieres que te responda. Idioma, tono y longitud. Si no se lo dices, usará su tono por defecto.
+Cuatro: qué no debe hacer nunca. Es la parte que más cambia las respuestas. Por ejemplo: que no invente datos y que te pregunte si le falta información.
+Lo rellenas una vez y se aplica a todas tus conversaciones nuevas.
+Guárdalo, y comenta PERFIL y te mando la plantilla para copiar y pegar.

@@ -1,0 +1,87 @@
+{
+  "titulo": [
+    "4 frases para que la IA",
+    "no se invente nada"
+  ],
+  "claves": [
+    "inventa",
+    "cuatro",
+    "frases",
+    "preguntas",
+    "aparece",
+    "página",
+    "inciertas",
+    "destapa",
+    "frases"
+  ],
+  "listas": {
+    "frases": [
+      {
+        "l": "1",
+        "nombre": "Pregúntame antes",
+        "color": "azulLuz",
+        "ej": "«Antes de empezar, hazme las preguntas que necesites.»"
+      },
+      {
+        "l": "2",
+        "nombre": "Si no está, dilo",
+        "color": "#A77BFF",
+        "ej": "«Si un dato no aparece en el documento, dime que no aparece.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Di de dónde sale",
+        "color": "amarillo",
+        "ej": "«Indica la página o el enlace de cada dato.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Marca las dudas",
+        "color": "terracota",
+        "ej": "«¿Qué partes de tu respuesta son más inciertas?»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "insignias",
+      "etiqueta": "PARA COPIAR",
+      "lista": "frases",
+      "palabra": "estas",
+      "nombre": "Guárdalas",
+      "palabraNombre": "guárdalo"
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "frases",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "frases",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "frases",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "frases",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta FRASES",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

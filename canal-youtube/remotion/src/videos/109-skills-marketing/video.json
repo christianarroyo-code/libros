@@ -1,0 +1,76 @@
+{
+  "titulo": [
+    "3 Skills de marketing",
+    "gratis para tu negocio"
+  ],
+  "claves": [
+    "regalo",
+    "tres",
+    "gratis",
+    "tercera",
+    "web",
+    "textos",
+    "ideas",
+    "revisión",
+    "falta",
+    "marketing"
+  ],
+  "listas": {
+    "mk": [
+      {
+        "l": "1",
+        "nombre": "Textos que venden",
+        "color": "azulLuz",
+        "ej": "«Escribe el texto de mi página de servicios de fisioterapia deportiva.»"
+      },
+      {
+        "l": "2",
+        "nombre": "Ideas de contenido",
+        "color": "#A77BFF",
+        "ej": "«Dame 10 ideas de publicaciones con las dudas de mis pacientes.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Revisión de tu web",
+        "color": "amarillo",
+        "ej": "«Revisa este texto: qué no se entiende, qué falta y qué cambiarías primero.»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "insignias",
+      "etiqueta": "MARKETING",
+      "lista": "mk",
+      "palabra": "tres",
+      "nombre": "Gratis",
+      "palabraNombre": "gratis"
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "MARKETING",
+      "lista": "mk",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "MARKETING",
+      "lista": "mk",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "MARKETING",
+      "lista": "mk",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta MARKETING",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

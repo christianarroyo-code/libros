@@ -1,0 +1,110 @@
+{
+  "titulo": [
+    "Tu primera Skill",
+    "paso a paso"
+  ],
+  "claves": [
+    "primera",
+    "programar",
+    "cinco",
+    "saltan",
+    "activa",
+    "tarea",
+    "convierta",
+    "descárgala",
+    "nuevo",
+    "descripción",
+    "skill"
+  ],
+  "listas": {
+    "crear": [
+      {
+        "l": "1",
+        "nombre": "Activa el creador",
+        "color": "azulLuz",
+        "ej": "Ajustes › Capacidades › Skills › skill-creator: activado."
+      },
+      {
+        "l": "2",
+        "nombre": "Haz la tarea",
+        "color": "#A77BFF",
+        "ej": "Pásale las notas de una reunión y corrige el acta hasta que quede perfecta."
+      },
+      {
+        "l": "3",
+        "nombre": "Pide la Skill",
+        "color": "amarillo",
+        "ej": "«Convierte lo que hemos hecho en una Skill reutilizable.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Súbela",
+        "color": "terracota",
+        "ej": "Descárgala › Ajustes › Capacidades › Skills › Subir."
+      },
+      {
+        "l": "5",
+        "nombre": "Pruébala",
+        "color": "verde",
+        "ej": "Chat nuevo: «Hazme el acta de esta reunión». Si no la usa, mejora la descripción."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "chat",
+      "titulo": "Chat con Claude",
+      "mensajes": [
+        {
+          "de": "tu",
+          "texto": "Crea una Skill que haga mis actas de reunión siempre con el mismo formato.",
+          "resaltar": "Crea una Skill",
+          "palabra": "así"
+        },
+        {
+          "de": "ia",
+          "texto": "Hecho. Aquí tienes la Skill «acta-reunion», lista para descargar.",
+          "palabra": "cinco"
+        }
+      ]
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "paso",
+      "etiqueta": "TU SKILL",
+      "lista": "crear",
+      "paso": 4
+    },
+    "7": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta SKILL",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

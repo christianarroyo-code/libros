@@ -1,0 +1,149 @@
+{
+  "titulo": [
+    "De facturas en PDF",
+    "a la tabla de tu gestoría"
+  ],
+  "claves": [
+    "facturas",
+    "tabla",
+    "cuadran",
+    "iva",
+    "claude",
+    "sube",
+    "columnas",
+    "compruebe",
+    "útil",
+    "marcadas",
+    "facturas"
+  ],
+  "listas": {
+    "facturas": [
+      {
+        "l": "1",
+        "nombre": "Sube los PDF",
+        "color": "azulLuz",
+        "ej": "Arrastra al chat de Claude las facturas del trimestre."
+      },
+      {
+        "l": "2",
+        "nombre": "Pide la tabla",
+        "color": "#A77BFF",
+        "ej": "«Hazme un Excel con fecha, proveedor, NIF, base, IVA y total de cada factura.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Que compruebe",
+        "color": "amarillo",
+        "ej": "«Marca las facturas en las que la base más el IVA no da el total.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Revisa y envía",
+        "color": "terracota",
+        "ej": "Revisas solo las marcadas, no todas."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "facturas-4T.xlsx · datos de ejemplo",
+      "tabla": {
+        "columnas": [
+          "Fecha",
+          "Proveedor",
+          "Base",
+          "IVA",
+          "Total"
+        ],
+        "filas": [
+          [
+            "03/10",
+            "Papelería Sol",
+            "120,00 €",
+            "25,20 €",
+            "145,20 €"
+          ],
+          [
+            "11/10",
+            "Hosting Uno",
+            "49,00 €",
+            "10,29 €",
+            "59,29 €"
+          ],
+          [
+            "24/10",
+            "Imprenta Mar",
+            "300,00 €",
+            "63,00 €",
+            "353,00 €"
+          ],
+          [
+            "07/11",
+            "Taller Ruiz",
+            "85,00 €",
+            "17,85 €",
+            "102,85 €"
+          ],
+          [
+            "19/11",
+            "Gestoría Luz",
+            "150,00 €",
+            "31,50 €",
+            "181,50 €"
+          ],
+          [
+            "02/12",
+            "Café Norte",
+            "40,00 €",
+            "4,00 €",
+            "46,00 €"
+          ]
+        ],
+        "marcar": [
+          2,
+          5
+        ],
+        "palabra": "una",
+        "palabraMarcar": "cuadran"
+      },
+      "sello": {
+        "texto": "2 NO CUADRAN",
+        "color": "rojo",
+        "palabra": "cuadran"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "facturas",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "facturas",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "facturas",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "facturas",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta FACTURAS",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "titulo": [
+    "La Skill que responde",
+    "tus reseñas de Google"
+  ],
+  "claves": [
+    "reseñas",
+    "tono",
+    "discutir",
+    "reglas",
+    "buenas",
+    "malas",
+    "nunca",
+    "concreto",
+    "cambiado",
+    "reseñas"
+  ],
+  "listas": {
+    "resenas": [
+      {
+        "l": "1",
+        "nombre": "Tu tono",
+        "color": "azulLuz",
+        "ej": "Pega tres respuestas que ya hayas escrito y te gusten."
+      },
+      {
+        "l": "2",
+        "nombre": "Reseñas buenas",
+        "color": "#A77BFF",
+        "ej": "«Gracias por mencionar a Laura, se lo diremos.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Reseñas malas",
+        "color": "amarillo",
+        "ej": "«Tienes razón. Ya hemos cambiado cómo avisamos de los retrasos.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Nunca",
+        "color": "terracota",
+        "ej": "Nunca: discutir, dar datos personales ni prometer descuentos."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "chat",
+      "titulo": "Chat con Claude · ejemplo",
+      "mensajes": [
+        {
+          "de": "tu",
+          "texto": "Reseña de 2 estrellas: «Tuve que esperar 20 minutos y nadie me avisó».",
+          "resaltar": "2 estrellas",
+          "palabra": "esta"
+        },
+        {
+          "de": "ia",
+          "texto": "Hola, Carmen: tienes razón, debimos avisarte. Ya hemos cambiado cómo avisamos de los retrasos. Nos encantará verte de nuevo.",
+          "palabra": "crea"
+        }
+      ]
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "SKILL DE RESEÑAS",
+      "lista": "resenas",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "SKILL DE RESEÑAS",
+      "lista": "resenas",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "SKILL DE RESEÑAS",
+      "lista": "resenas",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "SKILL DE RESEÑAS",
+      "lista": "resenas",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta RESEÑAS",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

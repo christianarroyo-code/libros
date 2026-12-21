@@ -1,0 +1,121 @@
+{
+  "titulo": [
+    "La plantilla para que",
+    "tu IA escriba como tú"
+  ],
+  "claves": [
+    "quién",
+    "rellena",
+    "plantilla",
+    "eres",
+    "trabajas",
+    "responda",
+    "nunca",
+    "cambia",
+    "rellenas",
+    "todas",
+    "perfil"
+  ],
+  "listas": {
+    "perfil": [
+      {
+        "l": "1",
+        "nombre": "Quién eres",
+        "color": "azulLuz",
+        "ej": "Soy fisioterapeuta y tengo una consulta en Castellón."
+      },
+      {
+        "l": "2",
+        "nombre": "Para quién trabajas",
+        "color": "#A77BFF",
+        "ej": "Atiendo a pacientes de 40 a 70 años que prefieren explicaciones sencillas."
+      },
+      {
+        "l": "3",
+        "nombre": "Cómo responder",
+        "color": "amarillo",
+        "ej": "En español de España, directo, con frases cortas y sin tecnicismos."
+      },
+      {
+        "l": "4",
+        "nombre": "Qué no hacer nunca",
+        "color": "terracota",
+        "ej": "No inventes datos. Si te falta información, pregúntame antes."
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "Ajustes · Personalización",
+      "texto": "¿Qué te gustaría que la IA supiera de ti para darte mejores respuestas?",
+      "sello": {
+        "texto": "VACÍO",
+        "color": "rojo",
+        "palabra": "rellena"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "TU PERFIL",
+      "lista": "perfil",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "antes-despues",
+      "antes": {
+        "titulo": "Sin perfil",
+        "texto": "«Soy fisio, escribo a pacientes, hazlo en español de España y directo…» (en cada chat)",
+        "chip": "✗ Cada vez"
+      },
+      "despues": {
+        "titulo": "Con perfil",
+        "palabra": "rellenas",
+        "lineas": [
+          {
+            "texto": "«Escríbeme el aviso de vacaciones.»"
+          },
+          {
+            "texto": "Hola, Marta: la consulta cierra del 1 al 15 de agosto.",
+            "marca": true
+          },
+          {
+            "texto": "Tu cita del día 20 se mantiene.",
+            "marca": true
+          }
+        ],
+        "chip": "Una vez"
+      },
+      "final": {
+        "texto": "✓ ChatGPT · Claude · Gemini",
+        "palabra": "conversaciones"
+      }
+    },
+    "7": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta PERFIL",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

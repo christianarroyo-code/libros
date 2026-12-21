@@ -1,0 +1,128 @@
+{
+  "titulo": [
+    "Un mes de publicaciones",
+    "en una sola tarde"
+  ],
+  "claves": [
+    "mes",
+    "tarde",
+    "cuatro",
+    "contexto",
+    "calendario",
+    "textos",
+    "excel",
+    "guárdalo",
+    "calendario"
+  ],
+  "listas": {
+    "cal": [
+      {
+        "l": "1",
+        "nombre": "Dale contexto",
+        "color": "azulLuz",
+        "ej": "«Tengo una clínica de fisio. Mis clientes preguntan por dolor de espalda y lesiones.»"
+      },
+      {
+        "l": "2",
+        "nombre": "Pide el calendario",
+        "color": "#A77BFF",
+        "ej": "«Hazme 12 publicaciones para febrero: día, tema y formato.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Pide los textos",
+        "color": "amarillo",
+        "ej": "«Escribe los textos de las cuatro primeras, con gancho y llamada a la acción.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Pásalo a Excel",
+        "color": "terracota",
+        "ej": "«Pásalo todo a un Excel con una fila por publicación.»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "documento",
+      "titulo": "calendario-febrero.xlsx · ejemplo",
+      "tabla": {
+        "columnas": [
+          "Día",
+          "Tema",
+          "Formato"
+        ],
+        "filas": [
+          [
+            "Lun 1",
+            "Error frecuente",
+            "Vídeo"
+          ],
+          [
+            "Mié 3",
+            "Antes y después",
+            "Carrusel"
+          ],
+          [
+            "Vie 5",
+            "Pregunta de cliente",
+            "Vídeo"
+          ],
+          [
+            "Lun 8",
+            "Consejo rápido",
+            "Historia"
+          ],
+          [
+            "Mié 10",
+            "Caso real",
+            "Carrusel"
+          ],
+          [
+            "Vie 12",
+            "Detrás de cámaras",
+            "Vídeo"
+          ]
+        ],
+        "palabra": "así"
+      },
+      "sello": {
+        "texto": "LISTO",
+        "color": "verde",
+        "palabra": "tarde"
+      }
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "cal",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "cal",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "cal",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "PASO A PASO",
+      "lista": "cal",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta CALENDARIO",
+        "palabra": "comenta"
+      }
+    }
+  }
+}

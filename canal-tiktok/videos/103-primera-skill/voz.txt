@@ -1,0 +1,8 @@
+Así se crea tu primera Skill en Claude, sin programar nada.
+Son cinco pasos, y el último es el que casi todos se saltan.
+Uno: activa el creador de Skills. Está en Ajustes, dentro de Capacidades. Sin él, Claude no puede crear la Skill.
+Dos: haz la tarea una vez con Claude, hasta que el resultado sea exactamente el que quieres. Cuanto mejor quede, mejor será la Skill.
+Tres: pídele que convierta lo que habéis hecho en una Skill. Claude escribe las instrucciones por ti.
+Cuatro: descárgala y súbela en el mismo sitio, en Ajustes, dentro de Capacidades. Así la tendrás disponible en todos tus chats.
+Y cinco: pruébala en un chat nuevo. Si no se activa sola, pídele que mejore la descripción.
+Guárdalo para cuando la crees, y comenta SKILL y te mando una de ejemplo para que la pruebes.

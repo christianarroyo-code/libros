@@ -1,6 +1,6 @@
 # Replicante · temas de enero, versión 2 (propuesta del 20-12-2026)
 
-Pendiente de aprobar por Chris. Cambio de enfoque: vídeos útiles que la gente guarde (soluciones, Skills, listas y paso a paso para algo concreto), de 45 a 75 s.
+**Aprobada por Chris el 20-12-2026.** Montados como Shorts 101–110 (`canal-tiktok/videos/1NN-*`), sin voz hasta tener su nueva muestra. Lo que se manda por mensaje privado está en `canal-tiktok/plantillas/`. Los Shorts 001–010 quedan en reserva. Cambio de enfoque: vídeos útiles que la gente guarde (soluciones, Skills, listas y paso a paso para algo concreto), de 45 a 75 s.
 
 ## Qué funciona ahora (diciembre de 2026)
 

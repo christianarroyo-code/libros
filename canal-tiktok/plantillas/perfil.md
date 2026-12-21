@@ -1,4 +1,4 @@
-# Plantilla PERFIL (para el Short 007)
+# Plantilla PERFIL (Shorts 007 y 102)
 
 Mensaje privado para quien comente «perfil». Se copia tal cual.
 

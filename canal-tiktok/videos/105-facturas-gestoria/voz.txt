@@ -1,0 +1,7 @@
+Una carpeta llena de facturas en PDF, convertida en esta tabla para tu gestoría.
+Y con las que no cuadran ya marcadas. Este mes se presenta el IVA del último trimestre, así que te enseño cómo hacerlo con Claude.
+Uno: sube los PDF al chat. Puedes subir varios a la vez. Mejor si son todos del mismo trimestre.
+Dos: pide la tabla con las columnas que quiere tu gestoría. Normalmente: fecha, proveedor, NIF, base, IVA y total.
+Tres: pídele que compruebe las cuentas de cada factura. Es la parte más útil. Te marcará las que tienen un importe que no cuadra o un dato que no se lee bien.
+Cuatro: revisa a mano solo las marcadas, y envía la tabla. Revisas dos o tres facturas en lugar de todas.
+Guárdalo para este mes, y comenta FACTURAS y te mando el texto exacto que uso.

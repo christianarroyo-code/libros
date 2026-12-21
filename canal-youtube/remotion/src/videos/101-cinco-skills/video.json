@@ -1,0 +1,101 @@
+{
+  "titulo": [
+    "5 Skills de Claude",
+    "que te ahorran horas"
+  ],
+  "claves": [
+    "cinco",
+    "skills",
+    "activarlas",
+    "excel",
+    "word",
+    "powerpoint",
+    "pdf",
+    "potente",
+    "creador",
+    "guárdalo",
+    "skills"
+  ],
+  "listas": {
+    "skills": [
+      {
+        "l": "1",
+        "nombre": "Excel",
+        "color": "azulLuz",
+        "ej": "«Convierte estas ventas en un Excel con totales por mes y un gráfico.»"
+      },
+      {
+        "l": "2",
+        "nombre": "Word",
+        "color": "#A77BFF",
+        "ej": "«Hazme un presupuesto en Word con conceptos, IVA y forma de pago.»"
+      },
+      {
+        "l": "3",
+        "nombre": "PowerPoint",
+        "color": "amarillo",
+        "ej": "«Diez diapositivas para presentar mis servicios a un cliente nuevo.»"
+      },
+      {
+        "l": "4",
+        "nombre": "PDF",
+        "color": "terracota",
+        "ej": "«Saca la tabla de precios de este PDF y pásala a Excel.»"
+      },
+      {
+        "l": "5",
+        "nombre": "Creador de Skills",
+        "color": "verde",
+        "ej": "«Crea una Skill que haga mis actas de reunión siempre igual.»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "insignias",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "palabra": "estas",
+      "nombre": "Guárdalas",
+      "palabraNombre": "guárdalo"
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "paso",
+      "etiqueta": "SKILLS DE CLAUDE",
+      "lista": "skills",
+      "paso": 4
+    },
+    "7": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta SKILLS",
+        "palabra": "comentas"
+      }
+    }
+  }
+}

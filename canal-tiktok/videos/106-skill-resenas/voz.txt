@@ -1,0 +1,7 @@
+Esta Skill responde las reseñas de Google por ti, con tu tono y sin discutir con nadie.
+Se crea una vez y la usas cada vez que llega una reseña. Tiene cuatro reglas.
+Uno: tu tono. Le das tres respuestas tuyas para que copie tu forma de escribir. Con eso escribe como tú, y no como un robot.
+Dos: reseñas buenas. Agradece algo concreto que diga el cliente, no un gracias genérico. Y si nombra a alguien de tu equipo, lo menciona.
+Tres: reseñas malas. Reconoce el problema, explica qué has cambiado y ofrece una solución. Recuerda que esa respuesta también la leen tus futuros clientes.
+Cuatro: lo que nunca debe hacer. Discutir, dar datos del cliente o prometer lo que no puedes cumplir.
+Guárdalo, y comenta RESEÑAS y te mando la Skill para que solo cambies tu tono.

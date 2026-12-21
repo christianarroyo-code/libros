@@ -24,7 +24,7 @@ const PANTALLA_COMPLETA = new Set<Escena["tipo"]>(["insignias", "cierre"]);
 const Contenido: React.FC<{ n: number; e: Escena; datos: DatosVideo }> = ({ n, e, datos }) => {
   switch (e.tipo) {
     case "correo-a-chat": return <CorreoAChat n={n} d={e} />;
-    case "insignias": return <Insignias n={n} d={e} lista={datos.listas[e.lista]} />;
+    case "insignias": return <Insignias n={n} d={e} lista={datos.listas[e.lista]} titulo={n === 1 ? datos.titulo : undefined} />;
     case "paso": return <PasoLista n={n} d={e} lista={datos.listas[e.lista]} />;
     case "antes-despues": return <AntesDespues n={n} d={e} />;
     case "cierre": return <Cierre n={n} d={e} />;

@@ -1,0 +1,134 @@
+{
+  "titulo": [
+    "7 prompts para autónomos",
+    "que usarás cada semana"
+  ],
+  "claves": [
+    "siete",
+    "prompts",
+    "copiar",
+    "cobrar",
+    "presupuesto",
+    "reseñas",
+    "precios",
+    "reuniones",
+    "redes",
+    "preguntas",
+    "prompts"
+  ],
+  "listas": {
+    "prompts": [
+      {
+        "l": "1",
+        "nombre": "Cobrar",
+        "color": "azulLuz",
+        "ej": "«Recordatorio amable de la factura 23, de 350 €, vencida hace 15 días.»"
+      },
+      {
+        "l": "2",
+        "nombre": "Presupuestar",
+        "color": "#A77BFF",
+        "ej": "«Convierte estas notas en un presupuesto con IVA y validez de 30 días.»"
+      },
+      {
+        "l": "3",
+        "nombre": "Reseñas",
+        "color": "amarillo",
+        "ej": "«Responde a esta reseña con calma, sin discutir y con una solución.»"
+      },
+      {
+        "l": "4",
+        "nombre": "Precios",
+        "color": "terracota",
+        "ej": "«Avisa de que la sesión pasa de 40 € a 45 € en marzo, en tono cercano.»"
+      },
+      {
+        "l": "5",
+        "nombre": "Reuniones",
+        "color": "verde",
+        "ej": "«Resume estas notas en decisiones, tareas, responsable y fecha.»"
+      },
+      {
+        "l": "6",
+        "nombre": "Redes",
+        "color": "#FF7AB6",
+        "ej": "«Un post de Instagram sobre este trabajo, con gancho y sin emojis.»"
+      },
+      {
+        "l": "7",
+        "nombre": "Preguntas frecuentes",
+        "color": "#4FD1C5",
+        "ej": "«Con estos correos, escribe las 10 preguntas frecuentes y sus respuestas.»"
+      }
+    ]
+  },
+  "escenas": {
+    "1": {
+      "tipo": "chat",
+      "titulo": "Chat con tu IA · ejemplo",
+      "mensajes": [
+        {
+          "de": "tu",
+          "texto": "Escribe un recordatorio amable para un cliente que no ha pagado la factura 23, de 350 €, vencida hace 15 días.",
+          "resaltar": "recordatorio amable",
+          "palabra": "estos"
+        },
+        {
+          "de": "ia",
+          "texto": "Hola, Laura: te escribo por la factura 23, de 350 €. Seguramente se ha traspapelado…",
+          "palabra": "copiar"
+        }
+      ]
+    },
+    "2": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 0
+    },
+    "3": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 1
+    },
+    "4": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 2
+    },
+    "5": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 3
+    },
+    "6": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 4
+    },
+    "7": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 5
+    },
+    "8": {
+      "tipo": "paso",
+      "etiqueta": "PARA COPIAR",
+      "lista": "prompts",
+      "paso": 6
+    },
+    "9": {
+      "tipo": "cierre",
+      "accion": {
+        "tipo": "comentar",
+        "texto": "Comenta PROMPTS",
+        "palabra": "comenta"
+      }
+    }
+  }
+}
