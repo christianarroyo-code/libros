@@ -18,7 +18,8 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 | Replicante | D | Biblia en `proyectos/replicante/README.md`; arranque el 18/01/2027 |
 | Semrush MCP | C | Unidades API limitadas |
 | GA4 / GSC | O (vía web) | Endpoints `/ga` y `/stats` de tu plugin (Rank Math). Supermetrics caducó y no hace falta. |
-| Webmaster, Analytics, Supervisor (scripts) | D | Siguiente paso (fase 3) |
+| Webmaster + Supervisor | **P** (probada 22/12) | Tarea diaria «Vigilancia diaria» (07:43, Haiku, solo lectura): páginas clave, API, entradas programadas no publicadas, panel y análisis al día, artículos del plan sin programar. Resultado en `seo/vigilancia`, visible en la pestaña «Informes» del panel, y notificación con «ATENCIÓN:» si algo falla. Prueba real: todo bien, unos 0,02 $ por ejecución. |
+| Analytics | **O** (vía panel) | La actualización de los lunes ya descarga GA4, Search Console y Semrush a la base de datos del calendario. No hace falta script aparte. |
 | Notificaciones (Telegram/Gmail) | D | Falta el token del bot |
 | Panel de control | D | Fase 6 |
 | Tareas del blog en el entorno «libros» | Panel y análisis **P**; alerta y contenidos **C** | Las 4 recreadas sin contraseña; las antiguas desactivadas, no borradas. El análisis se probó el 21/12. La alerta y los contenidos no se han lanzado de prueba porque publican: primera ejecución real el jueves 24/12. Conectores Semrush y Figma comprobados en las cuatro. |
@@ -28,5 +29,4 @@ Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** proba
 En cuanto respondas a las decisiones 1, 2 y 4 de `documentacion/03-decisiones-pendientes.md`:
 1. Mover el proyecto a un repositorio privado.
 2. `scripts/checks_web.py` + workflow de GitHub Actions + alerta en Telegram (Webmaster).
-3. `scripts/descargar_metricas.py` (Analytics).
-4. `scripts/supervisor.py` + watchdog.
+3. ~~Analytics~~ ya cubierto por la actualización de los lunes. ~~Supervisor~~ ya cubierto por la vigilancia diaria.
