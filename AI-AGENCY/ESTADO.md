@@ -1,13 +1,13 @@
 # Estado del proyecto
 
-Actualizado: 21/12/2026 · Fases 0 y 1 completadas; fase 2 iniciada.
+Actualizado: 22/12/2026 · Fases 0 y 1 completadas; fase 2 iniciada.
 
 Leyenda: **D** diseñado · **I** implementado · **C** conectado · **P** probado · **O** operativo
 
 | Componente | Estado | Nota |
 |---|---|---|
-| Sistema existente | **O** | 6 tareas programadas de Claude + panel «SEO y blog» + API propia de la web. Ver `documentacion/04-sistema-existente.md`. 4 fallaron el 16/12 por límite de uso. |
-| Auditoría fase 0 | ✅ | `documentacion/00-auditoria-fase0.md`. La web solo se ha revisado vía Jetpack, porque la red bloquea chrisarroyo.com. |
+| Sistema existente | **O** | Tareas programadas de Claude repartidas de lunes a viernes + panel «SEO y blog» + API propia de la web. Ver `documentacion/04-sistema-existente.md`. |
+| Auditoría fase 0 | ✅ | `documentacion/00-auditoria-fase0.md`. La web se consulta ya vía la API propia desde el entorno «libros». |
 | Arquitectura fase 1 | ✅ | `documentacion/01-arquitectura.md` + `02-costes.md` |
 | Memoria SQLite (esquema + inicialización) | **I + P** | 5 pruebas superadas (idempotencia, duplicados, integridad, separación de proyectos) |
 | Definiciones de los 12 agentes | D | `.claude/agents/` |
