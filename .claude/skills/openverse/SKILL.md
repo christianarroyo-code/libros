@@ -18,7 +18,7 @@ python3 $O bajar ID [ID...] -o multimedia/sonidos     # descarga y apunta el cr�
 - **CC BY obliga a citar al autor**: copiar la línea de `CREDITOS.md` en la descripción del vídeo.
 - La licencia que muestra Openverse puede estar equivocada: abrir la página original antes de publicar.
 - No se puede oír lo descargado: comprobar duración, picos y silencio inicial con ffmpeg, o con `earshot describe` si está instalado con `--escuchar`. Decirle a Christian que lo escuche.
-- Sin clave hay límite de peticiones; ante un 429, esperar.
+- **Sin cuenta, solo 10 búsquedas al día por IP** (medido el 25-12-2026), y en la nube la IP es compartida: puede salir agotado a la primera. Pensar bien cada búsqueda. Las descargas por ID van aparte (1000 al día) y siguen funcionando. Si está agotado, usar `earshot`, o que Christian busque en openverse.org o freesound.org y pase el enlace: el ID de Openverse está en la URL. No intentar saltarse el límite.
 
 Red necesaria: `api.openverse.org` y `cdn.freesound.org` (audios de Freesound).
 

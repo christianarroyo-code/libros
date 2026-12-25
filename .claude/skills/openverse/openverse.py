@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Busca y descarga audio con licencia libre en Openverse. Solo librería estándar."""
-import argparse, json, re, sys, urllib.error, urllib.parse, urllib.request
+import argparse, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
 API = "https://api.openverse.org/v1/audio/"
@@ -8,7 +8,7 @@ LIBRES = {"cc0", "pdm", "by"}  # uso comercial y modificación permitidos
 MAX_BYTES = 100_000_000
 
 
-def pedir(url):
+def pedir(url, reintentos=2):
     if not url.startswith("https://"):
         sys.exit(f"URL no segura: {url}")
     req = urllib.request.Request(url, headers={"User-Agent": "openverse-skill/1.0"})
@@ -16,6 +16,13 @@ def pedir(url):
         with urllib.request.urlopen(req, timeout=60) as r:
             datos = r.read(MAX_BYTES + 1)
     except urllib.error.HTTPError as e:
+        if e.code == 429:
+            espera = e.headers.get("Retry-After") or ""
+            espera = int(espera) if espera.isdigit() else 20
+            if reintentos and espera <= 60:
+                time.sleep(espera + 1)
+                return pedir(url, reintentos - 1)
+            sys.exit(f"Límite de peticiones de Openverse: esperar {espera} s y repetir")
         sys.exit(f"HTTP {e.code} en {url}")
     except urllib.error.URLError as e:
         sys.exit(f"Sin acceso a {urllib.parse.urlsplit(url).hostname}: {e.reason}")
